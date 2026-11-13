@@ -1,0 +1,9 @@
+{
+  "build_cache_source": "/content/li2-format-master/.lake/build",
+  "dependency_cache_source": "/content/li2-format-master/.lake/packages",
+  "memory_available_bytes": 41453195264,
+  "separate_package_copy": true,
+  "source_manifest_sha256": "d3882bcdba15571754609fedea157f4c738c60df06cbb8a9480ef8671e7c8d19",
+  "source_matches": true,
+  "utc": "2026-11-12T21:48:29.934300+00:00"
+}

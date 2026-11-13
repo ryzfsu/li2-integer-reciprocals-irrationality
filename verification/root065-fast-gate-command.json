@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "bash",
+    "/content/li2-tools/palomar-fast-gate.sh",
+    "--candidate",
+    "/content/li2-root066-package/li2-palomar-v1",
+    "--reference",
+    "/content/li2-palomar-v1",
+    "--reference-pin",
+    "df6f7d5d76e798c858a06a0e74fcc8881be01040fde1a427d017aae8b891f510",
+    "--axioms",
+    "/content/li2-root066-fast-receipts/axioms.log",
+    "--axioms-exit-code",
+    "0"
+  ],
+  "exit": 1,
+  "elapsed_seconds": 25.65203291999933,
+  "script_sha256": "1f685258383c30461e33e5624ad57d1aa80fab73fc833f75eae5a2bc9f28f088",
+  "reference_manifest_sha256": "d3882bcdba15571754609fedea157f4c738c60df06cbb8a9480ef8671e7c8d19",
+  "stdout_sha256": "72be86b772ac87cbde5e1e6626dd1a8cf1fa8f25509f2e424e6d581891e42bfb"
+}

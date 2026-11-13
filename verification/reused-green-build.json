@@ -1,0 +1,20 @@
+{
+  "LEAN_NUM_THREADS": "8",
+  "argv": [
+    "/content/.elan/bin/lake",
+    "build",
+    "-v"
+  ],
+  "cwd": "/content/li2-format-master",
+  "exit": 0,
+  "log": "/content/li2-root047-master-r6/build.log",
+  "log_sha256": "c701eac6fac1bfc7e2681577e055f81bc41a0406d9cf27c6d9e3cd0f6899eff4",
+  "max_process_rss_kib": 6018296,
+  "name": "build",
+  "pid": 265517,
+  "sampled_group_peak_rss_kib": 40157080,
+  "start_utc": "2026-11-12T17:00:51.808095+00:00",
+  "stop_utc": "2026-11-12T18:23:19.499839+00:00",
+  "time_sha256": "d2038a2357a28f1650e85bd1dc00157a5769af3c8fb37661ab871dc44fb32b7c",
+  "wall_s": 4947.691530602999
+}

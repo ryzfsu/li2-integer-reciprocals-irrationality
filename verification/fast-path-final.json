@@ -1,0 +1,52 @@
+{
+  "axioms": {
+    "LEAN_NUM_THREADS": "2",
+    "abort": null,
+    "argv": [
+      "/content/.elan/bin/lake",
+      "env",
+      "lean",
+      "SolutionAxioms.lean"
+    ],
+    "cwd": "/content/li2-root066-fast",
+    "exit": 0,
+    "log_sha256": "f95e89bc940c84620afb59474efe469837a8be725d631ff87ca89790559f5990",
+    "minimum_available_bytes": 40977838080,
+    "observed_rebuilt_count": 0,
+    "observed_rebuilt_modules": [],
+    "pid": 353254,
+    "start_utc": "2026-11-12T21:49:41.679525+00:00",
+    "stop_utc": "2026-11-12T21:50:00.671355+00:00",
+    "wall_s": 18.9918239700055
+  },
+  "build": {
+    "LEAN_NUM_THREADS": "2",
+    "abort": null,
+    "argv": [
+      "/content/.elan/bin/lake",
+      "build"
+    ],
+    "cwd": "/content/li2-root066-fast",
+    "exit": 0,
+    "log_sha256": "1f592ce5a48c3e363a9d33187a219289c7edfc771fbf344049335e626dc98db0",
+    "minimum_available_bytes": 39095230464,
+    "observed_rebuilt_count": 3,
+    "observed_rebuilt_modules": [
+      "Challenge",
+      "Solution",
+      "SolutionAxioms"
+    ],
+    "pid": 352799,
+    "start_utc": "2026-11-12T21:48:29.936359+00:00",
+    "stop_utc": "2026-11-12T21:49:41.240571+00:00",
+    "wall_s": 71.30423239599622
+  },
+  "clean_rebuild_still_running": true,
+  "green_build_receipt_sha256": "6b5b53a680e4a4f6a92637b313a3ae5388700deef294b0eb756dba13c4418a62",
+  "original_build_pid_untouched": 293857,
+  "project_cache_reused": true,
+  "source_manifest_sha256": "d3882bcdba15571754609fedea157f4c738c60df06cbb8a9480ef8671e7c8d19",
+  "source_unchanged": true,
+  "state": "ROOT066_BUILD_AXIOMS_PASS",
+  "utc": "2026-11-12T21:50:01.058155+00:00"
+}

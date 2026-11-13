@@ -1,0 +1,101 @@
+{
+  "challenge": {
+    "bytes": 643,
+    "lines": 24,
+    "path": "Challenge.lean"
+  },
+  "challenge_imports": [
+    "Mathlib"
+  ],
+  "challenge_placeholder_count": 1,
+  "elaborated_comparator_type_equivalence": "NOT_RUN under ROOT-060/066",
+  "findings": [],
+  "lake_frontend_fallback": "Exact frozen input, conservative forbidden-token screen, official-source, and successful Lake compilation",
+  "lean_files_including_lakefile": 1610,
+  "max_file": {
+    "bytes": 549153,
+    "lines": 8491,
+    "path": "Li2Lean/P0/ConfigDataFrequencyB.lean"
+  },
+  "proof_sorry_count": 0,
+  "root065_gate_result": {
+    "axiom_records": {
+      "li2_inv_irrational": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "axioms_exit_code": 0,
+    "axioms_sha256": "f95e89bc940c84620afb59474efe469837a8be725d631ff87ca89790559f5990",
+    "candidate_pin": "df6f7d5d76e798c858a06a0e74fcc8881be01040fde1a427d017aae8b891f510",
+    "elapsed_s": 25.507331,
+    "errors": [
+      {
+        "check": "line_limit",
+        "detail": "8442 > 5000",
+        "path": "Li2Lean/P0/ConfigDataFrequencyA.lean"
+      },
+      {
+        "check": "line_limit",
+        "detail": "8491 > 5000",
+        "path": "Li2Lean/P0/ConfigDataFrequencyB.lean"
+      },
+      {
+        "check": "line_limit",
+        "detail": "8449 > 5000",
+        "path": "Li2Lean/P0/ConfigDataPinned.lean"
+      },
+      {
+        "check": "module_header",
+        "detail": "requires exactly one leading module command",
+        "path": "Li2Lean/Vendor/PNT/ResidueCalcOnRectangles.lean"
+      },
+      {
+        "check": "module_header",
+        "detail": "requires exactly one leading module command",
+        "path": "lakefile.lean"
+      },
+      {
+        "check": "public_import",
+        "detail": "import lacks public modifier",
+        "path": "lakefile.lean"
+      }
+    ],
+    "lean_files": 1610,
+    "lean_invoked": false,
+    "mode": "GATE",
+    "reference_pin": "df6f7d5d76e798c858a06a0e74fcc8881be01040fde1a427d017aae8b891f510",
+    "schema": "li2-palomar-fast-gate-v1",
+    "source_lines": 356760,
+    "status": "FAIL"
+  },
+  "root065_phase2_policy_is_not_v1_acceptance": true,
+  "scanner_sha256": "fa72371336de8a80447f8034778013b8dc5a2fe0e901e99281d1cfc746e3c0fe",
+  "scanner_unsupported_syntax_recorded": [
+    {
+      "attributes": {
+        "code": "UNSUPPORTED_SYNTAX",
+        "col": 21,
+        "line": 10,
+        "message": "syntax quotation has no supported delimiter",
+        "review": true
+      },
+      "error": "ScanFailure('syntax quotation has no supported delimiter')",
+      "path": "lakefile.lean"
+    }
+  ],
+  "signatures": {
+    "Challenge.lean": {
+      "bytes": 150,
+      "sha256": "de640ecdbcec2c5b2dd33ed87d0e5cecd22b300ccd3625e6f51b00ad16c76527"
+    },
+    "Solution.lean": {
+      "bytes": 150,
+      "sha256": "de640ecdbcec2c5b2dd33ed87d0e5cecd22b300ccd3625e6f51b00ad16c76527"
+    }
+  },
+  "solution_imports_challenge": false,
+  "source_manifest_sha256": "d3882bcdba15571754609fedea157f4c738c60df06cbb8a9480ef8671e7c8d19",
+  "status": "PASS"
+}
