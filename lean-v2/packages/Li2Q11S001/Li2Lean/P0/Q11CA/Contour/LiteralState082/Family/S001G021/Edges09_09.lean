@@ -1,0 +1,1584 @@
+/-
+Copyright (c) 2026 Ruiyi Zhang. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Author: Ruiyi Zhang (ryzfsu@gmail.com, https://github.com/ryzfsu)
+-/
+module
+import N3IntBridge
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.S001G021.Coordinates
+-- ROOT-158 N3 literal encoding shape=LiteralState082 generator_sha256=ffe575e50e7a4914aee3ed00f793399555b3f61f230d20872b76ae9719eaf364
+import Li2Lean.P0.Q11CA.Contour.LiteralState082.DyadicCertificate
+import Li2Lean.P0.Q11CA.Contour.LiteralFacts
+import Li2Lean.P0.Q11CA.Contour.LiteralGeneric
+@[expose] public section
+set_option Elab.async false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 1000000000
+namespace Li2Lean.P0.Q11Data
+private theorem root158_natMulPowRatCast (m k : Nat) :
+    (((m * 2 ^ k : Nat) : Int) : Rat) = (m : Rat) * (2 : Rat) ^ k := by
+  norm_num [Int.ofNat_eq_coe, Int.cast_natCast, Nat.cast_mul, Nat.cast_pow]
+open Li2Lean.P0.CA.Contour
+open Li2Lean.P0.CA.Contour.QI
+open Li2Lean.P0.ConfigLogTaylor
+def q11EdgeS001G021082F00U : Rat := ((23257435688556004941 : Rat) / 8017826439554045000)
+def q11EdgeS001G021082F00LogArgument : Rat := ((541656183860641470735344610310416413481 : Rat) / 64285540814811894020098475862025000000)
+def q11EdgeS001G021082F00AtanArgument : Rat := ((7752478562852001647 : Rat) / 288264742000000000)
+theorem q11EdgeS001G021082F00U_exact : q11EdgeS001G021082X + frequencyEdge 0 = q11EdgeS001G021082F00U := by
+  have hBridge1 : q11EdgeS001G021082X = N3.frac (19248522468778982441) (8017826439554045000) := rfl
+  have hBridge2 : frequencyEdge 0 = N3.frac (1) (2) := by simp only [frequencyEdge, frequencyEdge2Units, List.getD, List.getElem?_cons_succ, List.getElem?_cons_zero, Option.getD, Nat.cast_one, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hInt3 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : ((19248522468778982441 : Int) * 2 + (1 : Int) * 8017826439554045000) * (8017826439554045000 : Int) = (23257435688556004941 : Int) * 8017826439554045000 * 2 := rfl
+  have hBridge7 : (q11EdgeS001G021082X + frequencyEdge 0) = N3.frac (23257435688556004941) (8017826439554045000) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge1 hBridge2).trans (N3.add hInt3 hInt4 hInt5 hInt6)
+  have hBridge8 : q11EdgeS001G021082F00U = N3.frac (23257435688556004941) (8017826439554045000) := rfl
+  have hInt9 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (23257435688556004941 : Int) * 8017826439554045000 = (23257435688556004941 : Int) * 8017826439554045000 := rfl
+  have hBridge12 : (q11EdgeS001G021082X + frequencyEdge 0) = q11EdgeS001G021082F00U := by simpa only [hBridge7, hBridge8] using N3.eq hInt9 hInt10 hInt11
+  exact hBridge12
+theorem q11EdgeS001G021082F00LogArgument_exact : q11EdgeS001G021082F00U ^ 2 + q11EdgeS001G021082Y ^ 2 = q11EdgeS001G021082F00LogArgument := by
+  have hBridge1 : q11EdgeS001G021082F00U = N3.frac (23257435688556004941) (8017826439554045000) := rfl
+  have hInt2 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (23257435688556004941 : Int) * (23257435688556004941 : Int) * (64285540814811894020098475862025000000 : Int) = (540908314807318531659344610310416413481 : Int) * 8017826439554045000 * 8017826439554045000 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00U * q11EdgeS001G021082F00U) = N3.frac (540908314807318531659344610310416413481) (64285540814811894020098475862025000000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00U ^ 2) = (q11EdgeS001G021082F00U * q11EdgeS001G021082F00U) := pow_two q11EdgeS001G021082F00U
+  have hBridge8 : (q11EdgeS001G021082F00U ^ 2) = N3.frac (540908314807318531659344610310416413481) (64285540814811894020098475862025000000) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082Y = N3.frac (172958845200000) (1603565287910809) := rfl
+  have hInt10 : (1603565287910809 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (1603565287910809 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (2571421632592475760803939034481 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (172958845200000 : Int) * (172958845200000 : Int) * (2571421632592475760803939034481 : Int) = (29914762132917563040000000000 : Int) * 1603565287910809 * 1603565287910809 := rfl
+  have hBridge14 : (q11EdgeS001G021082Y * q11EdgeS001G021082Y) = N3.frac (29914762132917563040000000000) (2571421632592475760803939034481) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge9).trans (N3.mul hInt10 hInt11 hInt12 hInt13)
+  have hBridge15 : (q11EdgeS001G021082Y ^ 2) = (q11EdgeS001G021082Y * q11EdgeS001G021082Y) := pow_two q11EdgeS001G021082Y
+  have hBridge16 : (q11EdgeS001G021082Y ^ 2) = N3.frac (29914762132917563040000000000) (2571421632592475760803939034481) := hBridge15.trans hBridge14
+  have hInt17 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (2571421632592475760803939034481 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt19 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : ((540908314807318531659344610310416413481 : Int) * 2571421632592475760803939034481 + (29914762132917563040000000000 : Int) * 64285540814811894020098475862025000000) * (64285540814811894020098475862025000000 : Int) = (541656183860641470735344610310416413481 : Int) * 64285540814811894020098475862025000000 * 2571421632592475760803939034481 := rfl
+  have hBridge21 : ((q11EdgeS001G021082F00U ^ 2) + (q11EdgeS001G021082Y ^ 2)) = N3.frac (541656183860641470735344610310416413481) (64285540814811894020098475862025000000) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge8 hBridge16).trans (N3.add hInt17 hInt18 hInt19 hInt20)
+  have hBridge22 : q11EdgeS001G021082F00LogArgument = N3.frac (541656183860641470735344610310416413481) (64285540814811894020098475862025000000) := rfl
+  have hInt23 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt24 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (541656183860641470735344610310416413481 : Int) * 64285540814811894020098475862025000000 = (541656183860641470735344610310416413481 : Int) * 64285540814811894020098475862025000000 := rfl
+  have hBridge26 : ((q11EdgeS001G021082F00U ^ 2) + (q11EdgeS001G021082Y ^ 2)) = q11EdgeS001G021082F00LogArgument := by simpa only [hBridge21, hBridge22] using N3.eq hInt23 hInt24 hInt25
+  exact hBridge26
+theorem q11EdgeS001G021082F00AtanArgument_exact : q11EdgeS001G021082F00U / q11EdgeS001G021082Y = q11EdgeS001G021082F00AtanArgument := by
+  have hBridge1 : q11EdgeS001G021082F00U = N3.frac (23257435688556004941) (8017826439554045000) := rfl
+  have hBridge2 : q11EdgeS001G021082Y = N3.frac (172958845200000) (1603565287910809) := rfl
+  have hInt3 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1603565287910809 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (288264742000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (172958845200000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (23257435688556004941 : Int) * 1603565287910809 * (288264742000000000 : Int) = (7752478562852001647 : Int) * 8017826439554045000 * (172958845200000 : Int) := rfl
+  have hBridge8 : (q11EdgeS001G021082F00U / q11EdgeS001G021082Y) = N3.frac (7752478562852001647) (288264742000000000) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge1 hBridge2).trans (N3.div hInt3 hInt6 hInt4 hInt5 hInt7)
+  have hBridge9 : q11EdgeS001G021082F00AtanArgument = N3.frac (7752478562852001647) (288264742000000000) := rfl
+  have hInt10 : (288264742000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (288264742000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (7752478562852001647 : Int) * 288264742000000000 = (7752478562852001647 : Int) * 288264742000000000 := rfl
+  have hBridge13 : (q11EdgeS001G021082F00U / q11EdgeS001G021082Y) = q11EdgeS001G021082F00AtanArgument := by simpa only [hBridge8, hBridge9] using N3.eq hInt10 hInt11 hInt12
+  exact hBridge13
+def q11EdgeS001G021082F00LogK : Int := 3
+def q11EdgeS001G021082F00LogDown : Rat := ((579015577281 : Rat) / 549755813888)
+def q11EdgeS001G021082F00LogUp : Rat := ((1158031154563 : Rat) / 1099511627776)
+def q11EdgeS001G021082F00LogY : Rat := ((29259763393 : Rat) / 1128771391169)
+theorem q11EdgeS001G021082F00LogK_exact : logRed q11EdgeS001G021082F00LogArgument = q11EdgeS001G021082F00LogK := by
+  have hBridge1 : q11EdgeS001G021082F00LogArgument = N3.frac (541656183860641470735344610310416413481) (64285540814811894020098475862025000000) := rfl
+  have hInt2 : (64285540814811894020098475862025000000 : Nat) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.natNe0 _ rfl
+  have hInt3 : (-29872745604838747688949272317561535079 : Int) * 541656183860641470735344610310416413481 + (251701349645152746390021843453273081118 : Int) * 64285540814811894020098475862025000000 = 1 := rfl
+  have hBridge4 : q11EdgeS001G021082F00LogArgument.num = (541656183860641470735344610310416413481 : Int) ∧ q11EdgeS001G021082F00LogArgument.den = (64285540814811894020098475862025000000 : Nat) := N3.canonical hInt2 (-29872745604838747688949272317561535079) (251701349645152746390021843453273081118) hInt3 hBridge1
+  have hInt5 : (2 : Nat) ^ 128 ≤ 541656183860641470735344610310416413481 := Nat.le_of_ble_eq_true rfl
+  have hInt6 : (541656183860641470735344610310416413481 : Nat) < 2 ^ (128 + 1) := Nat.le_of_ble_eq_true rfl
+  have hBridge7 : Nat.log2 541656183860641470735344610310416413481 = 128 := N3.log2 hInt5 hInt6
+  have hInt8 : (2 : Nat) ^ 125 ≤ 64285540814811894020098475862025000000 := Nat.le_of_ble_eq_true rfl
+  have hInt9 : (64285540814811894020098475862025000000 : Nat) < 2 ^ (125 + 1) := Nat.le_of_ble_eq_true rfl
+  have hBridge10 : Nat.log2 64285540814811894020098475862025000000 = 125 := N3.log2 hInt8 hInt9
+  have hBridge11 : (8 : Rat) = N3.frac (8) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (8 : Int)
+  have hInt12 : 0 ≤ (3 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 3 rfl
+  have hInt13 : ((2 : Int) ^ 3) = 8 := rfl
+  have hBridge14 : pow2z (3 : Int) = (8 : Rat) := by rw [root129_pow2z_nonneg _ hInt12]; exact_mod_cast hInt13
+  have hBridge15 : pow2z (3 : Int) = (8 : Rat) := hBridge14
+  have hBridge16 : pow2z (3 : Int) = N3.frac (8) (1) := hBridge15.trans hBridge11
+  have hInt17 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt19 : (514284326518495152160787806896200000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (8 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (541656183860641470735344610310416413481 : Int) * 1 * (514284326518495152160787806896200000000 : Int) = (541656183860641470735344610310416413481 : Int) * 64285540814811894020098475862025000000 * (8 : Int) := rfl
+  have hBridge22 : (q11EdgeS001G021082F00LogArgument / pow2z (3 : Int)) = N3.frac (541656183860641470735344610310416413481) (514284326518495152160787806896200000000) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge1 hBridge16).trans (N3.div hInt17 hInt20 hInt18 hInt19 hInt21)
+  have hBridge23 : (4 : Rat) = N3.frac (4) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (4 : Int)
+  have hBridge24 : (3 : Rat) = N3.frac (3) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (3 : Int)
+  have hInt25 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt28 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt29 : (4 : Int) * 1 * (3 : Int) = (4 : Int) * 1 * (3 : Int) := rfl
+  have hBridge30 : ((4 : Rat) / (3 : Rat)) = N3.frac (4) (3) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge23 hBridge24).trans (N3.div hInt25 hInt28 hInt26 hInt27 hInt29)
+  have hBridge31 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge32 : (3 : Rat) = N3.frac (3) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (3 : Int)
+  have hInt33 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt34 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt35 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt36 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt37 : (2 : Int) * 1 * (3 : Int) = (2 : Int) * 1 * (3 : Int) := rfl
+  have hBridge38 : ((2 : Rat) / (3 : Rat)) = N3.frac (2) (3) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge31 hBridge32).trans (N3.div hInt33 hInt36 hInt34 hInt35 hInt37)
+  have hInt39 : 0 < (514284326518495152160787806896200000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 514284326518495152160787806896199999999 rfl
+  have hInt40 : 0 < (3 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 2 rfl
+  have hInt41 : (541656183860641470735344610310416413481 : Int) * 3 ≤ (4 : Int) * 514284326518495152160787806896200000000 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 432168754492056196437117396653550759557 rfl
+  have hBridge42 : (q11EdgeS001G021082F00LogArgument / pow2z (3 : Int)) ≤ ((4 : Rat) / (3 : Rat)) := by simpa only [hBridge22, hBridge30] using N3.le hInt39 hInt40 hInt41
+  have hInt43 : 0 < (3 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 2 rfl
+  have hInt44 : 0 < (514284326518495152160787806896200000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 514284326518495152160787806896199999999 rfl
+  have hInt45 : (2 : Int) * 514284326518495152160787806896200000000 ≤ (541656183860641470735344610310416413481 : Int) * 3 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 596399898544934107884458217138849240443 rfl
+  have hBridge46 : ((2 : Rat) / (3 : Rat)) ≤ (q11EdgeS001G021082F00LogArgument / pow2z (3 : Int)) := by simpa only [hBridge38, hBridge22] using N3.le hInt43 hInt44 hInt45
+  have hInt47 : (128 : Int) - 125 = 3 := rfl
+  have he : (Nat.log2 q11EdgeS001G021082F00LogArgument.num.natAbs : Int) - (Nat.log2 q11EdgeS001G021082F00LogArgument.den : Int) = 3 := by
+    rw [hBridge4.1, hBridge4.2]
+    change ((Nat.log2 541656183860641470735344610310416413481 : Int) - (Nat.log2 64285540814811894020098475862025000000 : Int)) = 3
+    rw [hBridge7, hBridge10]
+    exact hInt47
+  exact root129_logRed_middle q11EdgeS001G021082F00LogArgument (3) he hBridge42 hBridge46
+theorem q11EdgeS001G021082F00LogDown_exact : rdn (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK) = q11EdgeS001G021082F00LogDown := by
+  have hBridge1 : (8 : Rat) = N3.frac (8) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (8 : Int)
+  have hInt2 : 0 ≤ (3 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 3 rfl
+  have hInt3 : ((2 : Int) ^ 3) = 8 := rfl
+  have hBridge4 : pow2z (3 : Int) = (8 : Rat) := by rw [root129_pow2z_nonneg _ hInt2]; exact_mod_cast hInt3
+  have hBridge5 : pow2z (3 : Int) = (8 : Rat) := hBridge4
+  have hBridge6 : pow2z (3 : Int) = N3.frac (8) (1) := hBridge5.trans hBridge1
+  have hBridge7 : pow2z q11EdgeS001G021082F00LogK = pow2z (3 : Int) := by simp only [q11EdgeS001G021082F00LogK]
+  have hBridge8 : pow2z q11EdgeS001G021082F00LogK = N3.frac (8) (1) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogArgument = N3.frac (541656183860641470735344610310416413481) (64285540814811894020098475862025000000) := rfl
+  have hInt10 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (514284326518495152160787806896200000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (8 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (541656183860641470735344610310416413481 : Int) * 1 * (514284326518495152160787806896200000000 : Int) = (541656183860641470735344610310416413481 : Int) * 64285540814811894020098475862025000000 * (8 : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK) = N3.frac (541656183860641470735344610310416413481) (514284326518495152160787806896200000000) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge9 hBridge8).trans (N3.div hInt10 hInt13 hInt11 hInt12 hInt14)
+  have hInt16 : 0 < (514284326518495152160787806896200000000 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt17 : (1158031154562 : Int) * 514284326518495152160787806896200000000 ≤ (541656183860641470735344610310416413481 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 196708524192447095215951744417780448256 rfl
+  have hInt18 : (541656183860641470735344610310416413481 : Int) * 1099511627776 < ((1158031154562 : Int)+1) * 514284326518495152160787806896200000000 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 317575802326048056944836062478419551743 rfl
+  have hBridge19 : (rdn (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK)) = N3.frac (1158031154562) 1099511627776 := root129_rdn_cert (1158031154562 : Int) hInt16 hBridge15 hInt17 hInt18
+  have hBridge20 : q11EdgeS001G021082F00LogDown = N3.frac (579015577281) (549755813888) := rfl
+  have hInt21 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt23 : (1158031154562 : Int) * 549755813888 = (579015577281 : Int) * 1099511627776 := rfl
+  have hBridge24 : (rdn (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK)) = q11EdgeS001G021082F00LogDown := by simpa only [hBridge19, hBridge20] using N3.eq hInt21 hInt22 hInt23
+  exact hBridge24
+theorem q11EdgeS001G021082F00LogUp_exact : rup (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK) = q11EdgeS001G021082F00LogUp := by
+  have hBridge1 : (8 : Rat) = N3.frac (8) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (8 : Int)
+  have hInt2 : 0 ≤ (3 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 3 rfl
+  have hInt3 : ((2 : Int) ^ 3) = 8 := rfl
+  have hBridge4 : pow2z (3 : Int) = (8 : Rat) := by rw [root129_pow2z_nonneg _ hInt2]; exact_mod_cast hInt3
+  have hBridge5 : pow2z (3 : Int) = (8 : Rat) := hBridge4
+  have hBridge6 : pow2z (3 : Int) = N3.frac (8) (1) := hBridge5.trans hBridge1
+  have hBridge7 : pow2z q11EdgeS001G021082F00LogK = pow2z (3 : Int) := by simp only [q11EdgeS001G021082F00LogK]
+  have hBridge8 : pow2z q11EdgeS001G021082F00LogK = N3.frac (8) (1) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogArgument = N3.frac (541656183860641470735344610310416413481) (64285540814811894020098475862025000000) := rfl
+  have hInt10 : (64285540814811894020098475862025000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (514284326518495152160787806896200000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (8 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (541656183860641470735344610310416413481 : Int) * 1 * (514284326518495152160787806896200000000 : Int) = (541656183860641470735344610310416413481 : Int) * 64285540814811894020098475862025000000 * (8 : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK) = N3.frac (541656183860641470735344610310416413481) (514284326518495152160787806896200000000) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge9 hBridge8).trans (N3.div hInt10 hInt13 hInt11 hInt12 hInt14)
+  have hInt16 : 0 < (514284326518495152160787806896200000000 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt17 : ((1158031154563 : Int)-1) * 514284326518495152160787806896200000000 < (541656183860641470735344610310416413481 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 196708524192447095215951744417780448255 rfl
+  have hInt18 : (541656183860641470735344610310416413481 : Int) * 1099511627776 ≤ (1158031154563 : Int) * 514284326518495152160787806896200000000 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 317575802326048056944836062478419551744 rfl
+  have hBridge19 : (rup (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK)) = N3.frac (1158031154563) 1099511627776 := root129_rup_cert (1158031154563 : Int) hInt16 hBridge15 hInt17 hInt18
+  have hBridge20 : q11EdgeS001G021082F00LogUp = N3.frac (1158031154563) (1099511627776) := rfl
+  have hInt21 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt23 : (1158031154563 : Int) * 1099511627776 = (1158031154563 : Int) * 1099511627776 := rfl
+  have hBridge24 : (rup (q11EdgeS001G021082F00LogArgument / pow2z q11EdgeS001G021082F00LogK)) = q11EdgeS001G021082F00LogUp := by simpa only [hBridge19, hBridge20] using N3.eq hInt21 hInt22 hInt23
+  exact hBridge24
+theorem q11EdgeS001G021082F00LogY_exact : logCoordinate q11EdgeS001G021082F00LogDown = q11EdgeS001G021082F00LogY := by
+  have hBridge1 : q11EdgeS001G021082F00LogDown = N3.frac (579015577281) (549755813888) := rfl
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt3 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : ((579015577281 : Int) * 1 - (1 : Int) * 549755813888) * (549755813888 : Int) = (29259763393 : Int) * 549755813888 * 1 := rfl
+  have hBridge7 : (q11EdgeS001G021082F00LogDown - (1 : Rat)) = N3.frac (29259763393) (549755813888) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge1 hBridge2).trans (N3.sub hInt3 hInt4 hInt5 hInt6)
+  have hBridge8 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt9 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : ((579015577281 : Int) * 1 + (1 : Int) * 549755813888) * (549755813888 : Int) = (1128771391169 : Int) * 549755813888 * 1 := rfl
+  have hBridge13 : (q11EdgeS001G021082F00LogDown + (1 : Rat)) = N3.frac (1128771391169) (549755813888) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge1 hBridge8).trans (N3.add hInt9 hInt10 hInt11 hInt12)
+  have hInt14 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (29259763393 : Int) * 549755813888 * (1128771391169 : Int) = (29259763393 : Int) * 549755813888 * (1128771391169 : Int) := rfl
+  have hBridge19 : ((q11EdgeS001G021082F00LogDown - (1 : Rat)) / (q11EdgeS001G021082F00LogDown + (1 : Rat))) = N3.frac (29259763393) (1128771391169) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge7 hBridge13).trans (N3.div hInt14 hInt17 hInt15 hInt16 hInt18)
+  have hBridge20 : logCoordinate q11EdgeS001G021082F00LogDown = ((q11EdgeS001G021082F00LogDown - (1 : Rat)) / (q11EdgeS001G021082F00LogDown + (1 : Rat))) := by simp only [logCoordinate]
+  have hBridge21 : logCoordinate q11EdgeS001G021082F00LogDown = N3.frac (29259763393) (1128771391169) := hBridge20.trans hBridge19
+  have hBridge22 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt23 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt24 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (29259763393 : Int) * 1128771391169 = (29259763393 : Int) * 1128771391169 := rfl
+  have hBridge26 : logCoordinate q11EdgeS001G021082F00LogDown = q11EdgeS001G021082F00LogY := by simpa only [hBridge21, hBridge22] using N3.eq hInt23 hInt24 hInt25
+  exact hBridge26
+def q11EdgeS001G021082F00LogH0 : Rat := ((1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324 : Rat) / 1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495)
+def q11EdgeS001G021082F00LogH1 : Rat := ((435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621 : Rat) / 1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295)
+def q11EdgeS001G021082F00LogH2 : Rat := ((204870608673823461759998423576589637819951083646999887840298733419116950944 : Rat) / 1023861377802824347746989381311426707529128040136298753721475535658678858095)
+def q11EdgeS001G021082F00LogH3 : Rat := ((160800059510190474278926822330991451109829577651695 : Rat) / 1125012140656476301933658631917189064485610475657653)
+def q11EdgeS001G021082F00LogH4 : Rat := ((14023078592521924808904212 : Rat) / 126138360498638361507469539)
+def q11EdgeS001G021082F00LogH5 : Rat := ((1 : Rat) / 11)
+def q11EdgeS001G021082F00LogH6 : Rat := ((0 : Rat) / 1)
+def q11EdgeS001G021082F00LogP0 : Rat := ((1 : Rat) / 1)
+def q11EdgeS001G021082F00LogP1 : Rat := ((856133753814342872449 : Rat) / 1274124853521599611186561)
+def q11EdgeS001G021082F00LogP2 : Rat := ((732965004420237848900279656102488283257601 : Rat) / 1623394142361437665127934533791037611090347006721)
+def q11EdgeS001G021082F00LogP3 : Rat := ((627516080648844645835813816509815217493755210430914553352734849 : Rat) / 2068406823844089591408059356184700419250763717447068189336314213451876481)
+def q11EdgeS001G021082F00LogP4 : Rat := ((537237697704759289376889597120892173263604246385599916566167023535602257444524275201 : Rat) / 2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841)
+def q11EdgeS001G021082F00LogP5 : Rat := ((459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249 : Rat) / 3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801)
+def q11EdgeS001G021082F00LogP6 : Rat := ((393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801 : Rat) / 4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361)
+theorem q11EdgeS001G021082F00LogH6_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 6 0 = q11EdgeS001G021082F00LogH6 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH6 = N3.frac (0) (1) := rfl
+  have hBridge10 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hInt11 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (0 : Int) * 1 = (0 : Int) * 1 := rfl
+  have hBridge14 : (0 : Rat) = q11EdgeS001G021082F00LogH6 := by simpa only [hBridge10, hBridge9] using N3.eq hInt11 hInt12 hInt13
+  rw [q11HornerZero082_exact]; exact hBridge14
+theorem q11EdgeS001G021082F00LogH5_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 5 1 = q11EdgeS001G021082F00LogH5 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH5 = N3.frac (1) (11) := rfl
+  have hBridge10 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge11 : (11 : Rat) = N3.frac (11) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (11 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) * 1 * (11 : Int) = (1 : Int) * 1 * (11 : Int) := rfl
+  have hBridge17 : ((1 : Rat) / (11 : Rat)) = N3.frac (1) (11) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge10 hBridge11).trans (N3.div hInt12 hInt15 hInt13 hInt14 hInt16)
+  have hBridge18 : q11EdgeS001G021082F00LogH6 = N3.frac (0) (1) := rfl
+  have hInt19 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (856133753814342872449 : Int) * (0 : Int) * (1 : Int) = (0 : Int) * 1274124853521599611186561 * 1 := rfl
+  have hBridge23 : ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH6) = N3.frac (0) (1) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge8 hBridge18).trans (N3.mul hInt19 hInt20 hInt21 hInt22)
+  have hInt24 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : ((1 : Int) * 1 + (0 : Int) * 11) * (11 : Int) = (1 : Int) * 11 * 1 := rfl
+  have hBridge28 : (((1 : Rat) / (11 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH6)) = N3.frac (1) (11) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge23).trans (N3.add hInt24 hInt25 hInt26 hInt27)
+  have hInt29 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (1 : Int) * 11 = (1 : Int) * 11 := rfl
+  have hBridge32 : (((1 : Rat) / (11 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH6)) = q11EdgeS001G021082F00LogH5 := by simpa only [hBridge28, hBridge9] using N3.eq hInt29 hInt30 hInt31
+  exact q11HornerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 5 0 q11EdgeS001G021082F00LogH6 q11EdgeS001G021082F00LogH5 q11EdgeS001G021082F00LogH6_exact hBridge32
+theorem q11EdgeS001G021082F00LogH4_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 4 2 = q11EdgeS001G021082F00LogH4 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH4 = N3.frac (14023078592521924808904212) (126138360498638361507469539) := rfl
+  have hBridge10 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge11 : (9 : Rat) = N3.frac (9) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (9 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (9 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (9 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) * 1 * (9 : Int) = (1 : Int) * 1 * (9 : Int) := rfl
+  have hBridge17 : ((1 : Rat) / (9 : Rat)) = N3.frac (1) (9) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge10 hBridge11).trans (N3.div hInt12 hInt15 hInt13 hInt14 hInt16)
+  have hBridge18 : q11EdgeS001G021082F00LogH5 = N3.frac (1) (11) := rfl
+  have hInt19 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (14015373388737595723052171 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (856133753814342872449 : Int) * (1 : Int) * (14015373388737595723052171 : Int) = (856133753814342872449 : Int) * 1274124853521599611186561 * 11 := rfl
+  have hBridge23 : ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH5) = N3.frac (856133753814342872449) (14015373388737595723052171) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge8 hBridge18).trans (N3.mul hInt19 hInt20 hInt21 hInt22)
+  have hInt24 : (9 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (14015373388737595723052171 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (126138360498638361507469539 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : ((1 : Int) * 14015373388737595723052171 + (856133753814342872449 : Int) * 9) * (126138360498638361507469539 : Int) = (14023078592521924808904212 : Int) * 9 * 14015373388737595723052171 := rfl
+  have hBridge28 : (((1 : Rat) / (9 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH5)) = N3.frac (14023078592521924808904212) (126138360498638361507469539) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge23).trans (N3.add hInt24 hInt25 hInt26 hInt27)
+  have hInt29 : (126138360498638361507469539 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (126138360498638361507469539 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (14023078592521924808904212 : Int) * 126138360498638361507469539 = (14023078592521924808904212 : Int) * 126138360498638361507469539 := rfl
+  have hBridge32 : (((1 : Rat) / (9 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH5)) = q11EdgeS001G021082F00LogH4 := by simpa only [hBridge28, hBridge9] using N3.eq hInt29 hInt30 hInt31
+  exact q11HornerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 4 1 q11EdgeS001G021082F00LogH5 q11EdgeS001G021082F00LogH4 q11EdgeS001G021082F00LogH5_exact hBridge32
+theorem q11EdgeS001G021082F00LogH3_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 3 3 = q11EdgeS001G021082F00LogH3 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH3 = N3.frac (160800059510190474278926822330991451109829577651695) (1125012140656476301933658631917189064485610475657653) := rfl
+  have hBridge10 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge11 : (7 : Rat) = N3.frac (7) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (7 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (7 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (7 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) * 1 * (7 : Int) = (1 : Int) * 1 * (7 : Int) := rfl
+  have hBridge17 : ((1 : Rat) / (7 : Rat)) = N3.frac (1) (7) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge10 hBridge11).trans (N3.div hInt12 hInt15 hInt13 hInt14 hInt16)
+  have hBridge18 : q11EdgeS001G021082F00LogH4 = N3.frac (14023078592521924808904212) (126138360498638361507469539) := rfl
+  have hInt19 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (126138360498638361507469539 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (160716020093782328847665518845312723497944353665379 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (856133753814342872449 : Int) * (14023078592521924808904212 : Int) * (160716020093782328847665518845312723497944353665379 : Int) = (12005630915449347323043355096961087412174855188 : Int) * 1274124853521599611186561 * 126138360498638361507469539 := rfl
+  have hBridge23 : ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH4) = N3.frac (12005630915449347323043355096961087412174855188) (160716020093782328847665518845312723497944353665379) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge8 hBridge18).trans (N3.mul hInt19 hInt20 hInt21 hInt22)
+  have hInt24 : (7 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (160716020093782328847665518845312723497944353665379 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1125012140656476301933658631917189064485610475657653 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : ((1 : Int) * 160716020093782328847665518845312723497944353665379 + (12005630915449347323043355096961087412174855188 : Int) * 7) * (1125012140656476301933658631917189064485610475657653 : Int) = (160800059510190474278926822330991451109829577651695 : Int) * 7 * 160716020093782328847665518845312723497944353665379 := rfl
+  have hBridge28 : (((1 : Rat) / (7 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH4)) = N3.frac (160800059510190474278926822330991451109829577651695) (1125012140656476301933658631917189064485610475657653) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge23).trans (N3.add hInt24 hInt25 hInt26 hInt27)
+  have hInt29 : (1125012140656476301933658631917189064485610475657653 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (1125012140656476301933658631917189064485610475657653 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (160800059510190474278926822330991451109829577651695 : Int) * 1125012140656476301933658631917189064485610475657653 = (160800059510190474278926822330991451109829577651695 : Int) * 1125012140656476301933658631917189064485610475657653 := rfl
+  have hBridge32 : (((1 : Rat) / (7 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH4)) = q11EdgeS001G021082F00LogH3 := by simpa only [hBridge28, hBridge9] using N3.eq hInt29 hInt30 hInt31
+  exact q11HornerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 3 2 q11EdgeS001G021082F00LogH4 q11EdgeS001G021082F00LogH3 q11EdgeS001G021082F00LogH4_exact hBridge32
+theorem q11EdgeS001G021082F00LogH2_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 2 4 = q11EdgeS001G021082F00LogH2 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH2 = N3.frac (204870608673823461759998423576589637819951083646999887840298733419116950944) (1023861377802824347746989381311426707529128040136298753721475535658678858095) := rfl
+  have hBridge10 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge11 : (5 : Rat) = N3.frac (5) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (5 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (5 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (5 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) * 1 * (5 : Int) = (1 : Int) * 1 * (5 : Int) := rfl
+  have hBridge17 : ((1 : Rat) / (5 : Rat)) = N3.frac (1) (5) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge10 hBridge11).trans (N3.div hInt12 hInt15 hInt13 hInt14 hInt16)
+  have hBridge18 : q11EdgeS001G021082F00LogH3 = N3.frac (160800059510190474278926822330991451109829577651695) (1125012140656476301933658631917189064485610475657653) := rfl
+  have hInt19 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (1125012140656476301933658631917189064485610475657653 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (204772275560564869549397876262285341505825608027259750744295107131735771619 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (856133753814342872449 : Int) * (160800059510190474278926822330991451109829577651695 : Int) * (204772275560564869549397876262285341505825608027259750744295107131735771619 : Int) = (19666622651718442120109462860859262825095123948027419200725257476235865 : Int) * 1274124853521599611186561 * 1125012140656476301933658631917189064485610475657653 := rfl
+  have hBridge23 : ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH3) = N3.frac (19666622651718442120109462860859262825095123948027419200725257476235865) (204772275560564869549397876262285341505825608027259750744295107131735771619) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge8 hBridge18).trans (N3.mul hInt19 hInt20 hInt21 hInt22)
+  have hInt24 : (5 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (204772275560564869549397876262285341505825608027259750744295107131735771619 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1023861377802824347746989381311426707529128040136298753721475535658678858095 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : ((1 : Int) * 204772275560564869549397876262285341505825608027259750744295107131735771619 + (19666622651718442120109462860859262825095123948027419200725257476235865 : Int) * 5) * (1023861377802824347746989381311426707529128040136298753721475535658678858095 : Int) = (204870608673823461759998423576589637819951083646999887840298733419116950944 : Int) * 5 * 204772275560564869549397876262285341505825608027259750744295107131735771619 := rfl
+  have hBridge28 : (((1 : Rat) / (5 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH3)) = N3.frac (204870608673823461759998423576589637819951083646999887840298733419116950944) (1023861377802824347746989381311426707529128040136298753721475535658678858095) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge23).trans (N3.add hInt24 hInt25 hInt26 hInt27)
+  have hInt29 : (1023861377802824347746989381311426707529128040136298753721475535658678858095 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (1023861377802824347746989381311426707529128040136298753721475535658678858095 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (204870608673823461759998423576589637819951083646999887840298733419116950944 : Int) * 1023861377802824347746989381311426707529128040136298753721475535658678858095 = (204870608673823461759998423576589637819951083646999887840298733419116950944 : Int) * 1023861377802824347746989381311426707529128040136298753721475535658678858095 := rfl
+  have hBridge32 : (((1 : Rat) / (5 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH3)) = q11EdgeS001G021082F00LogH2 := by simpa only [hBridge28, hBridge9] using N3.eq hInt29 hInt30 hInt31
+  exact q11HornerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 2 3 q11EdgeS001G021082F00LogH3 q11EdgeS001G021082F00LogH2 q11EdgeS001G021082F00LogH3_exact hBridge32
+theorem q11EdgeS001G021082F00LogH1_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 1 5 = q11EdgeS001G021082F00LogH1 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH1 = N3.frac (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621) (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295) := rfl
+  have hBridge10 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge11 : (3 : Rat) = N3.frac (3) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (3 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) * 1 * (3 : Int) = (1 : Int) * 1 * (3 : Int) := rfl
+  have hBridge17 : ((1 : Rat) / (3 : Rat)) = N3.frac (1) (3) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge10 hBridge11).trans (N3.div hInt12 hInt15 hInt13 hInt14 hInt16)
+  have hBridge18 : q11EdgeS001G021082F00LogH2 = N3.frac (204870608673823461759998423576589637819951083646999887840298733419116950944) (1023861377802824347746989381311426707529128040136298753721475535658678858095) := rfl
+  have hInt19 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (1023861377802824347746989381311426707529128040136298753721475535658678858095 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (856133753814342872449 : Int) * (204870608673823461759998423576589637819951083646999887840298733419116950944 : Int) * (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) = (175396643250149753123855848015875394868777269332750472905062178688304814708383821672803582141856 : Int) * 1274124853521599611186561 * 1023861377802824347746989381311426707529128040136298753721475535658678858095 := rfl
+  have hBridge23 : ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH2) = N3.frac (175396643250149753123855848015875394868777269332750472905062178688304814708383821672803582141856) (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge8 hBridge18).trans (N3.mul hInt19 hInt20 hInt21 hInt22)
+  have hInt24 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : ((1 : Int) * 1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 + (175396643250149753123855848015875394868777269332750472905062178688304814708383821672803582141856 : Int) * 3) * (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) = (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621 : Int) * 3 * 1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 := rfl
+  have hBridge28 : (((1 : Rat) / (3 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH2)) = N3.frac (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621) (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge23).trans (N3.add hInt24 hInt25 hInt26 hInt27)
+  have hInt29 : (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621 : Int) * 1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 = (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621 : Int) * 1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 := rfl
+  have hBridge32 : (((1 : Rat) / (3 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH2)) = q11EdgeS001G021082F00LogH1 := by simpa only [hBridge28, hBridge9] using N3.eq hInt29 hInt30 hInt31
+  exact q11HornerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 1 4 q11EdgeS001G021082F00LogH2 q11EdgeS001G021082F00LogH1 q11EdgeS001G021082F00LogH2_exact hBridge32
+theorem q11EdgeS001G021082F00LogH0_exact : hsum (q11EdgeS001G021082F00LogY ^ 2) 0 6 = q11EdgeS001G021082F00LogH0 := by
+  have hBridge1 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt2 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge8 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge7.trans hBridge6
+  have hBridge9 : q11EdgeS001G021082F00LogH0 = N3.frac (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324) (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495) := rfl
+  have hBridge10 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) * 1 * (1 : Int) = (1 : Int) * 1 * (1 : Int) := rfl
+  have hBridge17 : ((1 : Rat) / (1 : Rat)) = N3.frac (1) (1) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge10 hBridge11).trans (N3.div hInt12 hInt15 hInt13 hInt14 hInt16)
+  have hBridge18 : q11EdgeS001G021082F00LogH1 = N3.frac (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621) (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295) := rfl
+  have hInt19 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (856133753814342872449 : Int) * (435017805983065726962738370396820409329542505211294345285266959855683282075746868354771132745495621 : Int) * (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) = (372433427212361564960994014550934669246113478869375087745558446764981583071537491105718765306502942885748000671291045829 : Int) * 1274124853521599611186561 * 1304527228019446731628843543646413601804021183825884784437085693030984931783115453599294987490061295 := rfl
+  have hBridge23 : ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH1) = N3.frac (372433427212361564960994014550934669246113478869375087745558446764981583071537491105718765306502942885748000671291045829) (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge8 hBridge18).trans (N3.mul hInt19 hInt20 hInt21 hInt22)
+  have hInt24 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : ((1 : Int) * 1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 + (372433427212361564960994014550934669246113478869375087745558446764981583071537491105718765306502942885748000671291045829 : Int) * 1) * (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) = (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324 : Int) * 1 * 1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 := rfl
+  have hBridge28 : (((1 : Rat) / (1 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH1)) = N3.frac (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324) (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge23).trans (N3.add hInt24 hInt25 hInt26 hInt27)
+  have hInt29 : (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324 : Int) * 1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 = (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324 : Int) * 1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 := rfl
+  have hBridge32 : (((1 : Rat) / (1 : Rat)) + ((q11EdgeS001G021082F00LogY ^ 2) * q11EdgeS001G021082F00LogH1)) = q11EdgeS001G021082F00LogH0 := by simpa only [hBridge28, hBridge9] using N3.eq hInt29 hInt30 hInt31
+  exact q11HornerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 0 5 q11EdgeS001G021082F00LogH1 q11EdgeS001G021082F00LogH0 q11EdgeS001G021082F00LogH1_exact hBridge32
+theorem q11EdgeS001G021082F00LogP0_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (0 : Nat) = q11EdgeS001G021082F00LogP0 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP0 = N3.frac (1) (1) := rfl
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt3 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1 : Int) * 1 = (1 : Int) * 1 := rfl
+  have hBridge6 : (1 : Rat) = q11EdgeS001G021082F00LogP0 := by simpa only [hBridge2, hBridge1] using N3.eq hInt3 hInt4 hInt5
+  rw [pow_zero]; exact hBridge6
+theorem q11EdgeS001G021082F00LogP1_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (1 : Nat) = q11EdgeS001G021082F00LogP1 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP1 = N3.frac (856133753814342872449) (1274124853521599611186561) := rfl
+  have hBridge2 : q11EdgeS001G021082F00LogP0 = N3.frac (1) (1) := rfl
+  have hBridge3 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt4 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge10 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge9.trans hBridge8
+  have hInt11 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) * (856133753814342872449 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1 * 1274124853521599611186561 := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogP0 * (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (856133753814342872449 : Int) * 1274124853521599611186561 = (856133753814342872449 : Int) * 1274124853521599611186561 := rfl
+  have hBridge19 : (q11EdgeS001G021082F00LogP0 * (q11EdgeS001G021082F00LogY ^ 2)) = q11EdgeS001G021082F00LogP1 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 0 q11EdgeS001G021082F00LogP0 q11EdgeS001G021082F00LogP1 q11EdgeS001G021082F00LogP0_exact hBridge19
+theorem q11EdgeS001G021082F00LogP2_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (2 : Nat) = q11EdgeS001G021082F00LogP2 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP2 = N3.frac (732965004420237848900279656102488283257601) (1623394142361437665127934533791037611090347006721) := rfl
+  have hBridge2 : q11EdgeS001G021082F00LogP1 = N3.frac (856133753814342872449) (1274124853521599611186561) := rfl
+  have hBridge3 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt4 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge10 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge9.trans hBridge8
+  have hInt11 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1623394142361437665127934533791037611090347006721 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (856133753814342872449 : Int) * (856133753814342872449 : Int) * (1623394142361437665127934533791037611090347006721 : Int) = (732965004420237848900279656102488283257601 : Int) * 1274124853521599611186561 * 1274124853521599611186561 := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogP1 * (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (732965004420237848900279656102488283257601) (1623394142361437665127934533791037611090347006721) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (1623394142361437665127934533791037611090347006721 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1623394142361437665127934533791037611090347006721 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (732965004420237848900279656102488283257601 : Int) * 1623394142361437665127934533791037611090347006721 = (732965004420237848900279656102488283257601 : Int) * 1623394142361437665127934533791037611090347006721 := rfl
+  have hBridge19 : (q11EdgeS001G021082F00LogP1 * (q11EdgeS001G021082F00LogY ^ 2)) = q11EdgeS001G021082F00LogP2 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 1 q11EdgeS001G021082F00LogP1 q11EdgeS001G021082F00LogP2 q11EdgeS001G021082F00LogP1_exact hBridge19
+theorem q11EdgeS001G021082F00LogP3_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (3 : Nat) = q11EdgeS001G021082F00LogP3 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP3 = N3.frac (627516080648844645835813816509815217493755210430914553352734849) (2068406823844089591408059356184700419250763717447068189336314213451876481) := rfl
+  have hBridge2 : q11EdgeS001G021082F00LogP2 = N3.frac (732965004420237848900279656102488283257601) (1623394142361437665127934533791037611090347006721) := rfl
+  have hBridge3 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt4 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge10 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge9.trans hBridge8
+  have hInt11 : (1623394142361437665127934533791037611090347006721 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (2068406823844089591408059356184700419250763717447068189336314213451876481 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (732965004420237848900279656102488283257601 : Int) * (856133753814342872449 : Int) * (2068406823844089591408059356184700419250763717447068189336314213451876481 : Int) = (627516080648844645835813816509815217493755210430914553352734849 : Int) * 1623394142361437665127934533791037611090347006721 * 1274124853521599611186561 := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogP2 * (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (627516080648844645835813816509815217493755210430914553352734849) (2068406823844089591408059356184700419250763717447068189336314213451876481) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (2068406823844089591408059356184700419250763717447068189336314213451876481 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (2068406823844089591408059356184700419250763717447068189336314213451876481 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (627516080648844645835813816509815217493755210430914553352734849 : Int) * 2068406823844089591408059356184700419250763717447068189336314213451876481 = (627516080648844645835813816509815217493755210430914553352734849 : Int) * 2068406823844089591408059356184700419250763717447068189336314213451876481 := rfl
+  have hBridge19 : (q11EdgeS001G021082F00LogP2 * (q11EdgeS001G021082F00LogY ^ 2)) = q11EdgeS001G021082F00LogP3 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 2 q11EdgeS001G021082F00LogP2 q11EdgeS001G021082F00LogP3 q11EdgeS001G021082F00LogP2_exact hBridge19
+theorem q11EdgeS001G021082F00LogP4_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (4 : Nat) = q11EdgeS001G021082F00LogP4 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP4 = N3.frac (537237697704759289376889597120892173263604246385599916566167023535602257444524275201) (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841) := rfl
+  have hBridge2 : q11EdgeS001G021082F00LogP3 = N3.frac (627516080648844645835813816509815217493755210430914553352734849) (2068406823844089591408059356184700419250763717447068189336314213451876481) := rfl
+  have hBridge3 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt4 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge10 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge9.trans hBridge8
+  have hInt11 : (2068406823844089591408059356184700419250763717447068189336314213451876481 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (627516080648844645835813816509815217493755210430914553352734849 : Int) * (856133753814342872449 : Int) * (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 : Int) = (537237697704759289376889597120892173263604246385599916566167023535602257444524275201 : Int) * 2068406823844089591408059356184700419250763717447068189336314213451876481 * 1274124853521599611186561 := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogP3 * (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (537237697704759289376889597120892173263604246385599916566167023535602257444524275201) (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (537237697704759289376889597120892173263604246385599916566167023535602257444524275201 : Int) * 2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 = (537237697704759289376889597120892173263604246385599916566167023535602257444524275201 : Int) * 2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 := rfl
+  have hBridge19 : (q11EdgeS001G021082F00LogP3 * (q11EdgeS001G021082F00LogY ^ 2)) = q11EdgeS001G021082F00LogP4 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 3 q11EdgeS001G021082F00LogP3 q11EdgeS001G021082F00LogP4 q11EdgeS001G021082F00LogP3_exact hBridge19
+theorem q11EdgeS001G021082F00LogP5_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (5 : Nat) = q11EdgeS001G021082F00LogP5 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP5 = N3.frac (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249) (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801) := rfl
+  have hBridge2 : q11EdgeS001G021082F00LogP4 = N3.frac (537237697704759289376889597120892173263604246385599916566167023535602257444524275201) (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841) := rfl
+  have hBridge3 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt4 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge10 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge9.trans hBridge8
+  have hInt11 : (2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (537237697704759289376889597120892173263604246385599916566167023535602257444524275201 : Int) * (856133753814342872449 : Int) * (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 : Int) = (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249 : Int) * 2635408541453427740664330391204875963240446836011888453408253925315121074309324148685444419171841 * 1274124853521599611186561 := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogP4 * (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249) (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249 : Int) * 3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 = (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249 : Int) * 3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 := rfl
+  have hBridge19 : (q11EdgeS001G021082F00LogP4 * (q11EdgeS001G021082F00LogY ^ 2)) = q11EdgeS001G021082F00LogP5 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 4 q11EdgeS001G021082F00LogP4 q11EdgeS001G021082F00LogP5 q11EdgeS001G021082F00LogP4_exact hBridge19
+theorem q11EdgeS001G021082F00LogP6_exact : (q11EdgeS001G021082F00LogY ^ 2) ^ (6 : Nat) = q11EdgeS001G021082F00LogP6 := by
+  have hBridge1 : q11EdgeS001G021082F00LogP6 = N3.frac (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801) (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361) := rfl
+  have hBridge2 : q11EdgeS001G021082F00LogP5 = N3.frac (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249) (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801) := rfl
+  have hBridge3 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hInt4 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge10 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge9.trans hBridge8
+  have hInt11 : (3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (459947326826550746312630736299059696881069454449926022594682808810961684297135687171979651886492116837249 : Int) * (856133753814342872449 : Int) * (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 : Int) = (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801 : Int) * 3357839521848921096959911819086561625900986994431002715659271692425152410871457172811551886188448088769431404038968828801 * 1274124853521599611186561 := rfl
+  have hBridge15 : (q11EdgeS001G021082F00LogP5 * (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801) (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801 : Int) * 4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 = (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801 : Int) * 4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 := rfl
+  have hBridge19 : (q11EdgeS001G021082F00LogP5 * (q11EdgeS001G021082F00LogY ^ 2)) = q11EdgeS001G021082F00LogP6 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00LogY ^ 2) 5 q11EdgeS001G021082F00LogP5 q11EdgeS001G021082F00LogP6 q11EdgeS001G021082F00LogP5_exact hBridge19
+def q11EdgeS001G021082F00LogPositive : QI := ⟨((73230797607 : Rat) / 34359738368), ((1171692761713 : Rat) / 549755813888)⟩
+theorem q11EdgeS001G021082F00LogPositive_exact : logPos q11EdgeS001G021082F00LogArgument q11EdgeS001G021082F00LogK = q11EdgeS001G021082F00LogPositive := by
+  refine q11LogPos082_exact q11EdgeS001G021082F00LogArgument q11EdgeS001G021082F00LogK q11EdgeS001G021082F00LogDown q11EdgeS001G021082F00LogUp q11EdgeS001G021082F00LogY q11EdgeS001G021082F00LogH0 q11EdgeS001G021082F00LogP6 q11EdgeS001G021082F00LogPositive
+    q11EdgeS001G021082F00LogDown_exact q11EdgeS001G021082F00LogUp_exact q11EdgeS001G021082F00LogY_exact q11EdgeS001G021082F00LogH0_exact q11EdgeS001G021082F00LogP6_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00LogDown = N3.frac (579015577281) (549755813888) := rfl
+  have hBridge5 : q11EdgeS001G021082F00LogUp = N3.frac (1158031154563) (1099511627776) := rfl
+  have hBridge6 : q11EdgeS001G021082F00LogY = N3.frac (29259763393) (1128771391169) := rfl
+  have hBridge7 : q11EdgeS001G021082F00LogH0 = N3.frac (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324) (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495) := rfl
+  have hBridge8 : q11EdgeS001G021082F00LogP6 = N3.frac (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801) (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361) := rfl
+  have hInt9 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt10 : 0 < (549755813888 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 549755813887 rfl
+  have hInt11 : (0 : Int) * 549755813888 < (579015577281 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 579015577280 rfl
+  have hBridge12 : (0 : Rat) < q11EdgeS001G021082F00LogDown := by simpa only [hBridge1, hBridge4] using N3.lt hInt9 hInt10 hInt11
+  have hInt13 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt14 : 0 < (1128771391169 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 1128771391168 rfl
+  have hInt15 : (0 : Int) * 1128771391169 ≤ (29259763393 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 29259763393 rfl
+  have hBridge16 : (0 : Rat) ≤ q11EdgeS001G021082F00LogY := by simpa only [hBridge1, hBridge6] using N3.le hInt13 hInt14 hInt15
+  have hInt17 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt19 : (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (29259763393 : Int) * (1662502996742428304560117344462398939490234675722215719339085046197215424964442838032823902428588306883754292999960861302324 : Int) * (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) = (48644444324836901955695176443285271754658390645676113341566922788834997749909542878913848952695411938425123768726850959966490081025332 : Int) * 1128771391169 * 1662130563315215942995156350447848004820988562243346344251339487750450443381371300541718183663281803940868544999289570256495 := rfl
+  have hBridge21 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0) = N3.frac (48644444324836901955695176443285271754658390645676113341566922788834997749909542878913848952695411938425123768726850959966490081025332) (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge6 hBridge7).trans (N3.mul hInt17 hInt18 hInt19 hInt20)
+  have hInt22 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt23 : (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt24 : (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (2 : Int) * (48644444324836901955695176443285271754658390645676113341566922788834997749909542878913848952695411938425123768726850959966490081025332 : Int) * (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) = (97288888649673803911390352886570543509316781291352226683133845577669995499819085757827697905390823876850247537453701919932980162050664 : Int) * 1 * 1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 := rfl
+  have hBridge26 : ((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) = N3.frac (97288888649673803911390352886570543509316781291352226683133845577669995499819085757827697905390823876850247537453701919932980162050664) (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge21).trans (N3.mul hInt22 hInt23 hInt24 hInt25)
+  have hInt27 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt28 : (4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt29 : (4829230305982417721256084190458279610667679835916488476097347897862065699448955491892270232213134902430357526614889225692048946611295362667352583141864579009 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (29259763393 : Int) * (393776431472887297788755793921959717429454511747735062164174713427217768917665967237389468923953417175813548693136867699052801 : Int) * (4829230305982417721256084190458279610667679835916488476097347897862065699448955491892270232213134902430357526614889225692048946611295362667352583141864579009 : Int) = (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * 1128771391169 * 4278306788924794669895911537366267782076327075112403518032954560694120549952571502541107234957984313160589465799766718194480153365641260080943361 := rfl
+  have hBridge31 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) = N3.frac (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793) (4829230305982417721256084190458279610667679835916488476097347897862065699448955491892270232213134902430357526614889225692048946611295362667352583141864579009) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge6 hBridge8).trans (N3.mul hInt27 hInt28 hInt29 hInt30)
+  have hInt32 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt33 : (1128771391169 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt34 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt35 : (29259763393 : Int) * (29259763393 : Int) * (1274124853521599611186561 : Int) = (856133753814342872449 : Int) * 1128771391169 * 1128771391169 := rfl
+  have hBridge36 : (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) = N3.frac (856133753814342872449) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge6 hBridge6).trans (N3.mul hInt32 hInt33 hInt34 hInt35)
+  have hBridge37 : (q11EdgeS001G021082F00LogY ^ 2) = (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogY) := pow_two q11EdgeS001G021082F00LogY
+  have hBridge38 : (q11EdgeS001G021082F00LogY ^ 2) = N3.frac (856133753814342872449) (1274124853521599611186561) := hBridge37.trans hBridge36
+  have hInt39 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt40 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt41 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt42 : ((1 : Int) * 1274124853521599611186561 - (856133753814342872449 : Int) * 1) * (1274124853521599611186561 : Int) = (1273268719767785268314112 : Int) * 1 * 1274124853521599611186561 := rfl
+  have hBridge43 : ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2)) = N3.frac (1273268719767785268314112) (1274124853521599611186561) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge2 hBridge38).trans (N3.sub hInt39 hInt40 hInt41 hInt42)
+  have hInt44 : (4829230305982417721256084190458279610667679835916488476097347897862065699448955491892270232213134902430357526614889225692048946611295362667352583141864579009 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt45 : (1274124853521599611186561 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt46 : (4825985359415001417944309253352461361283851543986241393734642210801600865444808847901286196892685223256479591340333418718222273168101374859724792597816803328 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt47 : (1273268719767785268314112 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt48 : (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * 1274124853521599611186561 * (4825985359415001417944309253352461361283851543986241393734642210801600865444808847901286196892685223256479591340333418718222273168101374859724792597816803328 : Int) = (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * 4829230305982417721256084190458279610667679835916488476097347897862065699448955491892270232213134902430357526614889225692048946611295362667352583141864579009 * (1273268719767785268314112 : Int) := rfl
+  have hBridge49 : ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))) = N3.frac (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793) (4825985359415001417944309253352461361283851543986241393734642210801600865444808847901286196892685223256479591340333418718222273168101374859724792597816803328) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge31 hBridge43).trans (N3.div hInt44 hInt47 hInt45 hInt46 hInt48)
+  have hInt50 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt51 : (4825985359415001417944309253352461361283851543986241393734642210801600865444808847901286196892685223256479591340333418718222273168101374859724792597816803328 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt52 : (2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt53 : (2 : Int) * (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * (2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 : Int) = (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * 1 * 4825985359415001417944309253352461361283851543986241393734642210801600865444808847901286196892685223256479591340333418718222273168101374859724792597816803328 := rfl
+  have hBridge54 : ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2)))) = N3.frac (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793) (2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge49).trans (N3.mul hInt50 hInt51 hInt52 hInt53)
+  have hInt55 : (10 : Nat) ^ 21 = 1000000000000000000000 := rfl
+  have hBridge56 : (10 : Rat) ^ 21 = 1000000000000000000000 := by exact_mod_cast hInt55
+  have hBridge57 : L2.lo = N3.frac (693147180559945309417) (1000000000000000000000) := by simp only [L2, hBridge56, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge58 : L2.hi = N3.frac (693147180559945309418) (1000000000000000000000) := by simp only [L2, hBridge56, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge59 : (3 : Rat) = N3.frac (3) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (3 : Int)
+  have hBridge60 : (q11EdgeS001G021082F00LogK : Rat) = (3 : Rat) := by simp only [q11EdgeS001G021082F00LogK, Int.cast_ofNat]
+  have hBridge61 : (q11EdgeS001G021082F00LogK : Rat) = N3.frac (3) (1) := hBridge60.trans hBridge59
+  have hInt62 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt63 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt64 : (0 : Int) * 1 ≤ (3 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 3 rfl
+  have hBridge65 : (0 : Rat) ≤ (q11EdgeS001G021082F00LogK : Rat) := by simpa only [hBridge1, hBridge61] using N3.le hInt62 hInt63 hInt64
+  have hInt66 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt67 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt68 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt69 : ((1158031154563 : Int) * 549755813888 - (579015577281 : Int) * 1099511627776) * (1099511627776 : Int) = (1 : Int) * 1099511627776 * 549755813888 := rfl
+  have hBridge70 : (q11EdgeS001G021082F00LogUp - q11EdgeS001G021082F00LogDown) = N3.frac (1) (1099511627776) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge5 hBridge4).trans (N3.sub hInt66 hInt67 hInt68 hInt69)
+  have hInt71 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt72 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt73 : (1158031154562 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt74 : (579015577281 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt75 : (1 : Int) * 549755813888 * (1158031154562 : Int) = (1 : Int) * 1099511627776 * (579015577281 : Int) := rfl
+  have hBridge76 : ((q11EdgeS001G021082F00LogUp - q11EdgeS001G021082F00LogDown) / q11EdgeS001G021082F00LogDown) = N3.frac (1) (1158031154562) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge70 hBridge4).trans (N3.div hInt71 hInt74 hInt72 hInt73 hInt75)
+  have hInt77 : (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt78 : (2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt79 : (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt80 : ((97288888649673803911390352886570543509316781291352226683133845577669995499819085757827697905390823876850247537453701919932980162050664 : Int) * 2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 - (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * 1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655) * (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) = (20645816449766796589763027334427343542585123699233640446605645217425412559176127202911142191145959828587545661644202178777562714597459312815186959813472585883 : Int) * 1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 * 2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 := rfl
+  have hBridge81 : (((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) - ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) = N3.frac (20645816449766796589763027334427343542585123699233640446605645217425412559176127202911142191145959828587545661644202178777562714597459312815186959813472585883) (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge26 hBridge54).trans (N3.sub hInt77 hInt78 hInt79 hInt80)
+  have hInt82 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt83 : (1000000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt84 : (1000000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt85 : (3 : Int) * (693147180559945309417 : Int) * (1000000000000000000000 : Int) = (2079441541679835928251 : Int) * 1 * 1000000000000000000000 := rfl
+  have hBridge86 : ((q11EdgeS001G021082F00LogK : Rat) * L2.lo) = N3.frac (2079441541679835928251) (1000000000000000000000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge61 hBridge57).trans (N3.mul hInt82 hInt83 hInt84 hInt85)
+  have hInt87 : (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt88 : (1000000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt89 : (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt90 : ((20645816449766796589763027334427343542585123699233640446605645217425412559176127202911142191145959828587545661644202178777562714597459312815186959813472585883 : Int) * 1000000000000000000000 + (2079441541679835928251 : Int) * 398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560) * (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 : Int) = (80925231686785910338021753922421423257594756187551348095785035133506714347637828426987551426743088004026479454626086952613327672066964298068550992896844213870520860099721131 : Int) * 398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 * 1000000000000000000000 := rfl
+  have hBridge91 : ((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) - ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogK : Rat) * L2.lo)) = N3.frac (80925231686785910338021753922421423257594756187551348095785035133506714347637828426987551426743088004026479454626086952613327672066964298068550992896844213870520860099721131) (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge81 hBridge86).trans (N3.add hInt87 hInt88 hInt89 hInt90)
+  have hInt92 : (1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt93 : (2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt94 : (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt95 : ((97288888649673803911390352886570543509316781291352226683133845577669995499819085757827697905390823876850247537453701919932980162050664 : Int) * 2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 + (11521805214636560827854126626014408838862977182795066822573898635993972044816255899174505723704803296718126717044869111839429287473913793 : Int) * 1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655) * (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) = (20645816449766796593565223055257408615776985485818395363430427687747784610625513752789152965935324275315132550466787266694544531222266119722198624679864137573 : Int) * 1876165428257829936640290834323682288584048278213259200514474859379779781281983351331406037495146450498418094153000966335096025307892655 * 2412992679707500708972154626676230680641925771993120696867321105400800432722404423950643098446342611628239795670166709359111136584050687429862396298908401664 := rfl
+  have hBridge96 : (((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) + ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) = N3.frac (20645816449766796593565223055257408615776985485818395363430427687747784610625513752789152965935324275315132550466787266694544531222266119722198624679864137573) (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge26 hBridge54).trans (N3.add hInt92 hInt93 hInt94 hInt95)
+  have hInt97 : (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt98 : (1158031154562 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt99 : (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt100 : ((20645816449766796593565223055257408615776985485818395363430427687747784610625513752789152965935324275315132550466787266694544531222266119722198624679864137573 : Int) * 1158031154562 + (1 : Int) * 398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560) * (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) = (20645816450110607544232026845499533469082532993349613347524766144485097715506595480972114094382678600167979644381291314230407484637333187699456748793084868453 : Int) * 398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 * 1158031154562 := rfl
+  have hBridge101 : ((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) + ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogUp - q11EdgeS001G021082F00LogDown) / q11EdgeS001G021082F00LogDown)) = N3.frac (20645816450110607544232026845499533469082532993349613347524766144485097715506595480972114094382678600167979644381291314230407484637333187699456748793084868453) (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge96 hBridge76).trans (N3.add hInt97 hInt98 hInt99 hInt100)
+  have hInt102 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt103 : (1000000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt104 : (500000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt105 : (3 : Int) * (693147180559945309418 : Int) * (500000000000000000000 : Int) = (1039720770839917964127 : Int) * 1 * 1000000000000000000000 := rfl
+  have hBridge106 : ((q11EdgeS001G021082F00LogK : Rat) * L2.hi) = N3.frac (1039720770839917964127) (500000000000000000000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge61 hBridge58).trans (N3.mul hInt102 hInt103 hInt104 hInt105)
+  have hInt107 : (398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt108 : (500000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt109 : (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt110 : ((20645816450110607544232026845499533469082532993349613347524766144485097715506595480972114094382678600167979644381291314230407484637333187699456748793084868453 : Int) * 500000000000000000000 + (1039720770839917964127 : Int) * 398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560) * (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 : Int) = (80925231686818698705833284120282847014903585097837365235967232149669231885830557635479293381301871436170263244877630830044131301836919589436752229773209624946855039612504149 : Int) * 398143792151737616980405513401578062305917752378864914983107982391132071399196729951856111243646530918659566285577507044253337536368363425927295389319886274560 * 500000000000000000000 := rfl
+  have hBridge111 : (((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) + ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogUp - q11EdgeS001G021082F00LogDown) / q11EdgeS001G021082F00LogDown)) + ((q11EdgeS001G021082F00LogK : Rat) * L2.hi)) = N3.frac (80925231686818698705833284120282847014903585097837365235967232149669231885830557635479293381301871436170263244877630830044131301836919589436752229773209624946855039612504149) (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge101 hBridge106).trans (N3.add hInt107 hInt108 hInt109 hInt110)
+  have hInt112 : 0 < (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt113 : (2343385523424 : Int) * 37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 ≤ (80925231686785910338021753922421423257594756187551348095785035133506714347637828426987551426743088004026479454626086952613327672066964298068550992896844213870520860099721131 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 33673214218900039251709355897359247826056627678744564123485940387051551588363406772269698184595586718240573221053215635837617912641299979382899248458924189207950429473734656 rfl
+  have hInt114 : (80925231686785910338021753922421423257594756187551348095785035133506714347637828426987551426743088004026479454626086952613327672066964298068550992896844213870520860099721131 : Int) * 1099511627776 < ((2343385523424 : Int)+1) * 37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 4296736662270006312980806132057605344902630627650481632196812450237502462005544066949977951769019272995118448942808214055316651602814269458128525333331810792049570526265343 rfl
+  have hBridge115 : (rdn ((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) - ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogK : Rat) * L2.lo))) = N3.frac (2343385523424) 1099511627776 := root129_rdn_cert (2343385523424 : Int) hInt112 hBridge91 hInt113 hInt114
+  have hInt116 : 0 < (37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt117 : ((2343385523426 : Int)-1) * 37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 < (80925231686818698705833284120282847014903585097837365235967232149669231885830557635479293381301871436170263244877630830044131301836919589436752229773209624946855039612504149 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 31754455002303764319012583343490846939964344905913336824583026926198438774729734243729817402902737226282850722086719558117478179392489853610962269790242096253397150543642623 rfl
+  have hInt118 : (80925231686818698705833284120282847014903585097837365235967232149669231885830557635479293381301871436170263244877630830044131301836919589436752229773209624946855039612504149 : Int) * 1099511627776 ≤ (2343385523426 : Int) * 37969950881170045564690162029416853170959258306395045755682752837289054050368950839219676136364605991235691669996023849892934564244114248841027773792256000000000000000000000 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 6215495878866281245677578685926006230994913400481708931099725911090615275639216595489858733461868764952840947909304291775456384851624395230065504002013903746602849456357376 rfl
+  have hBridge119 : (rup (((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) + ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogUp - q11EdgeS001G021082F00LogDown) / q11EdgeS001G021082F00LogDown)) + ((q11EdgeS001G021082F00LogK : Rat) * L2.hi))) = N3.frac (2343385523426) 1099511627776 := root129_rup_cert (2343385523426 : Int) hInt116 hBridge111 hInt117 hInt118
+  have hBridge120 : q11EdgeS001G021082F00LogPositive.lo = N3.frac (73230797607) (34359738368) := rfl
+  have hBridge121 : q11EdgeS001G021082F00LogPositive.hi = N3.frac (1171692761713) (549755813888) := rfl
+  have hInt122 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt123 : (34359738368 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt124 : (2343385523424 : Int) * 34359738368 = (73230797607 : Int) * 1099511627776 := rfl
+  have hBridge125 : (rdn ((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) - ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogK : Rat) * L2.lo))) = q11EdgeS001G021082F00LogPositive.lo := by simpa only [hBridge115, hBridge120] using N3.eq hInt122 hInt123 hInt124
+  have hInt126 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt127 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt128 : (2343385523426 : Int) * 549755813888 = (1171692761713 : Int) * 1099511627776 := rfl
+  have hBridge129 : (rup (((((2 : Rat) * (q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogH0)) + ((2 : Rat) * ((q11EdgeS001G021082F00LogY * q11EdgeS001G021082F00LogP6) / ((1 : Rat) - (q11EdgeS001G021082F00LogY ^ 2))))) + ((q11EdgeS001G021082F00LogUp - q11EdgeS001G021082F00LogDown) / q11EdgeS001G021082F00LogDown)) + ((q11EdgeS001G021082F00LogK : Rat) * L2.hi))) = q11EdgeS001G021082F00LogPositive.hi := by simpa only [hBridge119, hBridge121] using N3.eq hInt126 hInt127 hInt128
+  simp only [q11QIFields082, q11LogPosFinish082, rnd, add, smul,
+    if_neg (not_le_of_gt hBridge12), if_pos hBridge65, abs_of_nonneg hBridge16]
+  exact ⟨hBridge125, hBridge129⟩
+def q11EdgeS001G021082F00LogValue : QI := ⟨((73230797607 : Rat) / 34359738368), ((1171692761713 : Rat) / 549755813888)⟩
+theorem q11EdgeS001G021082F00LogValue_exact : logI q11EdgeS001G021082F00LogArgument = q11EdgeS001G021082F00LogValue := by
+  refine q11LogI082_exact q11EdgeS001G021082F00LogArgument q11EdgeS001G021082F00LogK q11EdgeS001G021082F00LogPositive q11EdgeS001G021082F00LogValue q11EdgeS001G021082F00LogK_exact q11EdgeS001G021082F00LogPositive_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00LogArgument = N3.frac (541656183860641470735344610310416413481) (64285540814811894020098475862025000000) := rfl
+  have hInt5 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt6 : 0 < (64285540814811894020098475862025000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 64285540814811894020098475862024999999 rfl
+  have hInt7 : (0 : Int) * 64285540814811894020098475862025000000 < (541656183860641470735344610310416413481 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 541656183860641470735344610310416413480 rfl
+  have hBridge8 : (0 : Rat) < q11EdgeS001G021082F00LogArgument := by simpa only [hBridge1, hBridge4] using N3.lt hInt5 hInt6 hInt7
+  have hBridge9 : q11EdgeS001G021082F00LogPositive.lo = N3.frac (73230797607) (34359738368) := rfl
+  have hBridge10 : q11EdgeS001G021082F00LogPositive.hi = N3.frac (1171692761713) (549755813888) := rfl
+  have hBridge11 : q11EdgeS001G021082F00LogValue.lo = N3.frac (73230797607) (34359738368) := rfl
+  have hBridge12 : q11EdgeS001G021082F00LogValue.hi = N3.frac (1171692761713) (549755813888) := rfl
+  have hInt13 : (34359738368 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (34359738368 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (73230797607 : Int) * 34359738368 = (73230797607 : Int) * 34359738368 := rfl
+  have hBridge16 : q11EdgeS001G021082F00LogPositive.lo = q11EdgeS001G021082F00LogValue.lo := by simpa only [hBridge9, hBridge11] using N3.eq hInt13 hInt14 hInt15
+  have hInt17 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt19 : (1171692761713 : Int) * 549755813888 = (1171692761713 : Int) * 549755813888 := rfl
+  have hBridge20 : q11EdgeS001G021082F00LogPositive.hi = q11EdgeS001G021082F00LogValue.hi := by simpa only [hBridge10, hBridge12] using N3.eq hInt17 hInt18 hInt19
+  simp only [q11QIFields082, if_neg (not_le_of_gt hBridge8)]
+  exact ⟨hBridge16, hBridge20⟩
+def q11EdgeS001G021082F00AtanMagnitude : Rat := ((7752478562852001647 : Rat) / 288264742000000000)
+def q11EdgeS001G021082F00AtanReduced : Rat := ((288264742000000000 : Rat) / 7752478562852001647)
+def q11EdgeS001G021082F00AtanRatio : Rat := ((288264742000000000 : Rat) / 7752478562852001647)
+def q11EdgeS001G021082F00AtanDown : Rat := ((40883755193 : Rat) / 1099511627776)
+def q11EdgeS001G021082F00AtanUp : Rat := ((20441877597 : Rat) / 549755813888)
+def q11EdgeS001G021082F00AtanIndex : Nat := 0
+theorem q11EdgeS001G021082F00AtanMagnitude_exact : q11AtanMagnitude082 q11EdgeS001G021082F00AtanArgument = q11EdgeS001G021082F00AtanMagnitude := by
+  have hBridge1 : q11EdgeS001G021082F00AtanArgument = N3.frac (7752478562852001647) (288264742000000000) := rfl
+  have hBridge2 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hInt3 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt4 : 0 < (288264742000000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 288264741999999999 rfl
+  have hInt5 : (0 : Int) * 288264742000000000 ≤ (7752478562852001647 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 7752478562852001647 rfl
+  have hBridge6 : (0 : Rat) ≤ q11EdgeS001G021082F00AtanArgument := by simpa only [hBridge2, hBridge1] using N3.le hInt3 hInt4 hInt5
+  have hBridge7 : q11EdgeS001G021082F00AtanMagnitude = N3.frac (7752478562852001647) (288264742000000000) := rfl
+  have hInt8 : (288264742000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt9 : (288264742000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (7752478562852001647 : Int) * 288264742000000000 = (7752478562852001647 : Int) * 288264742000000000 := rfl
+  have hBridge11 : q11EdgeS001G021082F00AtanArgument = q11EdgeS001G021082F00AtanMagnitude := by simpa only [hBridge1, hBridge7] using N3.eq hInt8 hInt9 hInt10
+  simp only [q11AtanMagnitude082, if_neg (not_lt_of_ge hBridge6)]; exact hBridge11
+theorem q11EdgeS001G021082F00AtanReduced_exact : q11AtanPArg082 q11EdgeS001G021082F00AtanMagnitude = q11EdgeS001G021082F00AtanReduced := by
+  have hBridge1 : q11EdgeS001G021082F00AtanMagnitude = N3.frac (7752478562852001647) (288264742000000000) := rfl
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt3 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt4 : 0 < (288264742000000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 288264741999999999 rfl
+  have hInt5 : (1 : Int) * 288264742000000000 < (7752478562852001647 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 7464213820852001646 rfl
+  have hBridge6 : (1 : Rat) < q11EdgeS001G021082F00AtanMagnitude := by simpa only [hBridge2, hBridge1] using N3.lt hInt3 hInt4 hInt5
+  have hInt7 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt8 : (288264742000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt9 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (1 : Int) * 288264742000000000 * (7752478562852001647 : Int) = (288264742000000000 : Int) * 1 * (7752478562852001647 : Int) := rfl
+  have hBridge12 : ((1 : Rat) / q11EdgeS001G021082F00AtanMagnitude) = N3.frac (288264742000000000) (7752478562852001647) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge2 hBridge1).trans (N3.div hInt7 hInt10 hInt8 hInt9 hInt11)
+  have hBridge13 : q11EdgeS001G021082F00AtanReduced = N3.frac (288264742000000000) (7752478562852001647) := rfl
+  have hInt14 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (288264742000000000 : Int) * 7752478562852001647 = (288264742000000000 : Int) * 7752478562852001647 := rfl
+  have hBridge17 : ((1 : Rat) / q11EdgeS001G021082F00AtanMagnitude) = q11EdgeS001G021082F00AtanReduced := by simpa only [hBridge12, hBridge13] using N3.eq hInt14 hInt15 hInt16
+  simp only [q11AtanPArg082, if_pos hBridge6]; exact hBridge17
+theorem q11EdgeS001G021082F00AtanIndex_exact : atIdx q11EdgeS001G021082F00AtanReduced = q11EdgeS001G021082F00AtanIndex := by
+  have hBridge1 : q11EdgeS001G021082F00AtanReduced = N3.frac (288264742000000000) (7752478562852001647) := rfl
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (8 : Rat) = N3.frac (8) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (8 : Int)
+  have hInt4 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (8 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (8 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt8 : (1 : Int) * 1 * (8 : Int) = (1 : Int) * 1 * (8 : Int) := rfl
+  have hBridge9 : ((1 : Rat) / (8 : Rat)) = N3.frac (1) (8) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge2 hBridge3).trans (N3.div hInt4 hInt7 hInt5 hInt6 hInt8)
+  have hInt10 : 0 < (7752478562852001647 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 7752478562852001646 rfl
+  have hInt11 : 0 < (8 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 7 rfl
+  have hInt12 : (288264742000000000 : Int) * 8 < (1 : Int) * 7752478562852001647 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 5446360626852001646 rfl
+  have hBridge13 : q11EdgeS001G021082F00AtanReduced < ((1 : Rat) / (8 : Rat)) := by simpa only [hBridge1, hBridge9] using N3.lt hInt10 hInt11 hInt12
+  simp only [atIdx, if_pos hBridge13, q11EdgeS001G021082F00AtanIndex]
+theorem q11EdgeS001G021082F00AtanRatio_exact : (q11EdgeS001G021082F00AtanReduced - (q11EdgeS001G021082F00AtanIndex : Rat) / 4) / (1 + q11EdgeS001G021082F00AtanReduced * ((q11EdgeS001G021082F00AtanIndex : Rat) / 4)) = q11EdgeS001G021082F00AtanRatio := by
+  have hBridge1 : q11EdgeS001G021082F00AtanReduced = N3.frac (288264742000000000) (7752478562852001647) := rfl
+  have hBridge2 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge3 : (q11EdgeS001G021082F00AtanIndex : Rat) = (0 : Rat) := by simp only [q11EdgeS001G021082F00AtanIndex, Nat.cast_zero]
+  have hBridge4 : (q11EdgeS001G021082F00AtanIndex : Rat) = N3.frac (0) (1) := hBridge3.trans hBridge2
+  have hBridge5 : (4 : Rat) = N3.frac (4) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (4 : Int)
+  have hInt6 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt8 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt9 : (4 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (0 : Int) * 1 * (1 : Int) = (0 : Int) * 1 * (4 : Int) := rfl
+  have hBridge11 : ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat)) = N3.frac (0) (1) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge4 hBridge5).trans (N3.div hInt6 hInt9 hInt7 hInt8 hInt10)
+  have hInt12 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : ((288264742000000000 : Int) * 1 - (0 : Int) * 7752478562852001647) * (7752478562852001647 : Int) = (288264742000000000 : Int) * 7752478562852001647 * 1 := rfl
+  have hBridge16 : (q11EdgeS001G021082F00AtanReduced - ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat))) = N3.frac (288264742000000000) (7752478562852001647) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge1 hBridge11).trans (N3.sub hInt12 hInt13 hInt14 hInt15)
+  have hBridge17 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt18 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt19 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt20 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt21 : (288264742000000000 : Int) * (0 : Int) * (1 : Int) = (0 : Int) * 7752478562852001647 * 1 := rfl
+  have hBridge22 : (q11EdgeS001G021082F00AtanReduced * ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat))) = N3.frac (0) (1) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge11).trans (N3.mul hInt18 hInt19 hInt20 hInt21)
+  have hInt23 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt24 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : ((1 : Int) * 1 + (0 : Int) * 1) * (1 : Int) = (1 : Int) * 1 * 1 := rfl
+  have hBridge27 : ((1 : Rat) + (q11EdgeS001G021082F00AtanReduced * ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat)))) = N3.frac (1) (1) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge17 hBridge22).trans (N3.add hInt23 hInt24 hInt25 hInt26)
+  have hInt28 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt29 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt30 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt32 : (288264742000000000 : Int) * 1 * (7752478562852001647 : Int) = (288264742000000000 : Int) * 7752478562852001647 * (1 : Int) := rfl
+  have hBridge33 : ((q11EdgeS001G021082F00AtanReduced - ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat))) / ((1 : Rat) + (q11EdgeS001G021082F00AtanReduced * ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat))))) = N3.frac (288264742000000000) (7752478562852001647) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge16 hBridge27).trans (N3.div hInt28 hInt31 hInt29 hInt30 hInt32)
+  have hBridge34 : q11EdgeS001G021082F00AtanRatio = N3.frac (288264742000000000) (7752478562852001647) := rfl
+  have hInt35 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt36 : (7752478562852001647 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt37 : (288264742000000000 : Int) * 7752478562852001647 = (288264742000000000 : Int) * 7752478562852001647 := rfl
+  have hBridge38 : ((q11EdgeS001G021082F00AtanReduced - ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat))) / ((1 : Rat) + (q11EdgeS001G021082F00AtanReduced * ((q11EdgeS001G021082F00AtanIndex : Rat) / (4 : Rat))))) = q11EdgeS001G021082F00AtanRatio := by simpa only [hBridge33, hBridge34] using N3.eq hInt35 hInt36 hInt37
+  exact hBridge38
+theorem q11EdgeS001G021082F00AtanDown_exact : rdn q11EdgeS001G021082F00AtanRatio = q11EdgeS001G021082F00AtanDown := by
+  have hBridge1 : q11EdgeS001G021082F00AtanRatio = N3.frac (288264742000000000) (7752478562852001647) := rfl
+  have hInt2 : 0 < (7752478562852001647 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt3 : (40883755193 : Int) * 7752478562852001647 ≤ (288264742000000000 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 4226974566019197129 rfl
+  have hInt4 : (288264742000000000 : Int) * 1099511627776 < ((40883755193 : Int)+1) * 7752478562852001647 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 3525503996832804517 rfl
+  have hBridge5 : (rdn q11EdgeS001G021082F00AtanRatio) = N3.frac (40883755193) 1099511627776 := root129_rdn_cert (40883755193 : Int) hInt2 hBridge1 hInt3 hInt4
+  have hBridge6 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt7 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt8 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt9 : (40883755193 : Int) * 1099511627776 = (40883755193 : Int) * 1099511627776 := rfl
+  have hBridge10 : (rdn q11EdgeS001G021082F00AtanRatio) = q11EdgeS001G021082F00AtanDown := by simpa only [hBridge5, hBridge6] using N3.eq hInt7 hInt8 hInt9
+  exact hBridge10
+theorem q11EdgeS001G021082F00AtanUp_exact : rup q11EdgeS001G021082F00AtanRatio = q11EdgeS001G021082F00AtanUp := by
+  have hBridge1 : q11EdgeS001G021082F00AtanRatio = N3.frac (288264742000000000) (7752478562852001647) := rfl
+  have hInt2 : 0 < (7752478562852001647 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt3 : ((40883755194 : Int)-1) * 7752478562852001647 < (288264742000000000 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 4226974566019197128 rfl
+  have hInt4 : (288264742000000000 : Int) * 1099511627776 ≤ (40883755194 : Int) * 7752478562852001647 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 3525503996832804518 rfl
+  have hBridge5 : (rup q11EdgeS001G021082F00AtanRatio) = N3.frac (40883755194) 1099511627776 := root129_rup_cert (40883755194 : Int) hInt2 hBridge1 hInt3 hInt4
+  have hBridge6 : q11EdgeS001G021082F00AtanUp = N3.frac (20441877597) (549755813888) := rfl
+  have hInt7 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt8 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt9 : (40883755194 : Int) * 549755813888 = (20441877597 : Int) * 1099511627776 := rfl
+  have hBridge10 : (rup q11EdgeS001G021082F00AtanRatio) = q11EdgeS001G021082F00AtanUp := by simpa only [hBridge5, hBridge6] using N3.eq hInt7 hInt8 hInt9
+  exact hBridge10
+def q11EdgeS001G021082F00AtanH0 : Rat := ((8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333 : Rat) / (3465 * 2 ^ 400))
+def q11EdgeS001G021082F00AtanH1 : Rat := ((2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243 : Rat) / (3465 * 2 ^ 320))
+def q11EdgeS001G021082F00AtanH2 : Rat := ((1223217092714700782313176509331761084791186602662252810030612444320539752213 : Rat) / (3465 * 2 ^ 240))
+def q11EdgeS001G021082F00AtanH3 : Rat := ((144533244434068404232841010003154423742712148022239 : Rat) / (693 * 2 ^ 160))
+def q11EdgeS001G021082F00AtanH4 : Rat := ((13283140682812790531562695 : Rat) / (99 * 2 ^ 80))
+def q11EdgeS001G021082F00AtanH5 : Rat := ((1 : Rat) / 11)
+def q11EdgeS001G021082F00AtanH6 : Rat := ((0 : Rat) / 1)
+def q11EdgeS001G021082F00AtanP0 : Rat := ((1 : Rat) / 1)
+def q11EdgeS001G021082F00AtanP1 : Rat := ((1671481438681154467249 : Rat) / (1 * 2 ^ 80))
+def q11EdgeS001G021082F00AtanP2 : Rat := ((2793850199855621941298936256377269013628001 : Rat) / (1 * 2 ^ 160))
+def q11EdgeS001G021082F00AtanP3 : Rat := ((4669868751514305899282865901822846358174841862276774741823839249 : Rat) / (1 * 2 ^ 240))
+def q11EdgeS001G021082F00AtanP4 : Rat := ((7805598939233298663665687663168056426525196580460345644159749100052356804260411256001 : Rat) / (1 * 2 ^ 320))
+def q11EdgeS001G021082F00AtanP5 : Rat := ((13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249 : Rat) / (1 * 2 ^ 400))
+def q11EdgeS001G021082F00AtanP6 : Rat := ((21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001 : Rat) / (1 * 2 ^ 480))
+theorem q11EdgeS001G021082F00AtanH6_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 6 0 = q11EdgeS001G021082F00AtanH6 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH6 = N3.frac (0) (1) := rfl
+  have hBridge11 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hInt12 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (0 : Int) * 1 = (0 : Int) * 1 := rfl
+  have hBridge15 : (0 : Rat) = q11EdgeS001G021082F00AtanH6 := by simpa only [hBridge11, hBridge10] using N3.eq hInt12 hInt13 hInt14
+  rw [q11HornerZero082_exact]; exact hBridge15
+theorem q11EdgeS001G021082F00AtanH5_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 5 1 = q11EdgeS001G021082F00AtanH5 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH5 = N3.frac (1) (11) := rfl
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge12 : (11 : Rat) = N3.frac (11) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (11 : Int)
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1 : Int) * 1 * (11 : Int) = (1 : Int) * 1 * (11 : Int) := rfl
+  have hBridge18 : ((1 : Rat) / (11 : Rat)) = N3.frac (1) (11) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge11 hBridge12).trans (N3.div hInt13 hInt16 hInt14 hInt15 hInt17)
+  have hBridge19 : q11EdgeS001G021082F00AtanH6 = N3.frac (0) (1) := rfl
+  have hInt20 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt21 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt23 : (-1671481438681154467249 : Int) * (0 : Int) * (1 : Int) = (0 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * 1 := rfl
+  have hBridge24 : ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH6) = N3.frac (0) (1) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge19).trans (N3.mul hInt20 hInt21 hInt22 hInt23)
+  have hInt25 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt28 : ((1 : Int) * 1 + (0 : Int) * 11) * (11 : Int) = (1 : Int) * 11 * 1 := rfl
+  have hBridge29 : (((1 : Rat) / (11 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH6)) = N3.frac (1) (11) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge18 hBridge24).trans (N3.add hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt32 : (1 : Int) * 11 = (1 : Int) * 11 := rfl
+  have hBridge33 : (((1 : Rat) / (11 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH6)) = q11EdgeS001G021082F00AtanH5 := by simpa only [hBridge29, hBridge10] using N3.eq hInt30 hInt31 hInt32
+  exact q11HornerNext082_exact (-q11EdgeS001G021082F00AtanDown ^ 2) 5 0 q11EdgeS001G021082F00AtanH6 q11EdgeS001G021082F00AtanH5 q11EdgeS001G021082F00AtanH6_exact hBridge33
+private theorem root158SharedFracBridge_2da2aad6e3cf3e43 : q11EdgeS001G021082F00AtanH4 = N3.frac (13283140682812790531562695) (((99 * 2 ^ 80 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanH4, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanH4_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 4 2 = q11EdgeS001G021082F00AtanH4 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH4 = N3.frac (13283140682812790531562695) (((99 * 2 ^ 80 : Nat) : Int)) := root158SharedFracBridge_2da2aad6e3cf3e43
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge12 : (9 : Rat) = N3.frac (9) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (9 : Int)
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (9 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (9 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1 : Int) * 1 * (9 : Int) = (1 : Int) * 1 * (9 : Int) := rfl
+  have hBridge18 : ((1 : Rat) / (9 : Rat)) = N3.frac (1) (9) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge11 hBridge12).trans (N3.div hInt13 hInt16 hInt14 hInt15 hInt17)
+  have hBridge19 : q11EdgeS001G021082F00AtanH5 = N3.frac (1) (11) := rfl
+  have hInt20 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt21 : (11 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (((11 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 11 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 10)
+  have hInt23 : (-1671481438681154467249 : Int) * (1 : Int) * (((11 * 2 ^ 80 : Nat) : Int) : Int) = (-1671481438681154467249 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * 11 := rfl
+  have hBridge24 : ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH5) = N3.frac (-1671481438681154467249) (((11 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge19).trans (N3.mul hInt20 hInt21 hInt22 hInt23)
+  have hInt25 : (9 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (((11 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 11 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 10)
+  have hInt27 : (((99 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 99 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 98)
+  have hInt28 : ((1 : Int) * ((11 * 2 ^ 80 : Nat) : Int) + (-1671481438681154467249 : Int) * 9) * (((99 * 2 ^ 80 : Nat) : Int) : Int) = (13283140682812790531562695 : Int) * 9 * ((11 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge29 : (((1 : Rat) / (9 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH5)) = N3.frac (13283140682812790531562695) (((99 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge18 hBridge24).trans (N3.add hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (((99 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 99 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 98)
+  have hInt31 : (((99 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 99 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 98)
+  have hInt32 : (13283140682812790531562695 : Int) * ((99 * 2 ^ 80 : Nat) : Int) = (13283140682812790531562695 : Int) * ((99 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge33 : (((1 : Rat) / (9 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH5)) = q11EdgeS001G021082F00AtanH4 := by simpa only [hBridge29, hBridge10] using N3.eq hInt30 hInt31 hInt32
+  exact q11HornerNext082_exact (-q11EdgeS001G021082F00AtanDown ^ 2) 4 1 q11EdgeS001G021082F00AtanH5 q11EdgeS001G021082F00AtanH4 q11EdgeS001G021082F00AtanH5_exact hBridge33
+private theorem root158SharedFracBridge_882aeca146a6d526 : q11EdgeS001G021082F00AtanH3 = N3.frac (144533244434068404232841010003154423742712148022239) (((693 * 2 ^ 160 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanH3, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanH3_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 3 3 = q11EdgeS001G021082F00AtanH3 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH3 = N3.frac (144533244434068404232841010003154423742712148022239) (((693 * 2 ^ 160 : Nat) : Int)) := root158SharedFracBridge_882aeca146a6d526
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge12 : (7 : Rat) = N3.frac (7) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (7 : Int)
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (7 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (7 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1 : Int) * 1 * (7 : Int) = (1 : Int) * 1 * (7 : Int) := rfl
+  have hBridge18 : ((1 : Rat) / (7 : Rat)) = N3.frac (1) (7) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge11 hBridge12).trans (N3.div hInt13 hInt16 hInt14 hInt15 hInt17)
+  have hBridge19 : q11EdgeS001G021082F00AtanH4 = N3.frac (13283140682812790531562695) (((99 * 2 ^ 80 : Nat) : Int)) := root158SharedFracBridge_2da2aad6e3cf3e43
+  have hInt20 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt21 : (((99 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 99 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 98)
+  have hInt22 : (((99 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 99 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 98)
+  have hInt23 : (-1671481438681154467249 : Int) * (13283140682812790531562695 : Int) * (((99 * 2 ^ 160 : Nat) : Int) : Int) = (-22202523098712095617684062251085029032167676055 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * ((99 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge24 : ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH4) = N3.frac (-22202523098712095617684062251085029032167676055) (((99 * 2 ^ 160 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge19).trans (N3.mul hInt20 hInt21 hInt22 hInt23)
+  have hInt25 : (7 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (((99 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 99 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 98)
+  have hInt27 : (((693 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 693 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 692)
+  have hInt28 : ((1 : Int) * ((99 * 2 ^ 160 : Nat) : Int) + (-22202523098712095617684062251085029032167676055 : Int) * 7) * (((693 * 2 ^ 160 : Nat) : Int) : Int) = (144533244434068404232841010003154423742712148022239 : Int) * 7 * ((99 * 2 ^ 160 : Nat) : Int) := rfl
+  have hBridge29 : (((1 : Rat) / (7 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH4)) = N3.frac (144533244434068404232841010003154423742712148022239) (((693 * 2 ^ 160 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge18 hBridge24).trans (N3.add hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (((693 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 693 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 692)
+  have hInt31 : (((693 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 693 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 692)
+  have hInt32 : (144533244434068404232841010003154423742712148022239 : Int) * ((693 * 2 ^ 160 : Nat) : Int) = (144533244434068404232841010003154423742712148022239 : Int) * ((693 * 2 ^ 160 : Nat) : Int) := rfl
+  have hBridge33 : (((1 : Rat) / (7 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH4)) = q11EdgeS001G021082F00AtanH3 := by simpa only [hBridge29, hBridge10] using N3.eq hInt30 hInt31 hInt32
+  exact q11HornerNext082_exact (-q11EdgeS001G021082F00AtanDown ^ 2) 3 2 q11EdgeS001G021082F00AtanH4 q11EdgeS001G021082F00AtanH3 q11EdgeS001G021082F00AtanH4_exact hBridge33
+private theorem root158SharedFracBridge_46222fbfceba0fb2 : q11EdgeS001G021082F00AtanH2 = N3.frac (1223217092714700782313176509331761084791186602662252810030612444320539752213) (((3465 * 2 ^ 240 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanH2, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanH2_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 2 4 = q11EdgeS001G021082F00AtanH2 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH2 = N3.frac (1223217092714700782313176509331761084791186602662252810030612444320539752213) (((3465 * 2 ^ 240 : Nat) : Int)) := root158SharedFracBridge_46222fbfceba0fb2
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge12 : (5 : Rat) = N3.frac (5) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (5 : Int)
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (5 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (5 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1 : Int) * 1 * (5 : Int) = (1 : Int) * 1 * (5 : Int) := rfl
+  have hBridge18 : ((1 : Rat) / (5 : Rat)) = N3.frac (1) (5) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge11 hBridge12).trans (N3.div hInt13 hInt16 hInt14 hInt15 hInt17)
+  have hBridge19 : q11EdgeS001G021082F00AtanH3 = N3.frac (144533244434068404232841010003154423742712148022239) (((693 * 2 ^ 160 : Nat) : Int)) := root158SharedFracBridge_882aeca146a6d526
+  have hInt20 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt21 : (((693 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 693 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 692)
+  have hInt22 : (((693 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 693 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 692)
+  have hInt23 : (-1671481438681154467249 : Int) * (144533244434068404232841010003154423742712148022239 : Int) * (((693 * 2 ^ 240 : Nat) : Int) : Int) = (-241584635343911617609731736616289335451947574510225589532130635049150511 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * ((693 * 2 ^ 160 : Nat) : Int) := rfl
+  have hBridge24 : ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH3) = N3.frac (-241584635343911617609731736616289335451947574510225589532130635049150511) (((693 * 2 ^ 240 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge19).trans (N3.mul hInt20 hInt21 hInt22 hInt23)
+  have hInt25 : (5 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (((693 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 693 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 692)
+  have hInt27 : (((3465 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt28 : ((1 : Int) * ((693 * 2 ^ 240 : Nat) : Int) + (-241584635343911617609731736616289335451947574510225589532130635049150511 : Int) * 5) * (((3465 * 2 ^ 240 : Nat) : Int) : Int) = (1223217092714700782313176509331761084791186602662252810030612444320539752213 : Int) * 5 * ((693 * 2 ^ 240 : Nat) : Int) := rfl
+  have hBridge29 : (((1 : Rat) / (5 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH3)) = N3.frac (1223217092714700782313176509331761084791186602662252810030612444320539752213) (((3465 * 2 ^ 240 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge18 hBridge24).trans (N3.add hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (((3465 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt31 : (((3465 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt32 : (1223217092714700782313176509331761084791186602662252810030612444320539752213 : Int) * ((3465 * 2 ^ 240 : Nat) : Int) = (1223217092714700782313176509331761084791186602662252810030612444320539752213 : Int) * ((3465 * 2 ^ 240 : Nat) : Int) := rfl
+  have hBridge33 : (((1 : Rat) / (5 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH3)) = q11EdgeS001G021082F00AtanH2 := by simpa only [hBridge29, hBridge10] using N3.eq hInt30 hInt31 hInt32
+  exact q11HornerNext082_exact (-q11EdgeS001G021082F00AtanDown ^ 2) 2 3 q11EdgeS001G021082F00AtanH3 q11EdgeS001G021082F00AtanH2 q11EdgeS001G021082F00AtanH3_exact hBridge33
+private theorem root158SharedFracBridge_f588d8efe1554423 : q11EdgeS001G021082F00AtanH1 = N3.frac (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243) (((3465 * 2 ^ 320 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanH1, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanH1_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 1 5 = q11EdgeS001G021082F00AtanH1 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH1 = N3.frac (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243) (((3465 * 2 ^ 320 : Nat) : Int)) := root158SharedFracBridge_f588d8efe1554423
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge12 : (3 : Rat) = N3.frac (3) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (3 : Int)
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1 : Int) * 1 * (3 : Int) = (1 : Int) * 1 * (3 : Int) := rfl
+  have hBridge18 : ((1 : Rat) / (3 : Rat)) = N3.frac (1) (3) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge11 hBridge12).trans (N3.div hInt13 hInt16 hInt14 hInt15 hInt17)
+  have hBridge19 : q11EdgeS001G021082F00AtanH2 = N3.frac (1223217092714700782313176509331761084791186602662252810030612444320539752213) (((3465 * 2 ^ 240 : Nat) : Int)) := root158SharedFracBridge_46222fbfceba0fb2
+  have hInt20 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt21 : (((3465 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt22 : (((3465 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt23 : (-1671481438681154467249 : Int) * (1223217092714700782313176509331761084791186602662252810030612444320539752213 : Int) * (((3465 * 2 ^ 320 : Nat) : Int) : Int) = (-2044584665950147174478505888692647704165989711050127981976461970352145740857495853000772483772037 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * ((3465 * 2 ^ 240 : Nat) : Int) := rfl
+  have hBridge24 : ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH2) = N3.frac (-2044584665950147174478505888692647704165989711050127981976461970352145740857495853000772483772037) (((3465 * 2 ^ 320 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge19).trans (N3.mul hInt20 hInt21 hInt22 hInt23)
+  have hInt25 : (3 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (((3465 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt27 : (((3465 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt28 : ((1 : Int) * ((3465 * 2 ^ 320 : Nat) : Int) + (-2044584665950147174478505888692647704165989711050127981976461970352145740857495853000772483772037 : Int) * 3) * (((3465 * 2 ^ 320 : Nat) : Int) : Int) = (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243 : Int) * 3 * ((3465 * 2 ^ 320 : Nat) : Int) := rfl
+  have hBridge29 : (((1 : Rat) / (3 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH2)) = N3.frac (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243) (((3465 * 2 ^ 320 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge18 hBridge24).trans (N3.add hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (((3465 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt31 : (((3465 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt32 : (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243 : Int) * ((3465 * 2 ^ 320 : Nat) : Int) = (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243 : Int) * ((3465 * 2 ^ 320 : Nat) : Int) := rfl
+  have hBridge33 : (((1 : Rat) / (3 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH2)) = q11EdgeS001G021082F00AtanH1 := by simpa only [hBridge29, hBridge10] using N3.eq hInt30 hInt31 hInt32
+  exact q11HornerNext082_exact (-q11EdgeS001G021082F00AtanDown ^ 2) 1 4 q11EdgeS001G021082F00AtanH2 q11EdgeS001G021082F00AtanH1 q11EdgeS001G021082F00AtanH2_exact hBridge33
+private theorem root158SharedFracBridge_5e12b9b30ee96f7c : q11EdgeS001G021082F00AtanH0 = N3.frac (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333) (((3465 * 2 ^ 400 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanH0, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanH0_exact : hsum (-q11EdgeS001G021082F00AtanDown ^ 2) 0 6 = q11EdgeS001G021082F00AtanH0 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt2 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt3 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt5 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge6 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge1 hBridge1).trans (N3.mul hInt2 hInt3 hInt4 hInt5)
+  have hBridge7 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge7.trans hBridge6
+  have hBridge9 : (-(q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (-1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg (fun a : Rat => -a) hBridge8).trans (N3.neg (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)))
+  have hBridge10 : q11EdgeS001G021082F00AtanH0 = N3.frac (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333) (((3465 * 2 ^ 400 : Nat) : Int)) := root158SharedFracBridge_5e12b9b30ee96f7c
+  have hBridge11 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge12 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt13 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt14 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt15 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt16 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt17 : (1 : Int) * 1 * (1 : Int) = (1 : Int) * 1 * (1 : Int) := rfl
+  have hBridge18 : ((1 : Rat) / (1 : Rat)) = N3.frac (1) (1) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge11 hBridge12).trans (N3.div hInt13 hInt16 hInt14 hInt15 hInt17)
+  have hBridge19 : q11EdgeS001G021082F00AtanH1 = N3.frac (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243) (((3465 * 2 ^ 320 : Nat) : Int)) := root158SharedFracBridge_f588d8efe1554423
+  have hInt20 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt21 : (((3465 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt22 : (((3465 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt23 : (-1671481438681154467249 : Int) * (2465020441822700997991771564737140044661957733610883821306856595064311637535782339423520437927973243 : Int) * (((3465 * 2 ^ 400 : Nat) : Int) : Int) = (-4120235914476263290974957943995650712923187078316760908423996731148184537350317557513226643194689410312055221769991818507 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * ((3465 * 2 ^ 320 : Nat) : Int) := rfl
+  have hBridge24 : ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH1) = N3.frac (-4120235914476263290974957943995650712923187078316760908423996731148184537350317557513226643194689410312055221769991818507) (((3465 * 2 ^ 400 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge9 hBridge19).trans (N3.mul hInt20 hInt21 hInt22 hInt23)
+  have hInt25 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (((3465 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt27 : (((3465 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt28 : ((1 : Int) * ((3465 * 2 ^ 400 : Nat) : Int) + (-4120235914476263290974957943995650712923187078316760908423996731148184537350317557513226643194689410312055221769991818507 : Int) * 1) * (((3465 * 2 ^ 400 : Nat) : Int) : Int) = (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333 : Int) * 1 * ((3465 * 2 ^ 400 : Nat) : Int) := rfl
+  have hBridge29 : (((1 : Rat) / (1 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH1)) = N3.frac (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333) (((3465 * 2 ^ 400 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge18 hBridge24).trans (N3.add hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (((3465 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt31 : (((3465 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt32 : (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333 : Int) * ((3465 * 2 ^ 400 : Nat) : Int) = (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333 : Int) * ((3465 * 2 ^ 400 : Nat) : Int) := rfl
+  have hBridge33 : (((1 : Rat) / (1 : Rat)) + ((-(q11EdgeS001G021082F00AtanDown ^ 2)) * q11EdgeS001G021082F00AtanH1)) = q11EdgeS001G021082F00AtanH0 := by simpa only [hBridge29, hBridge10] using N3.eq hInt30 hInt31 hInt32
+  exact q11HornerNext082_exact (-q11EdgeS001G021082F00AtanDown ^ 2) 0 5 q11EdgeS001G021082F00AtanH1 q11EdgeS001G021082F00AtanH0 q11EdgeS001G021082F00AtanH1_exact hBridge33
+theorem q11EdgeS001G021082F00AtanP0_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (0 : Nat) = q11EdgeS001G021082F00AtanP0 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP0 = N3.frac (1) (1) := rfl
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hInt3 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt4 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1 : Int) * 1 = (1 : Int) * 1 := rfl
+  have hBridge6 : (1 : Rat) = q11EdgeS001G021082F00AtanP0 := by simpa only [hBridge2, hBridge1] using N3.eq hInt3 hInt4 hInt5
+  rw [pow_zero]; exact hBridge6
+private theorem root158SharedFracBridge_22bd0cd61e310101 : q11EdgeS001G021082F00AtanP1 = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanP1, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanP1_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (1 : Nat) = q11EdgeS001G021082F00AtanP1 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP1 = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := root158SharedFracBridge_22bd0cd61e310101
+  have hBridge2 : q11EdgeS001G021082F00AtanP0 = N3.frac (1) (1) := rfl
+  have hBridge3 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt4 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt7 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge10 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge9.trans hBridge8
+  have hInt11 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt13 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt14 : (1 : Int) * (1671481438681154467249 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1 * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00AtanP0 * (q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt17 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt18 : (1671481438681154467249 : Int) * ((1 * 2 ^ 80 : Nat) : Int) = (1671481438681154467249 : Int) * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge19 : (q11EdgeS001G021082F00AtanP0 * (q11EdgeS001G021082F00AtanDown ^ 2)) = q11EdgeS001G021082F00AtanP1 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00AtanDown ^ 2) 0 q11EdgeS001G021082F00AtanP0 q11EdgeS001G021082F00AtanP1 q11EdgeS001G021082F00AtanP0_exact hBridge19
+private theorem root158SharedFracBridge_ab71e773929ec55d : q11EdgeS001G021082F00AtanP2 = N3.frac (2793850199855621941298936256377269013628001) (((1 * 2 ^ 160 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanP2, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanP2_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (2 : Nat) = q11EdgeS001G021082F00AtanP2 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP2 = N3.frac (2793850199855621941298936256377269013628001) (((1 * 2 ^ 160 : Nat) : Int)) := root158SharedFracBridge_ab71e773929ec55d
+  have hBridge2 : q11EdgeS001G021082F00AtanP1 = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := root158SharedFracBridge_22bd0cd61e310101
+  have hBridge3 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt4 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt7 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge10 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge9.trans hBridge8
+  have hInt11 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt12 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt13 : (((1 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt14 : (1671481438681154467249 : Int) * (1671481438681154467249 : Int) * (((1 * 2 ^ 160 : Nat) : Int) : Int) = (2793850199855621941298936256377269013628001 : Int) * ((1 * 2 ^ 80 : Nat) : Int) * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00AtanP1 * (q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (2793850199855621941298936256377269013628001) (((1 * 2 ^ 160 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (((1 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt17 : (((1 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt18 : (2793850199855621941298936256377269013628001 : Int) * ((1 * 2 ^ 160 : Nat) : Int) = (2793850199855621941298936256377269013628001 : Int) * ((1 * 2 ^ 160 : Nat) : Int) := rfl
+  have hBridge19 : (q11EdgeS001G021082F00AtanP1 * (q11EdgeS001G021082F00AtanDown ^ 2)) = q11EdgeS001G021082F00AtanP2 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00AtanDown ^ 2) 1 q11EdgeS001G021082F00AtanP1 q11EdgeS001G021082F00AtanP2 q11EdgeS001G021082F00AtanP1_exact hBridge19
+private theorem root158SharedFracBridge_6d2018b55b1fafa8 : q11EdgeS001G021082F00AtanP3 = N3.frac (4669868751514305899282865901822846358174841862276774741823839249) (((1 * 2 ^ 240 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanP3, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanP3_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (3 : Nat) = q11EdgeS001G021082F00AtanP3 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP3 = N3.frac (4669868751514305899282865901822846358174841862276774741823839249) (((1 * 2 ^ 240 : Nat) : Int)) := root158SharedFracBridge_6d2018b55b1fafa8
+  have hBridge2 : q11EdgeS001G021082F00AtanP2 = N3.frac (2793850199855621941298936256377269013628001) (((1 * 2 ^ 160 : Nat) : Int)) := root158SharedFracBridge_ab71e773929ec55d
+  have hBridge3 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt4 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt7 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge10 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge9.trans hBridge8
+  have hInt11 : (((1 * 2 ^ 160 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 160 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt12 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt13 : (((1 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt14 : (2793850199855621941298936256377269013628001 : Int) * (1671481438681154467249 : Int) * (((1 * 2 ^ 240 : Nat) : Int) : Int) = (4669868751514305899282865901822846358174841862276774741823839249 : Int) * ((1 * 2 ^ 160 : Nat) : Int) * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00AtanP2 * (q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (4669868751514305899282865901822846358174841862276774741823839249) (((1 * 2 ^ 240 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (((1 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt17 : (((1 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt18 : (4669868751514305899282865901822846358174841862276774741823839249 : Int) * ((1 * 2 ^ 240 : Nat) : Int) = (4669868751514305899282865901822846358174841862276774741823839249 : Int) * ((1 * 2 ^ 240 : Nat) : Int) := rfl
+  have hBridge19 : (q11EdgeS001G021082F00AtanP2 * (q11EdgeS001G021082F00AtanDown ^ 2)) = q11EdgeS001G021082F00AtanP3 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00AtanDown ^ 2) 2 q11EdgeS001G021082F00AtanP2 q11EdgeS001G021082F00AtanP3 q11EdgeS001G021082F00AtanP2_exact hBridge19
+private theorem root158SharedFracBridge_5583b2f6a67c06aa : q11EdgeS001G021082F00AtanP4 = N3.frac (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001) (((1 * 2 ^ 320 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanP4, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanP4_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (4 : Nat) = q11EdgeS001G021082F00AtanP4 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP4 = N3.frac (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001) (((1 * 2 ^ 320 : Nat) : Int)) := root158SharedFracBridge_5583b2f6a67c06aa
+  have hBridge2 : q11EdgeS001G021082F00AtanP3 = N3.frac (4669868751514305899282865901822846358174841862276774741823839249) (((1 * 2 ^ 240 : Nat) : Int)) := root158SharedFracBridge_6d2018b55b1fafa8
+  have hBridge3 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt4 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt7 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge10 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge9.trans hBridge8
+  have hInt11 : (((1 * 2 ^ 240 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 240 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt12 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt13 : (((1 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt14 : (4669868751514305899282865901822846358174841862276774741823839249 : Int) * (1671481438681154467249 : Int) * (((1 * 2 ^ 320 : Nat) : Int) : Int) = (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001 : Int) * ((1 * 2 ^ 240 : Nat) : Int) * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00AtanP3 * (q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001) (((1 * 2 ^ 320 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (((1 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt17 : (((1 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt18 : (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001 : Int) * ((1 * 2 ^ 320 : Nat) : Int) = (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001 : Int) * ((1 * 2 ^ 320 : Nat) : Int) := rfl
+  have hBridge19 : (q11EdgeS001G021082F00AtanP3 * (q11EdgeS001G021082F00AtanDown ^ 2)) = q11EdgeS001G021082F00AtanP4 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00AtanDown ^ 2) 3 q11EdgeS001G021082F00AtanP3 q11EdgeS001G021082F00AtanP4 q11EdgeS001G021082F00AtanP3_exact hBridge19
+private theorem root158SharedFracBridge_89ce7f28082b7505 : q11EdgeS001G021082F00AtanP5 = N3.frac (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249) (((1 * 2 ^ 400 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanP5, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanP5_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (5 : Nat) = q11EdgeS001G021082F00AtanP5 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP5 = N3.frac (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249) (((1 * 2 ^ 400 : Nat) : Int)) := root158SharedFracBridge_89ce7f28082b7505
+  have hBridge2 : q11EdgeS001G021082F00AtanP4 = N3.frac (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001) (((1 * 2 ^ 320 : Nat) : Int)) := root158SharedFracBridge_5583b2f6a67c06aa
+  have hBridge3 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt4 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt7 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge10 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge9.trans hBridge8
+  have hInt11 : (((1 * 2 ^ 320 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 320 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt12 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt13 : (((1 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt14 : (7805598939233298663665687663168056426525196580460345644159749100052356804260411256001 : Int) * (1671481438681154467249 : Int) * (((1 * 2 ^ 400 : Nat) : Int) : Int) = (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249 : Int) * ((1 * 2 ^ 320 : Nat) : Int) * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00AtanP4 * (q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249) (((1 * 2 ^ 400 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (((1 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt17 : (((1 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt18 : (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249 : Int) * ((1 * 2 ^ 400 : Nat) : Int) = (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249 : Int) * ((1 * 2 ^ 400 : Nat) : Int) := rfl
+  have hBridge19 : (q11EdgeS001G021082F00AtanP4 * (q11EdgeS001G021082F00AtanDown ^ 2)) = q11EdgeS001G021082F00AtanP5 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00AtanDown ^ 2) 4 q11EdgeS001G021082F00AtanP4 q11EdgeS001G021082F00AtanP5 q11EdgeS001G021082F00AtanP4_exact hBridge19
+private theorem root158SharedFracBridge_657994496c10f5fb : q11EdgeS001G021082F00AtanP6 = N3.frac (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001) (((1 * 2 ^ 480 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanP6, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanP6_exact : (q11EdgeS001G021082F00AtanDown ^ 2) ^ (6 : Nat) = q11EdgeS001G021082F00AtanP6 := by
+  have hBridge1 : q11EdgeS001G021082F00AtanP6 = N3.frac (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001) (((1 * 2 ^ 480 : Nat) : Int)) := root158SharedFracBridge_657994496c10f5fb
+  have hBridge2 : q11EdgeS001G021082F00AtanP5 = N3.frac (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249) (((1 * 2 ^ 400 : Nat) : Int)) := root158SharedFracBridge_89ce7f28082b7505
+  have hBridge3 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hInt4 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt5 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt6 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt7 : (40883755193 : Int) * (40883755193 : Int) * (((1 * 2 ^ 80 : Nat) : Int) : Int) = (1671481438681154467249 : Int) * 1099511627776 * 1099511627776 := rfl
+  have hBridge8 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge3 hBridge3).trans (N3.mul hInt4 hInt5 hInt6 hInt7)
+  have hBridge9 : (q11EdgeS001G021082F00AtanDown ^ 2) = (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanDown) := pow_two q11EdgeS001G021082F00AtanDown
+  have hBridge10 : (q11EdgeS001G021082F00AtanDown ^ 2) = N3.frac (1671481438681154467249) (((1 * 2 ^ 80 : Nat) : Int)) := hBridge9.trans hBridge8
+  have hInt11 : (((1 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt12 : (((1 * 2 ^ 80 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 80 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt13 : (((1 * 2 ^ 480 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 480 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt14 : (13046913744717767254840219042261107705119946158305082228315637027892750852969947029664798211981004109211249 : Int) * (1671481438681154467249 : Int) * (((1 * 2 ^ 480 : Nat) : Int) : Int) = (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001 : Int) * ((1 * 2 ^ 400 : Nat) : Int) * ((1 * 2 ^ 80 : Nat) : Int) := rfl
+  have hBridge15 : (q11EdgeS001G021082F00AtanP5 * (q11EdgeS001G021082F00AtanDown ^ 2)) = N3.frac (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001) (((1 * 2 ^ 480 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge2 hBridge10).trans (N3.mul hInt11 hInt12 hInt13 hInt14)
+  have hInt16 : (((1 * 2 ^ 480 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 480 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt17 : (((1 * 2 ^ 480 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 480 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt18 : (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001 : Int) * ((1 * 2 ^ 480 : Nat) : Int) = (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001 : Int) * ((1 * 2 ^ 480 : Nat) : Int) := rfl
+  have hBridge19 : (q11EdgeS001G021082F00AtanP5 * (q11EdgeS001G021082F00AtanDown ^ 2)) = q11EdgeS001G021082F00AtanP6 := by simpa only [hBridge15, hBridge1] using N3.eq hInt16 hInt17 hInt18
+  exact q11PowerNext082_exact (q11EdgeS001G021082F00AtanDown ^ 2) 5 q11EdgeS001G021082F00AtanP5 q11EdgeS001G021082F00AtanP6 q11EdgeS001G021082F00AtanP5_exact hBridge19
+def q11EdgeS001G021082F00AtanSeries : QI := ⟨((5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Rat) / (45045 * 2 ^ 520)), ((5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Rat) / (45045 * 2 ^ 520))⟩
+def q11EdgeS001G021082F00AtanShifted : QI := ⟨((5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Rat) / (45045 * 2 ^ 520)), ((5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Rat) / (45045 * 2 ^ 520))⟩
+def q11EdgeS001G021082F00AtanPositive : QI := ⟨((4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307 : Rat) / (859165191650390625 * 2 ^ 520)), ((4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749 : Rat) / (859165191650390625 * 2 ^ 520))⟩
+def q11EdgeS001G021082F00AtanValue : QI := ⟨((1686243897561 : Rat) / 1099511627776), ((1686243897563 : Rat) / 1099511627776)⟩
+private theorem root158SharedFracBridge_5b8f25985ff2afe0 : q11EdgeS001G021082F00AtanSeries.lo = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanSeries, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+private theorem root158SharedFracBridge_25b55c34931e9161 : q11EdgeS001G021082F00AtanSeries.hi = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanSeries, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanSeries_exact : atser q11EdgeS001G021082F00AtanRatio = q11EdgeS001G021082F00AtanSeries := by
+  refine q11Atser082_exact q11EdgeS001G021082F00AtanRatio q11EdgeS001G021082F00AtanDown q11EdgeS001G021082F00AtanUp q11EdgeS001G021082F00AtanH0 q11EdgeS001G021082F00AtanP6 q11EdgeS001G021082F00AtanSeries
+    q11EdgeS001G021082F00AtanDown_exact q11EdgeS001G021082F00AtanUp_exact q11EdgeS001G021082F00AtanH0_exact q11EdgeS001G021082F00AtanP6_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00AtanDown = N3.frac (40883755193) (1099511627776) := rfl
+  have hBridge5 : q11EdgeS001G021082F00AtanUp = N3.frac (20441877597) (549755813888) := rfl
+  have hBridge6 : q11EdgeS001G021082F00AtanH0 = N3.frac (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333) (((3465 * 2 ^ 400 : Nat) : Int)) := root158SharedFracBridge_5e12b9b30ee96f7c
+  have hBridge7 : q11EdgeS001G021082F00AtanP6 = N3.frac (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001) (((1 * 2 ^ 480 : Nat) : Int)) := root158SharedFracBridge_657994496c10f5fb
+  have hInt8 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt9 : 0 < (1099511627776 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 1099511627775 rfl
+  have hInt10 : (0 : Int) * 1099511627776 ≤ (40883755193 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 40883755193 rfl
+  have hBridge11 : (0 : Rat) ≤ q11EdgeS001G021082F00AtanDown := by simpa only [hBridge1, hBridge4] using N3.le hInt8 hInt9 hInt10
+  have hInt12 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (((3465 * 2 ^ 400 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 400 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt14 : (((3465 * 2 ^ 440 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 440 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt15 : (40883755193 : Int) * (8943375591656661999866784973046440493839507385074942711049810673682195825751004421834207922472482896515092435663800072729333 : Int) * (((3465 * 2 ^ 440 : Nat) : Int) : Int) = (365638778288342502510099435450001776570176444563119539757060195611821302022690550156130260735426114020002591969444904625561645722176269 : Int) * 1099511627776 * ((3465 * 2 ^ 400 : Nat) : Int) := rfl
+  have hBridge16 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanH0) = N3.frac (365638778288342502510099435450001776570176444563119539757060195611821302022690550156130260735426114020002591969444904625561645722176269) (((3465 * 2 ^ 440 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge4 hBridge6).trans (N3.mul hInt12 hInt13 hInt14 hInt15)
+  have hInt17 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt18 : (((1 * 2 ^ 480 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 480 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt19 : (((1 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt20 : (40883755193 : Int) * (21807674156369782096296528127329045696776597402399940400797127799305696827848278092291780171740913202279336147213930126192884001 : Int) * (((1 * 2 ^ 520 : Nat) : Int) : Int) = (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193 : Int) * 1099511627776 * ((1 * 2 ^ 480 : Nat) : Int) := rfl
+  have hBridge21 : (q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) = N3.frac (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193) (((1 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge4 hBridge7).trans (N3.mul hInt17 hInt18 hInt19 hInt20)
+  have hBridge22 : (13 : Rat) = N3.frac (13) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (13 : Int)
+  have hInt23 : (((1 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 0)
+  have hInt24 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt25 : (((13 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 13 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 12)
+  have hInt26 : (13 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193 : Int) * 1 * (((13 * 2 ^ 520 : Nat) : Int) : Int) = (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193 : Int) * ((1 * 2 ^ 520 : Nat) : Int) * (13 : Int) := rfl
+  have hBridge28 : ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) / (13 : Rat)) = N3.frac (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193) (((13 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge21 hBridge22).trans (N3.div hInt23 hInt26 hInt24 hInt25 hInt27)
+  have hInt29 : (((3465 * 2 ^ 440 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 440 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt30 : (((13 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 13 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 12)
+  have hInt31 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt32 : ((365638778288342502510099435450001776570176444563119539757060195611821302022690550156130260735426114020002591969444904625561645722176269 : Int) * ((13 * 2 ^ 520 : Nat) : Int) - (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193 : Int) * ((3465 * 2 ^ 440 : Nat) : Int)) * (((45045 * 2 ^ 520 : Nat) : Int) : Int) = (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * ((3465 * 2 ^ 440 : Nat) : Int) * ((13 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge33 : ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanH0) - ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) / (13 : Rat))) = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge16 hBridge28).trans (N3.sub hInt29 hInt30 hInt31 hInt32)
+  have hInt34 : (((3465 * 2 ^ 440 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 3465 440 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 3464)
+  have hInt35 : (((13 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 13 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 12)
+  have hInt36 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt37 : ((365638778288342502510099435450001776570176444563119539757060195611821302022690550156130260735426114020002591969444904625561645722176269 : Int) * ((13 * 2 ^ 520 : Nat) : Int) + (891579611537734972807741607893559437225324517411238874023980075004348944480025666471842200867626991984250068645250128278677466595530367193 : Int) * ((3465 * 2 ^ 440 : Nat) : Int)) * (((45045 * 2 ^ 520 : Nat) : Int) : Int) = (5746392076426639804102432467589565757942994630267496702784943575489437702136149447518250130320814834808555796472695276088236469038220957854190372309392336509217 : Int) * ((3465 * 2 ^ 440 : Nat) : Int) * ((13 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge38 : ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanH0) + ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) / (13 : Rat))) = N3.frac (5746392076426639804102432467589565757942994630267496702784943575489437702136149447518250130320814834808555796472695276088236469038220957854190372309392336509217) (((45045 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge16 hBridge28).trans (N3.add hInt34 hInt35 hInt36 hInt37)
+  have hInt39 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt40 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt41 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt42 : ((20441877597 : Int) * 1099511627776 - (40883755193 : Int) * 549755813888) * (1099511627776 : Int) = (1 : Int) * 549755813888 * 1099511627776 := rfl
+  have hBridge43 : (q11EdgeS001G021082F00AtanUp - q11EdgeS001G021082F00AtanDown) = N3.frac (1) (1099511627776) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge5 hBridge4).trans (N3.sub hInt39 hInt40 hInt41 hInt42)
+  have hInt44 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt45 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt46 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt47 : ((5746392076426639804102432467589565757942994630267496702784943575489437702136149447518250130320814834808555796472695276088236469038220957854190372309392336509217 : Int) * 1099511627776 + (1 : Int) * ((45045 * 2 ^ 520 : Nat) : Int)) * (((45045 * 2 ^ 520 : Nat) : Int) : Int) = (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) * 1099511627776 := rfl
+  have hBridge48 : (((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanH0) + ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) / (13 : Rat))) + (q11EdgeS001G021082F00AtanUp - q11EdgeS001G021082F00AtanDown)) = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge38 hBridge43).trans (N3.add hInt44 hInt45 hInt46 hInt47)
+  have hInt49 : (2 : Nat) * 6 + 1 = 13 := rfl
+  have hBridge50 : (2 : Rat) * (6 : Nat) + 1 = 13 := by exact_mod_cast hInt49
+  have hBridge51 : q11EdgeS001G021082F00AtanSeries.lo = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_5b8f25985ff2afe0
+  have hBridge52 : q11EdgeS001G021082F00AtanSeries.hi = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_25b55c34931e9161
+  have hInt53 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt54 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt55 : (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) = (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge56 : ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanH0) - ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) / (13 : Rat))) = q11EdgeS001G021082F00AtanSeries.lo := by simpa only [hBridge33, hBridge51] using N3.eq hInt53 hInt54 hInt55
+  have hInt57 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt58 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt59 : (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) = (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge60 : (((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanH0) + ((q11EdgeS001G021082F00AtanDown * q11EdgeS001G021082F00AtanP6) / (13 : Rat))) + (q11EdgeS001G021082F00AtanUp - q11EdgeS001G021082F00AtanDown)) = q11EdgeS001G021082F00AtanSeries.hi := by simpa only [hBridge48, hBridge52] using N3.eq hInt57 hInt58 hInt59
+  simp only [q11QIFields082, q11AtserFinish082, abs_of_nonneg hBridge11, nAtan, hBridge50]
+  exact ⟨hBridge56, hBridge60⟩
+private theorem root158SharedFracBridge_fec80c62cf1b4cf5 : q11EdgeS001G021082F00AtanShifted.lo = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanShifted, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+private theorem root158SharedFracBridge_9829d75ae995ca88 : q11EdgeS001G021082F00AtanShifted.hi = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanShifted, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanShifted_exact : atanS q11EdgeS001G021082F00AtanReduced = q11EdgeS001G021082F00AtanShifted := by
+  refine q11AtanS082_exact q11EdgeS001G021082F00AtanReduced q11EdgeS001G021082F00AtanRatio q11EdgeS001G021082F00AtanIndex q11EdgeS001G021082F00AtanSeries q11EdgeS001G021082F00AtanShifted
+    q11EdgeS001G021082F00AtanIndex_exact q11EdgeS001G021082F00AtanRatio_exact q11EdgeS001G021082F00AtanSeries_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00AtanSeries.lo = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_5b8f25985ff2afe0
+  have hBridge5 : q11EdgeS001G021082F00AtanSeries.hi = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_25b55c34931e9161
+  have hInt6 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt8 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt9 : ((0 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) + (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * 1) * (((45045 * 2 ^ 520 : Nat) : Int) : Int) = (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * 1 * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge10 : ((0 : Rat) + q11EdgeS001G021082F00AtanSeries.lo) = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge1 hBridge4).trans (N3.add hInt6 hInt7 hInt8 hInt9)
+  have hInt11 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt13 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt14 : ((0 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) + (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * 1) * (((45045 * 2 ^ 520 : Nat) : Int) : Int) = (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * 1 * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge15 : ((0 : Rat) + q11EdgeS001G021082F00AtanSeries.hi) = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge1 hBridge5).trans (N3.add hInt11 hInt12 hInt13 hInt14)
+  have hBridge16 : q11EdgeS001G021082F00AtanShifted.lo = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_fec80c62cf1b4cf5
+  have hBridge17 : q11EdgeS001G021082F00AtanShifted.hi = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_9829d75ae995ca88
+  have hInt18 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt19 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt20 : (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) = (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge21 : ((0 : Rat) + q11EdgeS001G021082F00AtanSeries.lo) = q11EdgeS001G021082F00AtanShifted.lo := by simpa only [hBridge10, hBridge16] using N3.eq hInt18 hInt19 hInt20
+  have hInt22 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt23 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt24 : (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) = (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge25 : ((0 : Rat) + q11EdgeS001G021082F00AtanSeries.hi) = q11EdgeS001G021082F00AtanShifted.hi := by simpa only [hBridge15, hBridge17] using N3.eq hInt22 hInt23 hInt24
+  simp only [q11QIFields082, q11EdgeS001G021082F00AtanIndex, atTab, add, pt]
+  exact ⟨hBridge21, hBridge25⟩
+private theorem root158SharedFracBridge_7532b53f3f62e10b : q11EdgeS001G021082F00AtanPositive.lo = N3.frac (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanPositive, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+private theorem root158SharedFracBridge_59f8132ee4e122de : q11EdgeS001G021082F00AtanPositive.hi = N3.frac (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := by simp only [q11EdgeS001G021082F00AtanPositive, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat, root158_natMulPowRatCast, Nat.cast_one]
+theorem q11EdgeS001G021082F00AtanPositive_exact : atanP q11EdgeS001G021082F00AtanMagnitude = q11EdgeS001G021082F00AtanPositive := by
+  refine q11AtanP082_exact q11EdgeS001G021082F00AtanMagnitude q11EdgeS001G021082F00AtanReduced q11EdgeS001G021082F00AtanShifted q11EdgeS001G021082F00AtanPositive
+    q11EdgeS001G021082F00AtanReduced_exact q11EdgeS001G021082F00AtanShifted_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00AtanMagnitude = N3.frac (7752478562852001647) (288264742000000000) := rfl
+  have hInt5 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt6 : 0 < (288264742000000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 288264741999999999 rfl
+  have hInt7 : (1 : Int) * 288264742000000000 < (7752478562852001647 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 7464213820852001646 rfl
+  have hBridge8 : (1 : Rat) < q11EdgeS001G021082F00AtanMagnitude := by simpa only [hBridge2, hBridge4] using N3.lt hInt5 hInt6 hInt7
+  have hInt9 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt11 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt12 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt13 : (1 : Int) * 1 * (2 : Int) = (1 : Int) * 1 * (2 : Int) := rfl
+  have hBridge14 : ((1 : Rat) / (2 : Rat)) = N3.frac (1) (2) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge2 hBridge3).trans (N3.div hInt9 hInt12 hInt10 hInt11 hInt13)
+  have hInt15 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt16 : 0 < (2 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 1 rfl
+  have hInt17 : (0 : Int) * 2 ≤ (1 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 1 rfl
+  have hBridge18 : (0 : Rat) ≤ ((1 : Rat) / (2 : Rat)) := by simpa only [hBridge1, hBridge14] using N3.le hInt15 hInt16 hInt17
+  have hInt19 : (10 : Nat) ^ 20 = 100000000000000000000 := rfl
+  have hBridge20 : (10 : Rat) ^ 20 = 100000000000000000000 := by exact_mod_cast hInt19
+  have hBridge21 : PI.lo = N3.frac (314159265358979323846) (100000000000000000000) := by simp only [PI, hBridge20, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge22 : PI.hi = N3.frac (314159265358979323847) (100000000000000000000) := by simp only [PI, hBridge20, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge23 : q11EdgeS001G021082F00AtanShifted.lo = N3.frac (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_fec80c62cf1b4cf5
+  have hBridge24 : q11EdgeS001G021082F00AtanShifted.hi = N3.frac (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137) (((45045 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_9829d75ae995ca88
+  have hInt25 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (100000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : (100000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt28 : (1 : Int) * (314159265358979323846 : Int) * (100000000000000000000 : Int) = (157079632679489661923 : Int) * 2 * 100000000000000000000 := rfl
+  have hBridge29 : (((1 : Rat) / (2 : Rat)) * PI.lo) = N3.frac (157079632679489661923) (100000000000000000000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge14 hBridge21).trans (N3.mul hInt25 hInt26 hInt27 hInt28)
+  have hInt30 : (100000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt31 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt32 : (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt33 : ((157079632679489661923 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) - (5746392076567258967551416337652149805159027806509942306121287200979888427382474317493386472679134023221050792313589680200600230366546411918663913121014177487137 : Int) * 100000000000000000000) * (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) = (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307 : Int) * 100000000000000000000 * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge34 : ((((1 : Rat) / (2 : Rat)) * PI.lo) - q11EdgeS001G021082F00AtanShifted.hi) = N3.frac (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge29 hBridge24).trans (N3.sub hInt30 hInt31 hInt32 hInt33)
+  have hInt35 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt36 : (100000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt37 : (200000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt38 : (1 : Int) * (314159265358979323847 : Int) * (200000000000000000000 : Int) = (314159265358979323847 : Int) * 2 * 100000000000000000000 := rfl
+  have hBridge39 : (((1 : Rat) / (2 : Rat)) * PI.hi) = N3.frac (314159265358979323847) (200000000000000000000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge14 hBridge22).trans (N3.mul hInt35 hInt36 hInt37 hInt38)
+  have hInt40 : (200000000000000000000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt41 : (((45045 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 45045 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 45044)
+  have hInt42 : (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt43 : ((314159265358979323847 : Int) * ((45045 * 2 ^ 520 : Nat) : Int) - (5746392076426639797923785759633062396385345287565129802813444669829552305149967527738111945074236966158689344460040221637383493326637568882955528802366891861727 : Int) * 200000000000000000000) * (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) = (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749 : Int) * 200000000000000000000 * ((45045 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge44 : ((((1 : Rat) / (2 : Rat)) * PI.hi) - q11EdgeS001G021082F00AtanShifted.lo) = N3.frac (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge39 hBridge23).trans (N3.sub hInt40 hInt41 hInt42 hInt43)
+  have hBridge45 : q11EdgeS001G021082F00AtanPositive.lo = N3.frac (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_7532b53f3f62e10b
+  have hBridge46 : q11EdgeS001G021082F00AtanPositive.hi = N3.frac (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_59f8132ee4e122de
+  have hInt47 : (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt48 : (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt49 : (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307 : Int) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) = (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307 : Int) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge50 : ((((1 : Rat) / (2 : Rat)) * PI.lo) - q11EdgeS001G021082F00AtanShifted.hi) = q11EdgeS001G021082F00AtanPositive.lo := by simpa only [hBridge34, hBridge45] using N3.eq hInt47 hInt48 hInt49
+  have hInt51 : (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt52 : (((859165191650390625 * 2 ^ 520 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt53 : (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749 : Int) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) = (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749 : Int) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) := rfl
+  have hBridge54 : ((((1 : Rat) / (2 : Rat)) * PI.hi) - q11EdgeS001G021082F00AtanShifted.lo) = q11EdgeS001G021082F00AtanPositive.hi := by simpa only [hBridge44, hBridge46] using N3.eq hInt51 hInt52 hInt53
+  simp only [q11QIFields082, q11AtanPFinish082, if_pos hBridge8, smul, if_pos hBridge18, sub]
+  exact ⟨hBridge50, hBridge54⟩
+theorem q11EdgeS001G021082F00AtanValue_exact : atanI q11EdgeS001G021082F00AtanArgument = q11EdgeS001G021082F00AtanValue := by
+  refine q11AtanI082_exact q11EdgeS001G021082F00AtanArgument q11EdgeS001G021082F00AtanMagnitude q11EdgeS001G021082F00AtanPositive q11EdgeS001G021082F00AtanValue
+    q11EdgeS001G021082F00AtanMagnitude_exact q11EdgeS001G021082F00AtanPositive_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00AtanArgument = N3.frac (7752478562852001647) (288264742000000000) := rfl
+  have hInt5 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt6 : 0 < (288264742000000000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 288264741999999999 rfl
+  have hInt7 : (0 : Int) * 288264742000000000 ≤ (7752478562852001647 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 7752478562852001647 rfl
+  have hBridge8 : (0 : Rat) ≤ q11EdgeS001G021082F00AtanArgument := by simpa only [hBridge1, hBridge4] using N3.le hInt5 hInt6 hInt7
+  have hBridge9 : q11EdgeS001G021082F00AtanPositive.lo = N3.frac (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_7532b53f3f62e10b
+  have hBridge10 : q11EdgeS001G021082F00AtanPositive.hi = N3.frac (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749) (((859165191650390625 * 2 ^ 520 : Nat) : Int)) := root158SharedFracBridge_59f8132ee4e122de
+  have hInt11 : 0 < ((859165191650390625 * 2 ^ 520) : Nat) := Li2Lean.P0.Q11Data.DyadicCertificate.natMulPowPos 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt12 : (1686243897561 : Int) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) ≤ (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307 : Int) * 1099511627776 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 1526912915155303194286804005645215630111762917908316585067189846951367177803351518495465377012037294380608748842901659075195711152007281628995206234377959360112748749737951232 rfl
+  have hInt13 : (4522670864983647943894995483048891653415171463327501219129869560408606979814172799746777142133225188665464126637681167279098603590631370636316843699292512115761784208880374307 : Int) * 1099511627776 < ((1686243897561 : Int)+1) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1422084683498331016408078592226768446120209901371880483778307346566439759377619787998872649164369760796625064887617208897008115270180868972748464270890879039887251250262048767 rfl
+  have hBridge14 : (rdn q11EdgeS001G021082F00AtanPositive.lo) = N3.frac (1686243897561) 1099511627776 := root129_rdn_cert (1686243897561 : Int) hInt11 hBridge9 hInt12 hInt13
+  have hInt15 : 0 < ((859165191650390625 * 2 ^ 520) : Nat) := Li2Lean.P0.Q11Data.DyadicCertificate.natMulPowPos 859165191650390625 520 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 859165191650390624)
+  have hInt16 : ((1686243897563 : Int)-1) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) < (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749 : Int) * 1099511627776 := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1526913060943201953146635867714746539878508634621445850604376426596903813574932978865551770441779606537025569185508849829136882296031534491028717527418529465878453218101428223 rfl
+  have hInt17 : (4522670864986330041719105373119245079305180043014264332094263115360994295614800332821209639336008117117612815819724958280143783299235839576315733320879605014640902036504374749 : Int) * 1099511627776 ≤ (1686243897563 : Int) * ((859165191650390625 * 2 ^ 520 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 1422084537710432257548246730157237536353464184658751218241120766920903123606038327628786255734627448640208244545010018143066944126156616110714952977850308934121546781898571776 rfl
+  have hBridge18 : (rup q11EdgeS001G021082F00AtanPositive.hi) = N3.frac (1686243897563) 1099511627776 := root129_rup_cert (1686243897563 : Int) hInt15 hBridge10 hInt16 hInt17
+  have hBridge19 : q11EdgeS001G021082F00AtanValue.lo = N3.frac (1686243897561) (1099511627776) := rfl
+  have hBridge20 : q11EdgeS001G021082F00AtanValue.hi = N3.frac (1686243897563) (1099511627776) := rfl
+  have hInt21 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt22 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt23 : (1686243897561 : Int) * 1099511627776 = (1686243897561 : Int) * 1099511627776 := rfl
+  have hBridge24 : (rdn q11EdgeS001G021082F00AtanPositive.lo) = q11EdgeS001G021082F00AtanValue.lo := by simpa only [hBridge14, hBridge19] using N3.eq hInt21 hInt22 hInt23
+  have hInt25 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt26 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : (1686243897563 : Int) * 1099511627776 = (1686243897563 : Int) * 1099511627776 := rfl
+  have hBridge28 : (rup q11EdgeS001G021082F00AtanPositive.hi) = q11EdgeS001G021082F00AtanValue.hi := by simpa only [hBridge18, hBridge20] using N3.eq hInt25 hInt26 hInt27
+  simp only [q11QIFields082, if_neg (not_lt_of_ge hBridge8), rnd]
+  exact ⟨hBridge24, hBridge28⟩
+def q11EdgeS001G021082F00 : EV := ⟨⟨((195626713195 : Rat) / 549755813888), ((195626713197 : Rat) / 549755813888)⟩, ⟨((73230797607 : Rat) / 68719476736), ((1171692761713 : Rat) / 1099511627776)⟩, ⟨((1686243897561 : Rat) / 1099511627776), ((1686243897563 : Rat) / 1099511627776)⟩⟩
+theorem q11EdgeS001G021082F00AtU_exact : edge q11EdgeS001G021082F00U q11EdgeS001G021082Y = q11EdgeS001G021082F00 := by
+  refine q11Edge082_exact q11EdgeS001G021082F00U q11EdgeS001G021082Y q11EdgeS001G021082F00LogArgument q11EdgeS001G021082F00AtanArgument q11EdgeS001G021082F00LogValue q11EdgeS001G021082F00AtanValue q11EdgeS001G021082F00
+    q11EdgeS001G021082F00LogArgument_exact q11EdgeS001G021082F00AtanArgument_exact q11EdgeS001G021082F00LogValue_exact q11EdgeS001G021082F00AtanValue_exact
+    ?_
+  have hBridge1 : (0 : Rat) = N3.frac (0) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (0 : Int)
+  have hBridge2 : (1 : Rat) = N3.frac (1) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (1 : Int)
+  have hBridge3 : (2 : Rat) = N3.frac (2) 1 := by simpa only [Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using N3.ofInt (2 : Int)
+  have hBridge4 : q11EdgeS001G021082F00U = N3.frac (23257435688556004941) (8017826439554045000) := rfl
+  have hBridge5 : q11EdgeS001G021082Y = N3.frac (172958845200000) (1603565287910809) := rfl
+  have hInt6 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt7 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt8 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt9 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt10 : (1 : Int) * 1 * (2 : Int) = (1 : Int) * 1 * (2 : Int) := rfl
+  have hBridge11 : ((1 : Rat) / (2 : Rat)) = N3.frac (1) (2) := (congrArg₂ (fun (a b : Rat) => a / b) hBridge2 hBridge3).trans (N3.div hInt6 hInt9 hInt7 hInt8 hInt10)
+  have hInt12 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt13 : 0 < (2 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 1 rfl
+  have hInt14 : (0 : Int) * 2 ≤ (1 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 1 rfl
+  have hBridge15 : (0 : Rat) ≤ ((1 : Rat) / (2 : Rat)) := by simpa only [hBridge1, hBridge11] using N3.le hInt12 hInt13 hInt14
+  have hInt16 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt17 : 0 < (8017826439554045000 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 8017826439554044999 rfl
+  have hInt18 : (0 : Int) * 8017826439554045000 ≤ (23257435688556004941 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 23257435688556004941 rfl
+  have hBridge19 : (0 : Rat) ≤ q11EdgeS001G021082F00U := by simpa only [hBridge1, hBridge4] using N3.le hInt16 hInt17 hInt18
+  have hInt20 : 0 < (1 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 0 rfl
+  have hInt21 : 0 < (1603565287910809 : Int) := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 1603565287910808 rfl
+  have hInt22 : (0 : Int) * 1603565287910809 ≤ (172958845200000 : Int) * 1 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 172958845200000 rfl
+  have hBridge23 : (0 : Rat) ≤ q11EdgeS001G021082Y := by simpa only [hBridge1, hBridge5] using N3.le hInt20 hInt21 hInt22
+  have hBridge24 : q11EdgeS001G021082F00LogValue.lo = N3.frac (73230797607) (34359738368) := rfl
+  have hBridge25 : q11EdgeS001G021082F00LogValue.hi = N3.frac (1171692761713) (549755813888) := rfl
+  have hInt26 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt27 : (34359738368 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt28 : (68719476736 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt29 : (1 : Int) * (73230797607 : Int) * (68719476736 : Int) = (73230797607 : Int) * 2 * 34359738368 := rfl
+  have hBridge30 : (((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) = N3.frac (73230797607) (68719476736) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge11 hBridge24).trans (N3.mul hInt26 hInt27 hInt28 hInt29)
+  have hInt31 : (2 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt32 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt33 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt34 : (1 : Int) * (1171692761713 : Int) * (1099511627776 : Int) = (1171692761713 : Int) * 2 * 549755813888 := rfl
+  have hBridge35 : (((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) = N3.frac (1171692761713) (1099511627776) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge11 hBridge25).trans (N3.mul hInt31 hInt32 hInt33 hInt34)
+  have hBridge36 : q11EdgeS001G021082F00AtanValue.lo = N3.frac (1686243897561) (1099511627776) := rfl
+  have hBridge37 : q11EdgeS001G021082F00AtanValue.hi = N3.frac (1686243897563) (1099511627776) := rfl
+  have hInt38 : (68719476736 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt39 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt40 : (68719476736 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt41 : ((73230797607 : Int) * 1 - (1 : Int) * 68719476736) * (68719476736 : Int) = (4511320871 : Int) * 68719476736 * 1 := rfl
+  have hBridge42 : ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) - (1 : Rat)) = N3.frac (4511320871) (68719476736) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge30 hBridge2).trans (N3.sub hInt38 hInt39 hInt40 hInt41)
+  have hInt43 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt44 : (68719476736 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt45 : (550980837486219905592197120000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt46 : (23257435688556004941 : Int) * (4511320871 : Int) * (550980837486219905592197120000 : Int) = (104921755027722960942712423611 : Int) * 8017826439554045000 * 68719476736 := rfl
+  have hBridge47 : (q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) - (1 : Rat))) = N3.frac (104921755027722960942712423611) (550980837486219905592197120000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge4 hBridge42).trans (N3.mul hInt43 hInt44 hInt45 hInt46)
+  have hInt48 : (1603565287910809 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt49 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt50 : (13774520937155497639804928 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt51 : (172958845200000 : Int) * (1686243897561 : Int) * (13774520937155497639804928 : Int) = (2278521853497637941853125 : Int) * 1603565287910809 * 1099511627776 := rfl
+  have hBridge52 : (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.lo) = N3.frac (2278521853497637941853125) (13774520937155497639804928) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge5 hBridge36).trans (N3.mul hInt48 hInt49 hInt50 hInt51)
+  have hInt53 : (550980837486219905592197120000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt54 : (13774520937155497639804928 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt55 : (550980837486219905592197120000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt56 : ((104921755027722960942712423611 : Int) * 13774520937155497639804928 + (2278521853497637941853125 : Int) * 550980837486219905592197120000) * (550980837486219905592197120000 : Int) = (196062629167628478616837423611 : Int) * 550980837486219905592197120000 * 13774520937155497639804928 := rfl
+  have hBridge57 : ((q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) - (1 : Rat))) + (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.lo)) = N3.frac (196062629167628478616837423611) (550980837486219905592197120000) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge47 hBridge52).trans (N3.add hInt53 hInt54 hInt55 hInt56)
+  have hInt58 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt59 : (1 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt60 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt61 : ((1171692761713 : Int) * 1 - (1 : Int) * 1099511627776) * (1099511627776 : Int) = (72181133937 : Int) * 1099511627776 * 1 := rfl
+  have hBridge62 : ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) - (1 : Rat)) = N3.frac (72181133937) (1099511627776) := (congrArg₂ (fun (a b : Rat) => a - b) hBridge35 hBridge2).trans (N3.sub hInt58 hInt59 hInt60 hInt61)
+  have hInt63 : (8017826439554045000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt64 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt65 : (8815693399779518489475153920000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt66 : (23257435688556004941 : Int) * (72181133937 : Int) * (8815693399779518489475153920000 : Int) = (1678748080466824810771954782717 : Int) * 8017826439554045000 * 1099511627776 := rfl
+  have hBridge67 : (q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) - (1 : Rat))) = N3.frac (1678748080466824810771954782717) (8815693399779518489475153920000) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge4 hBridge62).trans (N3.mul hInt63 hInt64 hInt65 hInt66)
+  have hInt68 : (1603565287910809 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt69 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt70 : (13774520937155497639804928 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt71 : (172958845200000 : Int) * (1686243897563 : Int) * (13774520937155497639804928 : Int) = (2278521853500340423809375 : Int) * 1603565287910809 * 1099511627776 := rfl
+  have hBridge72 : (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.hi) = N3.frac (2278521853500340423809375) (13774520937155497639804928) := (congrArg₂ (fun (a b : Rat) => a * b) hBridge5 hBridge37).trans (N3.mul hInt68 hInt69 hInt70 hInt71)
+  have hInt73 : (8815693399779518489475153920000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt74 : (13774520937155497639804928 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt75 : (8815693399779518489475153920000 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt76 : ((1678748080466824810771954782717 : Int) * 13774520937155497639804928 + (2278521853500340423809375 : Int) * 8815693399779518489475153920000) * (8815693399779518489475153920000 : Int) = (3137002066707042682009954782717 : Int) * 8815693399779518489475153920000 * 13774520937155497639804928 := rfl
+  have hBridge77 : ((q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) - (1 : Rat))) + (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.hi)) = N3.frac (3137002066707042682009954782717) (8815693399779518489475153920000) := (congrArg₂ (fun (a b : Rat) => a + b) hBridge67 hBridge72).trans (N3.add hInt73 hInt74 hInt75 hInt76)
+  have hInt78 : 0 < (550980837486219905592197120000 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt79 : (391253426390 : Int) * 550980837486219905592197120000 ≤ (196062629167628478616837423611 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 426152017643879387394669019136 rfl
+  have hInt80 : (196062629167628478616837423611 : Int) * 1099511627776 < ((391253426390 : Int)+1) * 550980837486219905592197120000 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 124828819842340518197528100863 rfl
+  have hBridge81 : (rdn ((q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) - (1 : Rat))) + (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.lo))) = N3.frac (391253426390) 1099511627776 := root129_rdn_cert (391253426390 : Int) hInt78 hBridge57 hInt79 hInt80
+  have hInt82 : 0 < (8815693399779518489475153920000 : Nat) := Nat.le_of_ble_eq_true rfl
+  have hInt83 : ((391253426394 : Int)-1) * 8815693399779518489475153920000 < (3137002066707042682009954782717 : Int) * 1099511627776 := Li2Lean.P0.Q11CA.LitFacts.intLt _ _ 7844875669024455140259651387391 rfl
+  have hInt84 : (3137002066707042682009954782717 : Int) * 1099511627776 ≤ (391253426394 : Int) * 8815693399779518489475153920000 := Li2Lean.P0.Q11CA.LitFacts.intLe _ _ 970817730755063349215502532608 rfl
+  have hBridge85 : (rup ((q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) - (1 : Rat))) + (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.hi))) = N3.frac (391253426394) 1099511627776 := root129_rup_cert (391253426394 : Int) hInt82 hBridge77 hInt83 hInt84
+  have hBridge86 : q11EdgeS001G021082F00.g.lo = N3.frac (195626713195) (549755813888) := rfl
+  have hInt87 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt88 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt89 : (391253426390 : Int) * 549755813888 = (195626713195 : Int) * 1099511627776 := rfl
+  have hBridge90 : (rdn ((q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) - (1 : Rat))) + (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.lo))) = q11EdgeS001G021082F00.g.lo := by simpa only [hBridge81, hBridge86] using N3.eq hInt87 hInt88 hInt89
+  have hBridge91 : q11EdgeS001G021082F00.g.hi = N3.frac (195626713197) (549755813888) := rfl
+  have hInt92 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt93 : (549755813888 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt94 : (391253426394 : Int) * 549755813888 = (195626713197 : Int) * 1099511627776 := rfl
+  have hBridge95 : (rup ((q11EdgeS001G021082F00U * ((((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) - (1 : Rat))) + (q11EdgeS001G021082Y * q11EdgeS001G021082F00AtanValue.hi))) = q11EdgeS001G021082F00.g.hi := by simpa only [hBridge85, hBridge91] using N3.eq hInt92 hInt93 hInt94
+  have hBridge96 : q11EdgeS001G021082F00.l.lo = N3.frac (73230797607) (68719476736) := rfl
+  have hInt97 : (68719476736 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt98 : (68719476736 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt99 : (73230797607 : Int) * 68719476736 = (73230797607 : Int) * 68719476736 := rfl
+  have hBridge100 : (((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.lo) = q11EdgeS001G021082F00.l.lo := by simpa only [hBridge30, hBridge96] using N3.eq hInt97 hInt98 hInt99
+  have hBridge101 : q11EdgeS001G021082F00.l.hi = N3.frac (1171692761713) (1099511627776) := rfl
+  have hInt102 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt103 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt104 : (1171692761713 : Int) * 1099511627776 = (1171692761713 : Int) * 1099511627776 := rfl
+  have hBridge105 : (((1 : Rat) / (2 : Rat)) * q11EdgeS001G021082F00LogValue.hi) = q11EdgeS001G021082F00.l.hi := by simpa only [hBridge35, hBridge101] using N3.eq hInt102 hInt103 hInt104
+  have hBridge106 : q11EdgeS001G021082F00.a.lo = N3.frac (1686243897561) (1099511627776) := rfl
+  have hInt107 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt108 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt109 : (1686243897561 : Int) * 1099511627776 = (1686243897561 : Int) * 1099511627776 := rfl
+  have hBridge110 : q11EdgeS001G021082F00AtanValue.lo = q11EdgeS001G021082F00.a.lo := by simpa only [hBridge36, hBridge106] using N3.eq hInt107 hInt108 hInt109
+  have hBridge111 : q11EdgeS001G021082F00.a.hi = N3.frac (1686243897563) (1099511627776) := rfl
+  have hInt112 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt113 : (1099511627776 : Int) ≠ 0 := Li2Lean.P0.Q11CA.LitFacts.intNe0 _ rfl
+  have hInt114 : (1686243897563 : Int) * 1099511627776 = (1686243897563 : Int) * 1099511627776 := rfl
+  have hBridge115 : q11EdgeS001G021082F00AtanValue.hi = q11EdgeS001G021082F00.a.hi := by simpa only [hBridge37, hBridge111] using N3.eq hInt112 hInt113 hInt114
+  simp only [q11EVFields082, q11QIFields082, edgeOf, rnd, add, smul, sub, pt, if_pos hBridge15, if_pos hBridge19, if_pos hBridge23]
+  exact ⟨⟨hBridge90, hBridge95⟩, ⟨hBridge100, hBridge105⟩, ⟨hBridge110, hBridge115⟩⟩
+theorem q11EdgeS001G021082F00_exact : edge (q11EdgeS001G021082X + frequencyEdge 0) q11EdgeS001G021082Y = q11EdgeS001G021082F00 := by
+  rw [q11EdgeS001G021082F00U_exact]
+  exact q11EdgeS001G021082F00AtU_exact
+
+end Li2Lean.P0.Q11Data
+end
