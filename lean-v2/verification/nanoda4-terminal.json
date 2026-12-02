@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "export_sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+  "result_sha256": "6d37043fad5b41462c9f6a99b658d929ea600e3b82cf5887cbd4673fd83cf52e",
+  "replay_sha256": "84d001e176fdbc054e1ff5924db52d298015beb55417da4d638c507a859fd48b",
+  "cpu_seconds": 42045.92,
+  "compressed_bytes": 1272017263,
+  "peak_rssanon_kib": 13370592,
+  "exact_p16": "PENDING",
+  "max_rss_kib": 13403428,
+  "num_threads": 8,
+  "gnu_time_sha256": "bf07f49fb88023fa843cdc97ee5168ef0a547bc02b13311497791289bd745e29",
+  "observer_sha256": "94fc7e7c3d5a52fb5dc06bd37ff9d7815509767a7a47d7ba9d64ef187d83149e",
+  "config_sha256": "e4daf8c4b7f60e7c3cda3aae9ade5cd716c534511ba78c588bc19cb411100013"
+}

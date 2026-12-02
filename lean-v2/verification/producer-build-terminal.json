@@ -1,0 +1,209 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_allowed": true,
+  "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+  "build_usage_seconds_div_16": 11963.403444625,
+  "build_usage_usec": 191414455114,
+  "launch_sha256": "8454c304ea9eebf4a7a846002520a24204c6790b9b14bb039ceb0cbe573ae7fc",
+  "phases": {
+    "fresh_axioms": {
+      "argv": [
+        "bin/lake",
+        "env",
+        "bin/lean",
+        "SolutionAxioms.lean"
+      ],
+      "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+      "cpu_stat": {
+        "after": {
+          "core_sched.force_idle_usec": 0,
+          "nice_usec": 5697986,
+          "system_usec": 5066951,
+          "usage_usec": 10885611,
+          "user_usec": 5818660
+        },
+        "argv": [
+          "bin/lake",
+          "env",
+          "bin/lean",
+          "SolutionAxioms.lean"
+        ],
+        "before": {
+          "core_sched.force_idle_usec": 0,
+          "nice_usec": 0,
+          "system_usec": 0,
+          "usage_usec": 0,
+          "user_usec": 0
+        },
+        "cgroup": "<per-phase build cgroup>",
+        "cpus": [
+          2,
+          5,
+          8,
+          14,
+          16
+        ],
+        "exit": 0,
+        "invocation_id": "4090f031e1db4b0c9b750060870f009a",
+        "phase": "fresh_axioms",
+        "usage_usec": 10885611
+      },
+      "cwd": "<package root>",
+      "exit": 0,
+      "invocation_id": "4090f031e1db4b0c9b750060870f009a",
+      "name": "fresh_axioms",
+      "phase_started_utc": "2026-11-30T20:13:54.912215+00:00",
+      "result_sha256": "6a064e3b1ea3c93840e5e11c531ecb1a4d5c4c996949f2ad582345512bc08d20",
+      "source_manifest_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+      "spec": {
+        "argv": [
+          "bin/lake",
+          "env",
+          "bin/lean",
+          "SolutionAxioms.lean"
+        ],
+        "binding_sha256": "7846eafa5a70722b9c958c0b88785f509799ab8b7c83c226b9d732d67b699946",
+        "cwd": "<package root>"
+      },
+      "telemetry": {
+        "min_disk_free_bytes": 32734883840,
+        "peak_anon_plus_unreclaimable_bytes": 974377432,
+        "peak_native_processes": 2,
+        "peak_simultaneous_lean": 1
+      },
+      "terminal_utc": "2026-11-30T20:14:24.224112+00:00"
+    },
+    "solution": {
+      "argv": [
+        "bin/lake",
+        "build",
+        "Solution"
+      ],
+      "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+      "cpu_stat": {
+        "after": {
+          "core_sched.force_idle_usec": 0,
+          "nice_usec": 172296366524,
+          "system_usec": 19178591729,
+          "usage_usec": 191353258843,
+          "user_usec": 172174667114
+        },
+        "argv": [
+          "bin/lake",
+          "build",
+          "Solution"
+        ],
+        "before": {
+          "core_sched.force_idle_usec": 0,
+          "nice_usec": 0,
+          "system_usec": 0,
+          "usage_usec": 0,
+          "user_usec": 0
+        },
+        "cgroup": "<per-phase build cgroup>",
+        "cpus": [
+          2,
+          5,
+          8,
+          14,
+          16
+        ],
+        "exit": 0,
+        "invocation_id": "2e211b753058414892f9e74de7e526a9",
+        "phase": "solution",
+        "usage_usec": 191353258843
+      },
+      "cwd": "<package root>",
+      "exit": 0,
+      "invocation_id": "2e211b753058414892f9e74de7e526a9",
+      "name": "solution",
+      "phase_started_utc": "2026-11-30T08:15:18.430010+00:00",
+      "result_sha256": "eaa8344b6f148292120c00b41fabbc19d563b09a498551604cd710679c96a2b2",
+      "source_manifest_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+      "spec": {
+        "argv": [
+          "bin/lake",
+          "build",
+          "Solution"
+        ],
+        "binding_sha256": "7846eafa5a70722b9c958c0b88785f509799ab8b7c83c226b9d732d67b699946",
+        "cwd": "<package root>"
+      },
+      "telemetry": {
+        "min_disk_free_bytes": 32773890048,
+        "peak_anon_plus_unreclaimable_bytes": 15832335376,
+        "peak_native_processes": 20,
+        "peak_simultaneous_lean": 18
+      },
+      "terminal_utc": "2026-11-30T19:54:24.971331+00:00"
+    },
+    "solution_axioms": {
+      "argv": [
+        "bin/lake",
+        "build",
+        "SolutionAxioms"
+      ],
+      "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+      "cpu_stat": {
+        "after": {
+          "core_sched.force_idle_usec": 0,
+          "nice_usec": 44569661,
+          "system_usec": 15723973,
+          "usage_usec": 61196271,
+          "user_usec": 45472298
+        },
+        "argv": [
+          "bin/lake",
+          "build",
+          "SolutionAxioms"
+        ],
+        "before": {
+          "core_sched.force_idle_usec": 0,
+          "nice_usec": 0,
+          "system_usec": 0,
+          "usage_usec": 0,
+          "user_usec": 0
+        },
+        "cgroup": "<per-phase build cgroup>",
+        "cpus": [
+          2,
+          5,
+          8,
+          14,
+          16
+        ],
+        "exit": 0,
+        "invocation_id": "577dbcd89caf4c9bac7ce7fe05b74f97",
+        "phase": "solution_axioms",
+        "usage_usec": 61196271
+      },
+      "cwd": "<package root>",
+      "exit": 0,
+      "invocation_id": "577dbcd89caf4c9bac7ce7fe05b74f97",
+      "name": "solution_axioms",
+      "phase_started_utc": "2026-11-30T20:05:00.237496+00:00",
+      "result_sha256": "f0d1cf0a99fe894c33234185588d1b11f835737f45f3d6fb8cdfacd1e0510dad",
+      "source_manifest_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+      "spec": {
+        "argv": [
+          "bin/lake",
+          "build",
+          "SolutionAxioms"
+        ],
+        "binding_sha256": "7846eafa5a70722b9c958c0b88785f509799ab8b7c83c226b9d732d67b699946",
+        "cwd": "<package root>"
+      },
+      "telemetry": {
+        "min_disk_free_bytes": 32800235520,
+        "peak_anon_plus_unreclaimable_bytes": 1375075728,
+        "peak_native_processes": 2,
+        "peak_simultaneous_lean": 1
+      },
+      "terminal_utc": "2026-11-30T20:05:56.238202+00:00"
+    }
+  }
+}

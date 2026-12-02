@@ -1,0 +1,1 @@
+Clean package build evidence is retained in producer-build-terminal.json. The published source tree was built successfully before export; this text intentionally omits private host and scratch details.

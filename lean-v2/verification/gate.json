@@ -1,0 +1,35 @@
+{
+  "axioms": {
+    "command": "lake env lean SolutionAxioms.lean",
+    "exit_code": 0,
+    "receipt_sha256": "f95e89bc940c84620afb59474efe469837a8be725d631ff87ca89790559f5990"
+  },
+  "build": {
+    "command": "lake build Solution && lake build SolutionAxioms",
+    "exit_code": 0,
+    "kind": "clean",
+    "receipt_sha256": "0a3aac99e12e0937c4d24ceb7c25106d03155633f9ea8e7973416f31e0b15328"
+  },
+  "checker1": "PASS_ADVISORY",
+  "declaration_coverage": "PASS",
+  "exact_p16": "PENDING",
+  "integrated_evidence": {
+    "coverage_sha256": "5ddb1f101569f9184bc4abac984fff97e4822eaca300b5b8208c3294efe1d6f2",
+    "export_terminal_sha256": "4e832745f39df0aef97e3f65930a4b62fe55f54f49ad0003d1600a94b4f4790b",
+    "nanoda4_memory_sha256": "84d001e176fdbc054e1ff5924db52d298015beb55417da4d638c507a859fd48b",
+    "nanoda4_replay_sha256": "84d001e176fdbc054e1ff5924db52d298015beb55417da4d638c507a859fd48b",
+    "policy_sha256": "4224ad87a987423b5477a32bd08249c926f8cd091d6aa1f879b3dc829cf01702"
+  },
+  "memory": {
+    "module_receipt_sha256": null,
+    "receipt_file": null,
+    "receipt_sha256": null
+  },
+  "metadata_reviewed": true,
+  "nanoda4": "PASS",
+  "source_frozen": true,
+  "source_manifest_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+  "statement_identity_receipt_sha256": "7576eae6cd99472c99c55bff607566f25e5bac9279082be109c4161b7690a2a4",
+  "status": "PASS_EXCEPT_EXACT_P16",
+  "terminal": true
+}

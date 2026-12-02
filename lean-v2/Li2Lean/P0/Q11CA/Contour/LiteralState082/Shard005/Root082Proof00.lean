@@ -1,0 +1,1763 @@
+/-
+Copyright (c) 2026 Ruiyi Zhang. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Author: Ruiyi Zhang (ryzfsu@gmail.com, https://github.com/ryzfsu)
+-/
+module
+import N3IntBridge
+import Li2Lean.P0.Q11CA.Contour.LiteralState082.BoolCertificates082
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.Shard005.Groups082
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.Family.S005G000.Provider
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.Family.S005G001.Provider
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.Family.S005G002.Provider
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.Family.S005G003.Provider
+public import Li2Lean.P0.Q11CA.Contour.LiteralState082.Family.S005G004.Provider
+-- ROOT-158 N3 literal encoding shape=LiteralState082 generator_sha256=ffe575e50e7a4914aee3ed00f793399555b3f61f230d20872b76ae9719eaf364
+import Li2Lean.P0.Q11CA.Contour.LiteralState082.DyadicCertificate
+@[expose] public section
+set_option Elab.async false
+namespace Li2Lean.P0.Q11Data
+open Li2Lean.P0.CA.Contour
+open Li2Lean.P0.CA.Contour.QI
+theorem q11ConsumerS005G000082_t : q11ConsumerS005G000082.t = q11LiteralS005G000082T := by
+  have hBridge1 : q11ConsumerS005G000082.t = N3.frac (686077068) (1000000000) := by simp only [q11ConsumerS005G000082, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge2 : q11LiteralS005G000082T = N3.frac (171519267) (250000000) := by simp only [q11LiteralS005G000082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hInt3 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt4 : (250000000 : Int) ≠ 0 := by decide +kernel
+  have hInt5 : (686077068 : Int) * 250000000 = (171519267 : Int) * 1000000000 := by decide +kernel
+  have hBridge6 : q11ConsumerS005G000082.t = q11LiteralS005G000082T := by simpa only [hBridge1, hBridge2] using N3.eq hInt3 hInt4 hInt5
+  exact hBridge6
+theorem q11ConsumerS005G000082C000_main : decide (0 ≤ q11ConsumerS005G000082C000.lo ∧ q11ConsumerS005G000082C000.lo ≤ q11ConsumerS005G000082C000.hi ∧ q11ConsumerS005G000082C000.hi ≤ 1 ∧ q11ConsumerS005G000082C000.lower ≤ cellLower q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C000) = true := by
+  have he1 : q11ConsumerS005G000082C000.lo = N3.frac (3) 8 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G000082C000.hi = N3.frac (49) 128 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G000082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G000082W.lo = N3.frac (-1059742823496914256582769064478319951752294857100557) 185057106133785976378490880000000000000000000000000 := by simp only [q11EdgeS005G000082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G000082D.lo = N3.frac (1853952230827381824491887562496544343776995167) 757993906723987359246298644480000000000000000 := by simp only [q11EdgeS005G000082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G000082D.hi = N3.frac (1853952239466240789962061940102216844664365143) 757993906723987359246298644480000000000000000 := by simp only [q11EdgeS005G000082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G000082T.lo = N3.frac (165289711965) 137438953472 := by simp only [q11EdgeS005G000082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G000082T.hi = N3.frac (330579423931) 274877906944 := by simp only [q11EdgeS005G000082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (8 : Int) ≠ 0 := by decide +kernel
+  have he25 : (400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (3) * 400000000000000000000 = (471238898038468985769 : Int) * 50000000000000000000 * (8) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (3) 8 = N3.frac (471238898038468985769) 400000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G000082C000.lo)) = N3.frac (471238898038468985769) 400000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he31 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((471238898038468985769 : Int) * 274877906944 - (330579423931 : Int) * 400000000000000000000) * 26214400000000000000000000 = (-643398191687731265439691 : Int) * 400000000000000000000 * 274877906944 := by decide +kernel
+  have he33 : N3.frac (471238898038468985769) 400000000000000000000 - N3.frac (330579423931) 274877906944 = N3.frac (-643398191687731265439691) 26214400000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi)) = N3.frac (-643398191687731265439691) 26214400000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (128 : Int) ≠ 0 := by decide +kernel
+  have he37 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (49) * 12800000000000000000000 = (15393804002589986868503 : Int) * 100000000000000000000 * (128) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (49) 128 = N3.frac (15393804002589986868503) 12800000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G000082C000.hi)) = N3.frac (15393804002589986868503) 12800000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (137438953472 : Int) ≠ 0 := by decide +kernel
+  have he43 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((15393804002589986868503 : Int) * 137438953472 - (165289711965 : Int) * 12800000000000000000000) * 13107200000000000000000000 = (-8068587089231053 : Int) * 12800000000000000000000 * 137438953472 := by decide +kernel
+  have he45 : N3.frac (15393804002589986868503) 12800000000000000000000 - N3.frac (165289711965) 137438953472 = N3.frac (-8068587089231053) 13107200000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)) = N3.frac (-8068587089231053) 13107200000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he50 : (1853952230827381824491887562496544343776995167 : Int) * (-643398191687731265439691) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = (-1192829512789772812916013361006212231923578331779558740159447036973397 : Int) * 757993906723987359246298644480000000000000000 * (26214400000000000000000000) := rfl
+  have he51 : N3.frac (1853952230827381824491887562496544343776995167) 757993906723987359246298644480000000000000000 * N3.frac (-643398191687731265439691) 26214400000000000000000000 = N3.frac (-1192829512789772812916013361006212231923578331779558740159447036973397) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi)))) = N3.frac (-1192829512789772812916013361006212231923578331779558740159447036973397) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he56 : (1853952230827381824491887562496544343776995167 : Int) * (-8068587089231053) * ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) = (-14958775033704922001557867024693622396292554759934304927320851 : Int) * 757993906723987359246298644480000000000000000 * (13107200000000000000000000) := rfl
+  have he57 : N3.frac (1853952230827381824491887562496544343776995167) 757993906723987359246298644480000000000000000 * N3.frac (-8068587089231053) 13107200000000000000000000 = N3.frac (-14958775033704922001557867024693622396292554759934304927320851) ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))) = N3.frac (-14958775033704922001557867024693622396292554759934304927320851) ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 9935177734212647115113085592928255999999999999999999999999999999999999 rfl
+  have he61 : (-1192829512789772812916013361006212231923578331779558740159447036973397 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) ≤ (-14958775033704922001557867024693622396292554759934304927320851 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (4786569842989183865214505733248700374300702954565932113894284501615269469239660757369201746769249439239501953125 * 2 ^ 91) rfl
+  have he62 : (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) ≤ (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))))) = N3.frac (-1192829512789772812916013361006212231923578331779558740159447036973397) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he67 : (1853952239466240789962061940102216844664365143 : Int) * (-643398191687731265439691) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = (-1192829518347999049544868428290075712200841331560472479864615269090813 : Int) * 757993906723987359246298644480000000000000000 * (26214400000000000000000000) := rfl
+  have he68 : N3.frac (1853952239466240789962061940102216844664365143) 757993906723987359246298644480000000000000000 * N3.frac (-643398191687731265439691) 26214400000000000000000000 = N3.frac (-1192829518347999049544868428290075712200841331560472479864615269090813) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi)))) = N3.frac (-1192829518347999049544868428290075712200841331560472479864615269090813) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he73 : (1853952239466240789962061940102216844664365143 : Int) * (-8068587089231053) * ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) = (-14958775103408307916038447102970142470583652639801674286385579 : Int) * 757993906723987359246298644480000000000000000 * (13107200000000000000000000) := rfl
+  have he74 : N3.frac (1853952239466240789962061940102216844664365143) 757993906723987359246298644480000000000000000 * N3.frac (-8068587089231053) 13107200000000000000000000 = N3.frac (-14958775103408307916038447102970142470583652639801674286385579) ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))) = N3.frac (-14958775103408307916038447102970142470583652639801674286385579) ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 9935177734212647115113085592928255999999999999999999999999999999999999 rfl
+  have he78 : (-1192829518347999049544868428290075712200841331560472479864615269090813 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 91 : Nat) : Int) ≤ (-14958775103408307916038447102970142470583652639801674286385579 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (4786569865293157567655788955249655677857701978321957012356735587628163448075567205463958089239895343780517578125 * 2 ^ 91) rfl
+  have he79 : (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) ≤ (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))))) = N3.frac (-1192829518347999049544868428290075712200841331560472479864615269090813) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he83 : (-1192829518347999049544868428290075712200841331560472479864615269090813 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) ≤ (-1192829512789772812916013361006212231923578331779558740159447036973397 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (2787996782731358942275510876850301146666804105597826105216984181825118466105181141756474971771240234375 * 2 ^ 95) rfl
+  have he84 : (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))) ≤ (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))) (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))) = N3.frac (-1192829518347999049544868428290075712200841331560472479864615269090813) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (-643398191687731265439691 : Int) * (-643398191687731265439691) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (413961233067042585629050311461240720471558175481 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he89 : (N3.frac (-643398191687731265439691) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (413961233067042585629050311461240720471558175481) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat) = N3.frac (413961233067042585629050311461240720471558175481) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (-8068587089231053 : Int) * (-8068587089231053) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = (65102097616506036426402819488809 : Int) * 13107200000000000000000000 * 13107200000000000000000000 := rfl
+  have he94 : (N3.frac (-8068587089231053) 13107200000000000000000000) ^ (2 : Nat) = N3.frac (65102097616506036426402819488809) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat) = N3.frac (65102097616506036426402819488809) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 171798691839999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he98 : (65102097616506036426402819488809 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) ≤ (413961233067042585629050311461240720471558175481 : Int) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3764955482138632989705546110027126040770601505255399388261139392852783203125 * 2 ^ 74) rfl
+  have he99 : ((((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)) ≤ ((((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) := by simpa only [he95, he90] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)) = N3.frac (413961233067042585629050311461240720471558175481) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := (max_eq_left he99).trans he90
+  have he101 : (185057106133785976378490880000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he103 : (((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1337595443360875491634942591190338134765625 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1337595443360875491634942591190338134765624)
+  have he104 : ((-1059742823496914256582769064478319951752294857100557 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) + (-1192829518347999049544868428290075712200841331560472479864615269090813 : Int) * 185057106133785976378490880000000000000000000000000) * ((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) = (-38327282915198892091007838218220854352403649645485871646487138423030271 : Int) * 185057106133785976378490880000000000000000000000000 * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := rfl
+  have he105 : N3.frac (-1059742823496914256582769064478319951752294857100557) 185057106133785976378490880000000000000000000000000 + N3.frac (-1192829518347999049544868428290075712200841331560472479864615269090813) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = N3.frac (-38327282915198892091007838218220854352403649645485871646487138423030271) ((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G000082W.lo) + (min (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))) (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))))) = N3.frac (-38327282915198892091007838218220854352403649645485871646487138423030271) ((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (413961233067042585629050311461240720471558175481) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) = (4553573563737468441919553426073647925187139930291 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (413961233067042585629050311461240720471558175481) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = N3.frac (4553573563737468441919553426073647925187139930291) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)))) = N3.frac (4553573563737468441919553426073647925187139930291) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1337595443360875491634942591190338134765625 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1337595443360875491634942591190338134765624)
+  have he115 : (((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 33439886084021887290873564779758453369140625 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 33439886084021887290873564779758453369140624)
+  have he117 : ((-38327282915198892091007838218220854352403649645485871646487138423030271 : Int) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) - (4553573563737468441919553426073647925187139930291 : Int) * ((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int)) * ((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) = (-1067904878384212763064761467225926504128294903234784895860460772543853031 : Int) * ((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := rfl
+  have he118 : N3.frac (-38327282915198892091007838218220854352403649645485871646487138423030271) ((1337595443360875491634942591190338134765625 * 2 ^ 92 : Nat) : Int) - N3.frac (4553573563737468441919553426073647925187139930291) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) = N3.frac (-1067904878384212763064761467225926504128294903234784895860460772543853031) ((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G000082W.lo) + (min (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo)))))) (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G000082C000.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G000082C000.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)))))) = N3.frac (-1067904878384212763064761467225926504128294903234784895860460772543853031) ((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C000 = N3.frac (-1067904878384212763064761467225926504128294903234784895860460772543853031) ((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 8 := by decide +kernel
+  have he124 : (0 : Int) * 8 ≤ (3 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G000082C000.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 8 := by decide +kernel
+  have he127 : (0 : Int) < 128 := by decide +kernel
+  have he128 : (3 : Int) * 128 ≤ (49 : Int) * 8 := by decide +kernel
+  have he129 : (q11ConsumerS005G000082C000.lo) ≤ (q11ConsumerS005G000082C000.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 128 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (49 : Int) * 1 ≤ (1 : Int) * 128 := by decide +kernel
+  have he134 : (q11ConsumerS005G000082C000.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 165586295570210785251884759882137599999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((33439886084021887290873564779758453369140625 * 2 ^ 92 : Nat) : Int) ≤ (-1067904878384212763064761467225926504128294903234784895860460772543853031 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 22251927628231646128700174831136946335852548382607552069769613728073484500 rfl
+  have he138 : (q11ConsumerS005G000082C000.lower) ≤ (cellLower q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C000) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G000082C000_left : (if q11ConsumerS005G000082C000.lo = 0 then decide (q11ConsumerS005G000082C000.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G000082C000.lo = N3.frac (3) 8 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G000082C000.hi = N3.frac (49) 128 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G000082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 8 := by decide +kernel
+  have he7 : (0 : Int) * 8 < (3 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G000082C000.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G000082C000_right : (if q11ConsumerS005G000082C000.hi = 1 then decide (q11ConsumerS005G000082C000.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G000082C000.lo = N3.frac (3) 8 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G000082C000.hi = N3.frac (49) 128 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G000082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G000082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 128 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (49 : Int) * 1 < (1 : Int) * 128 := by decide +kernel
+  have he8 : (q11ConsumerS005G000082C000.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G000082C000_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C000 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G000082C000 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G000082C000_main q11ConsumerS005G000082C000_left q11ConsumerS005G000082C000_right
+theorem q11ConsumerS005G000082C001_main : decide (0 ≤ q11ConsumerS005G000082C001.lo ∧ q11ConsumerS005G000082C001.lo ≤ q11ConsumerS005G000082C001.hi ∧ q11ConsumerS005G000082C001.hi ≤ 1 ∧ q11ConsumerS005G000082C001.lower ≤ cellLower q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C001) = true := by
+  have he1 : q11ConsumerS005G000082C001.lo = N3.frac (49) 128 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G000082C001.hi = N3.frac (25) 64 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G000082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G000082W.lo = N3.frac (-1059742823496914256582769064478319951752294857100557) 185057106133785976378490880000000000000000000000000 := by simp only [q11EdgeS005G000082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G000082D.lo = N3.frac (1853952230827381824491887562496544343776995167) 757993906723987359246298644480000000000000000 := by simp only [q11EdgeS005G000082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G000082D.hi = N3.frac (1853952239466240789962061940102216844664365143) 757993906723987359246298644480000000000000000 := by simp only [q11EdgeS005G000082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G000082T.lo = N3.frac (165289711965) 137438953472 := by simp only [q11EdgeS005G000082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G000082T.hi = N3.frac (330579423931) 274877906944 := by simp only [q11EdgeS005G000082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (128 : Int) ≠ 0 := by decide +kernel
+  have he25 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (49) * 6400000000000000000000 = (7696902001294993434227 : Int) * 50000000000000000000 * (128) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (49) 128 = N3.frac (7696902001294993434227) 6400000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G000082C001.lo)) = N3.frac (7696902001294993434227) 6400000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he31 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((7696902001294993434227 : Int) * 274877906944 - (330579423931 : Int) * 6400000000000000000000) * 26214400000000000000000000 = (-16232541610203083 : Int) * 6400000000000000000000 * 274877906944 := by decide +kernel
+  have he33 : N3.frac (7696902001294993434227) 6400000000000000000000 - N3.frac (330579423931) 274877906944 = N3.frac (-16232541610203083) 26214400000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi)) = N3.frac (-16232541610203083) 26214400000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (64 : Int) ≠ 0 := by decide +kernel
+  have he37 : (256000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (25) * 256000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 * (64) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (25) 64 = N3.frac (314159265358979323847) 256000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G000082C001.hi)) = N3.frac (314159265358979323847) 256000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (256000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (137438953472 : Int) ≠ 0 := by decide +kernel
+  have he43 : (524288000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((314159265358979323847 : Int) * 137438953472 - (165289711965 : Int) * 256000000000000000000) * 524288000000000000000000 = (12867963186360309535531 : Int) * 256000000000000000000 * 137438953472 := by decide +kernel
+  have he45 : N3.frac (314159265358979323847) 256000000000000000000 - N3.frac (165289711965) 137438953472 = N3.frac (12867963186360309535531) 524288000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)) = N3.frac (12867963186360309535531) 524288000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he50 : (1853952230827381824491887562496544343776995167 : Int) * (-16232541610203083) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = (-30094356730234306374315399148729917543424704324063662379499861 : Int) * 757993906723987359246298644480000000000000000 * (26214400000000000000000000) := rfl
+  have he51 : N3.frac (1853952230827381824491887562496544343776995167) 757993906723987359246298644480000000000000000 * N3.frac (-16232541610203083) 26214400000000000000000000 = N3.frac (-30094356730234306374315399148729917543424704324063662379499861) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi)))) = N3.frac (-30094356730234306374315399148729917543424704324063662379499861) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (524288000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 160511453203305058996193110942840576171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 160511453203305058996193110942840576171874)
+  have he56 : (1853952230827381824491887562496544343776995167 : Int) * (12867963186360309535531) * ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) = (23856589055557320305513197554876270235659507629954756380864601778677 : Int) * 757993906723987359246298644480000000000000000 * (524288000000000000000000) := rfl
+  have he57 : N3.frac (1853952230827381824491887562496544343776995167) 757993906723987359246298644480000000000000000 * N3.frac (12867963186360309535531) 524288000000000000000000 = N3.frac (23856589055557320305513197554876270235659507629954756380864601778677) ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))) = N3.frac (23856589055557320305513197554876270235659507629954756380864601778677) ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 397407109368505884604523423717130239999999999999999999999999999999999 rfl
+  have he61 : (-30094356730234306374315399148729917543424704324063662379499861 : Int) * ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) ≤ (23856589055557320305513197554876270235659507629954756380864601778677 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (191462793719567354609189674330630740996219029772121350191975688321672404409335631579415057785809040069580078125 * 2 ^ 91) rfl
+  have he62 : (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) ≤ (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))))) = N3.frac (-30094356730234306374315399148729917543424704324063662379499861) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he67 : (1853952239466240789962061940102216844664365143 : Int) * (-16232541610203083) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = (-30094356870464943995985963342454428009238992171446073496335869 : Int) * 757993906723987359246298644480000000000000000 * (26214400000000000000000000) := rfl
+  have he68 : N3.frac (1853952239466240789962061940102216844664365143) 757993906723987359246298644480000000000000000 * N3.frac (-16232541610203083) 26214400000000000000000000 = N3.frac (-30094356870464943995985963342454428009238992171446073496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi)))) = N3.frac (-30094356870464943995985963342454428009238992171446073496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (757993906723987359246298644480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (524288000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 160511453203305058996193110942840576171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 160511453203305058996193110942840576171874)
+  have he73 : (1853952239466240789962061940102216844664365143 : Int) * (12867963186360309535531) * ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) = (23856589166721839445342109888272900498879413680150087378261316395933 : Int) * 757993906723987359246298644480000000000000000 * (524288000000000000000000) := rfl
+  have he74 : N3.frac (1853952239466240789962061940102216844664365143) 757993906723987359246298644480000000000000000 * N3.frac (12867963186360309535531) 524288000000000000000000 = N3.frac (23856589166721839445342109888272900498879413680150087378261316395933) ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))) = N3.frac (23856589166721839445342109888272900498879413680150087378261316395933) ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 397407109368505884604523423717130239999999999999999999999999999999999 rfl
+  have he78 : (-30094356870464943995985963342454428009238992171446073496335869 : Int) * ((160511453203305058996193110942840576171875 * 2 ^ 91 : Nat) : Int) ≤ (23856589166721839445342109888272900498879413680150087378261316395933 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (191462794611726302706841003213508783270346196096616554624199413596293043445894506738389027304947376251220703125 * 2 ^ 91) rfl
+  have he79 : (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) ≤ (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))))) = N3.frac (-30094356870464943995985963342454428009238992171446073496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he83 : (-30094356870464943995985963342454428009238992171446073496335869 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) ≤ (-30094356730234306374315399148729917543424704324063662379499861 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (70339448213376264377537518464717440370574756547173068730967733037736135884188115596771240234375 * 2 ^ 95) rfl
+  have he84 : (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))) ≤ (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))) (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))) = N3.frac (-30094356870464943995985963342454428009238992171446073496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (-16232541610203083 : Int) * (-16232541610203083) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (263495407126974498595608502704889 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he89 : (N3.frac (-16232541610203083) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (263495407126974498595608502704889) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat) = N3.frac (263495407126974498595608502704889) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (524288000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 14551915228366851806640625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 14551915228366851806640624)
+  have he93 : (12867963186360309535531 : Int) * (12867963186360309535531) * ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) = (165584476565524170273685156884926564951451961 : Int) * 524288000000000000000000 * 524288000000000000000000 := rfl
+  have he94 : (N3.frac (12867963186360309535531) 524288000000000000000000) ^ (2 : Nat) = N3.frac (165584476565524170273685156884926564951451961) ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat) = N3.frac (165584476565524170273685156884926564951451961) ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 274877906943999999999999999999999999999999999999 rfl
+  have he98 : (263495407126974498595608502704889 : Int) * ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) ≤ (165584476565524170273685156884926564951451961 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (6023928165287509359605694265887982572459836921349051408469676971435546875 * 2 ^ 74) rfl
+  have he99 : ((((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ≤ ((((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)) := by simpa only [he90, he95] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)) = N3.frac (165584476565524170273685156884926564951451961) ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) := (max_eq_right he99).trans he95
+  have he101 : (185057106133785976378490880000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he103 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he104 : ((-1059742823496914256582769064478319951752294857100557 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) + (-30094356870464943995985963342454428009238992171446073496335869 : Int) * 185057106133785976378490880000000000000000000000000) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = (-113789019257343034093943590222358450687464535614136134631042873496335869 : Int) * 185057106133785976378490880000000000000000000000000 * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := rfl
+  have he105 : N3.frac (-1059742823496914256582769064478319951752294857100557) 185057106133785976378490880000000000000000000000000 + N3.frac (-30094356870464943995985963342454428009238992171446073496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = N3.frac (-113789019257343034093943590222358450687464535614136134631042873496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G000082W.lo) + (min (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))) (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))))) = N3.frac (-113789019257343034093943590222358450687464535614136134631042873496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 14551915228366851806640625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 14551915228366851806640624)
+  have he110 : (((582076609134674072265625 * 2 ^ 72 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 582076609134674072265625 72 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 582076609134674072265624)
+  have he111 : (1100 : Int) * (165584476565524170273685156884926564951451961) * ((582076609134674072265625 * 2 ^ 72 : Nat) : Int) = (1821429242220765873010536725734192214465971571 : Int) * 1 * (((14551915228366851806640625 * 2 ^ 74 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (165584476565524170273685156884926564951451961) ((14551915228366851806640625 * 2 ^ 74 : Nat) : Int) = N3.frac (1821429242220765873010536725734192214465971571) ((582076609134674072265625 * 2 ^ 72 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)))) = N3.frac (1821429242220765873010536725734192214465971571) ((582076609134674072265625 * 2 ^ 72 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he115 : (((582076609134674072265625 * 2 ^ 72 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 582076609134674072265625 72 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 582076609134674072265624)
+  have he116 : (((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4012786330082626474904827773571014404296875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4012786330082626474904827773571014404296874)
+  have he117 : ((-113789019257343034093943590222358450687464535614136134631042873496335869 : Int) * ((582076609134674072265625 * 2 ^ 72 : Nat) : Int) - (1821429242220765873010536725734192214465971571 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int)) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) = (-126955754593000441716511299617091375693039674324562615441857819041756669 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) * ((582076609134674072265625 * 2 ^ 72 : Nat) : Int) := rfl
+  have he118 : N3.frac (-113789019257343034093943590222358450687464535614136134631042873496335869) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) - N3.frac (1821429242220765873010536725734192214465971571) ((582076609134674072265625 * 2 ^ 72 : Nat) : Int) = N3.frac (-126955754593000441716511299617091375693039674324562615441857819041756669) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G000082W.lo) + (min (min (((q11EdgeS005G000082D.lo) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.lo) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo)))))) (min (((q11EdgeS005G000082D.hi) * (((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))))) (((q11EdgeS005G000082D.hi) * (((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G000082C001.lo))) - (q11EdgeS005G000082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G000082C001.hi))) - (q11EdgeS005G000082T.lo))) ^ (2 : Nat)))))) = N3.frac (-126955754593000441716511299617091375693039674324562615441857819041756669) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C001 = N3.frac (-126955754593000441716511299617091375693039674324562615441857819041756669) ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 128 := by decide +kernel
+  have he124 : (0 : Int) * 128 ≤ (49 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G000082C001.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 128 := by decide +kernel
+  have he127 : (0 : Int) < 64 := by decide +kernel
+  have he128 : (49 : Int) * 64 ≤ (25 : Int) * 128 := by decide +kernel
+  have he129 : (q11ConsumerS005G000082C001.lo) ≤ (q11ConsumerS005G000082C001.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 64 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (25 : Int) * 1 ≤ (1 : Int) * 64 := by decide +kernel
+  have he134 : (q11ConsumerS005G000082C001.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 19870355468425294230226171185856511999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((4012786330082626474904827773571014404296875 * 2 ^ 92 : Nat) : Int) ≤ (-126955754593000441716511299617091375693039674324562615441857819041756669 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 3266646721940342461074059204746335961480162837718692279071090479121665500 rfl
+  have he138 : (q11ConsumerS005G000082C001.lower) ≤ (cellLower q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C001) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G000082C001_left : (if q11ConsumerS005G000082C001.lo = 0 then decide (q11ConsumerS005G000082C001.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G000082C001.lo = N3.frac (49) 128 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G000082C001.hi = N3.frac (25) 64 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G000082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 128 := by decide +kernel
+  have he7 : (0 : Int) * 128 < (49 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G000082C001.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G000082C001_right : (if q11ConsumerS005G000082C001.hi = 1 then decide (q11ConsumerS005G000082C001.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G000082C001.lo = N3.frac (49) 128 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G000082C001.hi = N3.frac (25) 64 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G000082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G000082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 64 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (25 : Int) * 1 < (1 : Int) * 64 := by decide +kernel
+  have he8 : (q11ConsumerS005G000082C001.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G000082C001_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082C001 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G000082C001 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G000082C001_main q11ConsumerS005G000082C001_left q11ConsumerS005G000082C001_right
+theorem q11ConsumerS005G000082_positive : decide (0 < q11LiteralS005G000082T) = true := by
+  have he1 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11LiteralS005G000082T = N3.frac (171519267) 250000000 := by simp only [q11LiteralS005G000082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : (0 : Int) < 1 := by decide +kernel
+  have he4 : (0 : Int) < 250000000 := by decide +kernel
+  have he5 : (0 : Int) * 250000000 < (171519267 : Int) * 1 := by decide +kernel
+  have he6 : ((0 : Rat)) < (q11LiteralS005G000082T) := by simpa only [he1, he2] using (N3.lt he3 he4 he5)
+  exact q11DecideTrue082 he6
+theorem q11ConsumerS005G000082_ok : q11CheckGrpFrom (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G000082 = true := by
+  apply q11CheckGrpFromLiteral082_exact (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G000082 q11LiteralS005G000082T q11LiteralS005G000082C q11LiteralS005G000082S [q11ConsumerS005G000082C000, q11ConsumerS005G000082C001] q11EdgeS005G000082W q11EdgeS005G000082D q11EdgeS005G000082T q11ConsumerS005G000082_t q11ConsumerS005G000082_cells q11LiteralS005G000082C_exact q11LiteralS005G000082S_exact q11EdgeS005G000082WDI_exact q11EdgeS005G000082T_exact q11ConsumerS005G000082_positive
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G000082C000_ok
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G000082C001_ok
+  exact q11AllCellsFromNil082_exact _ _ _ _
+
+theorem q11ConsumerS005G001082_t : q11ConsumerS005G001082.t = q11LiteralS005G001082T := by
+  have hBridge1 : q11ConsumerS005G001082.t = N3.frac (722799253) (1000000000) := by simp only [q11ConsumerS005G001082, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge2 : q11LiteralS005G001082T = N3.frac (722799253) (1000000000) := by simp only [q11LiteralS005G001082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hInt3 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt4 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt5 : (722799253 : Int) * 1000000000 = (722799253 : Int) * 1000000000 := by decide +kernel
+  have hBridge6 : q11ConsumerS005G001082.t = q11LiteralS005G001082T := by simpa only [hBridge1, hBridge2] using N3.eq hInt3 hInt4 hInt5
+  exact hBridge6
+theorem q11ConsumerS005G001082C000_main : decide (0 ≤ q11ConsumerS005G001082C000.lo ∧ q11ConsumerS005G001082C000.lo ≤ q11ConsumerS005G001082C000.hi ∧ q11ConsumerS005G001082C000.hi ≤ 1 ∧ q11ConsumerS005G001082C000.lower ≤ cellLower q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C000) = true := by
+  have he1 : q11ConsumerS005G001082C000.lo = N3.frac (25) 64 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G001082C000.hi = N3.frac (51) 128 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G001082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G001082W.lo = N3.frac (-8588217168233700177534752088108115304067450213146021) 1532537035535798699179376640000000000000000000000000 := by simp only [q11EdgeS005G001082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G001082D.lo = N3.frac (5338379376224514423928859102018536120578385327) 2092423899184877157279575572480000000000000000 := by simp only [q11EdgeS005G001082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G001082D.hi = N3.frac (5338379397882217518591236323744267607958286383) 2092423899184877157279575572480000000000000000 := by simp only [q11EdgeS005G001082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G001082T.lo = N3.frac (172036230739) 137438953472 := by simp only [q11EdgeS005G001082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G001082T.hi = N3.frac (344072461479) 274877906944 := by simp only [q11EdgeS005G001082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (64 : Int) ≠ 0 := by decide +kernel
+  have he25 : (128000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (25) * 128000000000000000000 = (157079632679489661923 : Int) * 50000000000000000000 * (64) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (25) 64 = N3.frac (157079632679489661923) 128000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G001082C000.lo)) = N3.frac (157079632679489661923) 128000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (128000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he31 : (1048576000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((157079632679489661923 : Int) * 274877906944 - (344072461479 : Int) * 128000000000000000000) * 1048576000000000000000000 = (-25735927070425132886159 : Int) * 128000000000000000000 * 274877906944 := by decide +kernel
+  have he33 : N3.frac (157079632679489661923) 128000000000000000000 - N3.frac (344072461479) 274877906944 = N3.frac (-25735927070425132886159) 1048576000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi)) = N3.frac (-25735927070425132886159) 1048576000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (128 : Int) ≠ 0 := by decide +kernel
+  have he37 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (51) * 12800000000000000000000 = (16022122533307945516197 : Int) * 100000000000000000000 * (128) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (51) 128 = N3.frac (16022122533307945516197) 12800000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G001082C000.hi)) = N3.frac (16022122533307945516197) 12800000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (137438953472 : Int) ≠ 0 := by decide +kernel
+  have he43 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((16022122533307945516197 : Int) * 137438953472 - (172036230739 : Int) * 12800000000000000000000) * 13107200000000000000000000 = (-605035617586147 : Int) * 12800000000000000000000 * 137438953472 := by decide +kernel
+  have he45 : N3.frac (16022122533307945516197) 12800000000000000000000 - N3.frac (172036230739) 137438953472 = N3.frac (-605035617586147) 13107200000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)) = N3.frac (-605035617586147) 13107200000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (1048576000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 886175991115950751700438559055328369140625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 886175991115950751700438559055328369140624)
+  have he50 : (5338379376224514423928859102018536120578385327 : Int) * (-25735927070425132886159) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) = (-137388142300775715792022190639667936509499248277687782076459526988993 : Int) * 2092423899184877157279575572480000000000000000 * (1048576000000000000000000) := rfl
+  have he51 : N3.frac (5338379376224514423928859102018536120578385327) 2092423899184877157279575572480000000000000000 * N3.frac (-25735927070425132886159) 1048576000000000000000000 = N3.frac (-137388142300775715792022190639667936509499248277687782076459526988993) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi)))) = N3.frac (-137388142300775715792022190639667936509499248277687782076459526988993) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he56 : (5338379376224514423928859102018536120578385327 : Int) * (-605035617586147) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) = (-3229909662803149271243067286938479923221788654653850583265069 : Int) * 2092423899184877157279575572480000000000000000 * (13107200000000000000000000) := rfl
+  have he57 : N3.frac (5338379376224514423928859102018536120578385327) 2092423899184877157279575572480000000000000000 * N3.frac (-605035617586147) 13107200000000000000000000 = N3.frac (-3229909662803149271243067286938479923221788654653850583265069) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))) = N3.frac (-3229909662803149271243067286938479923221788654653850583265069) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2194065482511681750071588235488788479999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 27425818531396021875894852943609855999999999999999999999999999999999999 rfl
+  have he61 : (-137388142300775715792022190639667936509499248277687782076459526988993 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) ≤ (-3229909662803149271243067286938479923221788654653850583265069 : Int) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3043751823549693166331650287547172182840432041766649263052031150877682535311794426931407651863992214202880859375 * 2 ^ 90) rfl
+  have he62 : (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) ≤ (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))))) = N3.frac (-137388142300775715792022190639667936509499248277687782076459526988993) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (1048576000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 886175991115950751700438559055328369140625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 886175991115950751700438559055328369140624)
+  have he67 : (5338379397882217518591236323744267607958286383 : Int) * (-25735927070425132886159) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) = (-137388142858156783149173838915039104027055247344665049217284658872897 : Int) * 2092423899184877157279575572480000000000000000 * (1048576000000000000000000) := rfl
+  have he68 : N3.frac (5338379397882217518591236323744267607958286383) 2092423899184877157279575572480000000000000000 * N3.frac (-25735927070425132886159) 1048576000000000000000000 = N3.frac (-137388142858156783149173838915039104027055247344665049217284658872897) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi)))) = N3.frac (-137388142858156783149173838915039104027055247344665049217284658872897) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he73 : (5338379397882217518591236323744267607958286383 : Int) * (-605035617586147) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) = (-3229909675906831038619525791799122099847887137603028999536301 : Int) * 2092423899184877157279575572480000000000000000 * (13107200000000000000000000) := rfl
+  have he74 : N3.frac (5338379397882217518591236323744267607958286383) 2092423899184877157279575572480000000000000000 * N3.frac (-605035617586147) 13107200000000000000000000 = N3.frac (-3229909675906831038619525791799122099847887137603028999536301) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))) = N3.frac (-3229909675906831038619525791799122099847887137603028999536301) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2194065482511681750071588235488788479999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 27425818531396021875894852943609855999999999999999999999999999999999999 rfl
+  have he78 : (-137388142858156783149173838915039104027055247344665049217284658872897 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) ≤ (-3229909675906831038619525791799122099847887137603028999536301 : Int) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3043751835898136137969573097385604403930617052535965737420232744825970646386253905006688437424600124359130859375 * 2 ^ 90) rfl
+  have he79 : (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) ≤ (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))))) = N3.frac (-137388142858156783149173838915039104027055247344665049217284658872897) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2194065482511681750071588235488788479999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2194065482511681750071588235488788479999999999999999999999999999999999 rfl
+  have he83 : (-137388142858156783149173838915039104027055247344665049217284658872897 : Int) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) ≤ (-137388142300775715792022190639667936509499248277687782076459526988993 : Int) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3858888435894455988995039029456863776232726159432388222853169884055093792026746086776256561279296875 * 2 ^ 98) rfl
+  have he84 : (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))) ≤ (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))) (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))) = N3.frac (-137388142858156783149173838915039104027055247344665049217284658872897) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (1048576000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 14551915228366851806640625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 14551915228366851806640624)
+  have he88 : (-25735927070425132886159 : Int) * (-25735927070425132886159) * ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) = (662337942174241162806674010819153881253773281 : Int) * 1048576000000000000000000 * 1048576000000000000000000 := rfl
+  have he89 : (N3.frac (-25735927070425132886159) 1048576000000000000000000) ^ (2 : Nat) = N3.frac (662337942174241162806674010819153881253773281) ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat) = N3.frac (662337942174241162806674010819153881253773281) ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (-605035617586147 : Int) * (-605035617586147) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = (366068098547850312938966305609 : Int) * 13107200000000000000000000 * 13107200000000000000000000 := rfl
+  have he94 : (N3.frac (-605035617586147) 13107200000000000000000000) ^ (2 : Nat) = N3.frac (366068098547850312938966305609) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat) = N3.frac (366068098547850312938966305609) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 171798691839999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1099511627775999999999999999999999999999999999999 rfl
+  have he98 : (366068098547850312938966305609 : Int) * ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) ≤ (662337942174241162806674010819153881253773281 : Int) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (6023928491906564526869607835696223250528318431883235462009906768798828125 * 2 ^ 74) rfl
+  have he99 : ((((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)) ≤ ((((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) := by simpa only [he95, he90] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)) = N3.frac (662337942174241162806674010819153881253773281) ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) := (max_eq_left he99).trans he90
+  have he101 : (1532537035535798699179376640000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 886175991115950751700438559055328369140625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 886175991115950751700438559055328369140624)
+  have he103 : (((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 2658527973347852255101315677165985107421875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 2658527973347852255101315677165985107421874)
+  have he104 : ((-8588217168233700177534752088108115304067450213146021 : Int) * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) + (-137388142858156783149173838915039104027055247344665049217284658872897 : Int) * 1532537035535798699179376640000000000000000000000000) * ((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) = (-37298276297083942697028675638637183055247960185604384615181069976618691 : Int) * 1532537035535798699179376640000000000000000000000000 * ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) := rfl
+  have he105 : N3.frac (-8588217168233700177534752088108115304067450213146021) 1532537035535798699179376640000000000000000000000000 + N3.frac (-137388142858156783149173838915039104027055247344665049217284658872897) ((886175991115950751700438559055328369140625 * 2 ^ 91 : Nat) : Int) = N3.frac (-37298276297083942697028675638637183055247960185604384615181069976618691) ((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G001082W.lo) + (min (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))) (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))))) = N3.frac (-37298276297083942697028675638637183055247960185604384615181069976618691) ((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 14551915228366851806640625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 14551915228366851806640624)
+  have he110 : (((582076609134674072265625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 582076609134674072265625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 582076609134674072265624)
+  have he111 : (1100 : Int) * (662337942174241162806674010819153881253773281) * ((582076609134674072265625 * 2 ^ 74 : Nat) : Int) = (7285717363916652790873414119010692693791506091 : Int) * 1 * (((14551915228366851806640625 * 2 ^ 76 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (662337942174241162806674010819153881253773281) ((14551915228366851806640625 * 2 ^ 76 : Nat) : Int) = N3.frac (7285717363916652790873414119010692693791506091) ((582076609134674072265625 * 2 ^ 74 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)))) = N3.frac (7285717363916652790873414119010692693791506091) ((582076609134674072265625 * 2 ^ 74 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 2658527973347852255101315677165985107421875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 2658527973347852255101315677165985107421874)
+  have he115 : (((582076609134674072265625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 582076609134674072265625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 582076609134674072265624)
+  have he116 : (((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 531705594669570451020263135433197021484375 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 531705594669570451020263135433197021484374)
+  have he117 : ((-37298276297083942697028675638637183055247960185604384615181069976618691 : Int) * ((582076609134674072265625 * 2 ^ 74 : Nat) : Int) - (7285717363916652790873414119010692693791506091 : Int) * ((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int)) * ((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) = (-8331970235248704237954544248414116680625143103941546665637248747834919 : Int) * ((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) * ((582076609134674072265625 * 2 ^ 74 : Nat) : Int) := rfl
+  have he118 : N3.frac (-37298276297083942697028675638637183055247960185604384615181069976618691) ((2658527973347852255101315677165985107421875 * 2 ^ 91 : Nat) : Int) - N3.frac (7285717363916652790873414119010692693791506091) ((582076609134674072265625 * 2 ^ 74 : Nat) : Int) = N3.frac (-8331970235248704237954544248414116680625143103941546665637248747834919) ((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G001082W.lo) + (min (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo)))))) (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G001082C000.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G001082C000.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)))))) = N3.frac (-8331970235248704237954544248414116680625143103941546665637248747834919) ((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C000 = N3.frac (-8331970235248704237954544248414116680625143103941546665637248747834919) ((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 64 := by decide +kernel
+  have he124 : (0 : Int) * 64 ≤ (25 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G001082C000.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 64 := by decide +kernel
+  have he127 : (0 : Int) < 128 := by decide +kernel
+  have he128 : (25 : Int) * 128 ≤ (51 : Int) * 64 := by decide +kernel
+  have he129 : (q11ConsumerS005G001082C000.lo) ≤ (q11ConsumerS005G001082C000.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 128 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (51 : Int) * 1 ≤ (1 : Int) * 128 := by decide +kernel
+  have he134 : (q11ConsumerS005G001082C000.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1316439289507009050042952941293273087999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((531705594669570451020263135433197021484375 * 2 ^ 91 : Nat) : Int) ≤ (-8331970235248704237954544248414116680625143103941546665637248747834919 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 255934455829691280117006805597045962279428448029226667181375626082540500 rfl
+  have he138 : (q11ConsumerS005G001082C000.lower) ≤ (cellLower q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C000) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G001082C000_left : (if q11ConsumerS005G001082C000.lo = 0 then decide (q11ConsumerS005G001082C000.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G001082C000.lo = N3.frac (25) 64 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G001082C000.hi = N3.frac (51) 128 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G001082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 64 := by decide +kernel
+  have he7 : (0 : Int) * 64 < (25 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G001082C000.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G001082C000_right : (if q11ConsumerS005G001082C000.hi = 1 then decide (q11ConsumerS005G001082C000.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G001082C000.lo = N3.frac (25) 64 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G001082C000.hi = N3.frac (51) 128 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G001082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G001082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 128 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (51 : Int) * 1 < (1 : Int) * 128 := by decide +kernel
+  have he8 : (q11ConsumerS005G001082C000.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G001082C000_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C000 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G001082C000 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G001082C000_main q11ConsumerS005G001082C000_left q11ConsumerS005G001082C000_right
+theorem q11ConsumerS005G001082C001_main : decide (0 ≤ q11ConsumerS005G001082C001.lo ∧ q11ConsumerS005G001082C001.lo ≤ q11ConsumerS005G001082C001.hi ∧ q11ConsumerS005G001082C001.hi ≤ 1 ∧ q11ConsumerS005G001082C001.lower ≤ cellLower q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C001) = true := by
+  have he1 : q11ConsumerS005G001082C001.lo = N3.frac (51) 128 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G001082C001.hi = N3.frac (13) 32 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G001082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G001082W.lo = N3.frac (-8588217168233700177534752088108115304067450213146021) 1532537035535798699179376640000000000000000000000000 := by simp only [q11EdgeS005G001082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G001082D.lo = N3.frac (5338379376224514423928859102018536120578385327) 2092423899184877157279575572480000000000000000 := by simp only [q11EdgeS005G001082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G001082D.hi = N3.frac (5338379397882217518591236323744267607958286383) 2092423899184877157279575572480000000000000000 := by simp only [q11EdgeS005G001082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G001082T.lo = N3.frac (172036230739) 137438953472 := by simp only [q11EdgeS005G001082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G001082T.hi = N3.frac (344072461479) 274877906944 := by simp only [q11EdgeS005G001082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (128 : Int) ≠ 0 := by decide +kernel
+  have he25 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (51) * 6400000000000000000000 = (8011061266653972758073 : Int) * 50000000000000000000 * (128) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (51) 128 = N3.frac (8011061266653972758073) 6400000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G001082C001.lo)) = N3.frac (8011061266653972758073) 6400000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he31 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((8011061266653972758073 : Int) * 274877906944 - (344072461479 : Int) * 6400000000000000000000) * 26214400000000000000000000 = (-1305438666917367 : Int) * 6400000000000000000000 * 274877906944 := by decide +kernel
+  have he33 : N3.frac (8011061266653972758073) 6400000000000000000000 - N3.frac (344072461479) 274877906944 = N3.frac (-1305438666917367) 26214400000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi)) = N3.frac (-1305438666917367) 26214400000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (32 : Int) ≠ 0 := by decide +kernel
+  have he37 : (3200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (13) * 3200000000000000000000 = (4084070449666731210011 : Int) * 100000000000000000000 * (32) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (13) 32 = N3.frac (4084070449666731210011) 3200000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G001082C001.hi)) = N3.frac (4084070449666731210011) 3200000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (3200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (137438953472 : Int) ≠ 0 := by decide +kernel
+  have he43 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((4084070449666731210011 : Int) * 137438953472 - (172036230739 : Int) * 3200000000000000000000) * 13107200000000000000000000 = (321699087122559210033181 : Int) * 3200000000000000000000 * 137438953472 := by decide +kernel
+  have he45 : N3.frac (4084070449666731210011) 3200000000000000000000 - N3.frac (172036230739) 137438953472 = N3.frac (321699087122559210033181) 13107200000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)) = N3.frac (321699087122559210033181) 13107200000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he50 : (5338379376224514423928859102018536120578385327 : Int) * (-1305438666917367) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) = (-6968926856397695299300402428577381388362100915039485394274009 : Int) * 2092423899184877157279575572480000000000000000 * (26214400000000000000000000) := rfl
+  have he51 : N3.frac (5338379376224514423928859102018536120578385327) 2092423899184877157279575572480000000000000000 * N3.frac (-1305438666917367) 26214400000000000000000000 = N3.frac (-6968926856397695299300402428577381388362100915039485394274009) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi)))) = N3.frac (-6968926856397695299300402428577381388362100915039485394274009) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he56 : (5338379376224514423928859102018536120578385327 : Int) * (321699087122559210033181) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) = (1717351772045323356403746962583834607911673137788725144769623073535187 : Int) * 2092423899184877157279575572480000000000000000 * (13107200000000000000000000) := rfl
+  have he57 : N3.frac (5338379376224514423928859102018536120578385327) 2092423899184877157279575572480000000000000000 * N3.frac (321699087122559210033181) 13107200000000000000000000 = N3.frac (1717351772045323356403746962583834607911673137788725144769623073535187) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))) = N3.frac (1717351772045323356403746962583834607911673137788725144769623073535187) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 54851637062792043751789705887219711999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 27425818531396021875894852943609855999999999999999999999999999999999999 rfl
+  have he61 : (-6968926856397695299300402428577381388362100915039485394274009 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) ≤ (1717351772045323356403746962583834607911673137788725144769623073535187 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (76093795588742329158533471262774854523505101284973599845038671919489824151236762295789187191985547542572021484375 * 2 ^ 90) rfl
+  have he62 : (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) ≤ (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))))) = N3.frac (-6968926856397695299300402428577381388362100915039485394274009) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he67 : (5338379397882217518591236323744267607958286383 : Int) * (-1305438666917367) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) = (-6968926884670498355688589984136947523884383902179354382313561 : Int) * 2092423899184877157279575572480000000000000000 * (26214400000000000000000000) := rfl
+  have he68 : N3.frac (5338379397882217518591236323744267607958286383) 2092423899184877157279575572480000000000000000 * N3.frac (-1305438666917367) 26214400000000000000000000 = N3.frac (-6968926884670498355688589984136947523884383902179354382313561) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi)))) = N3.frac (-6968926884670498355688589984136947523884383902179354382313561) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (2092423899184877157279575572480000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he73 : (5338379397882217518591236323744267607958286383 : Int) * (321699087122559210033181) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) = (1717351779012586671128059270477599407209632156013748156553901330474323 : Int) * 2092423899184877157279575572480000000000000000 * (13107200000000000000000000) := rfl
+  have he74 : N3.frac (5338379397882217518591236323744267607958286383) 2092423899184877157279575572480000000000000000 * N3.frac (321699087122559210033181) 13107200000000000000000000 = N3.frac (1717351779012586671128059270477599407209632156013748156553901330474323) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))) = N3.frac (1717351779012586671128059270477599407209632156013748156553901330474323) ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 54851637062792043751789705887219711999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 27425818531396021875894852943609855999999999999999999999999999999999999 rfl
+  have he78 : (-6968926884670498355688589984136947523884383902179354382313561 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 90 : Nat) : Int) ≤ (1717351779012586671128059270477599407209632156013748156553901330474323 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (76093795897453403449481541509718317919826346760225565472405330782752077134153567290426333784125745296478271484375 * 2 ^ 90) rfl
+  have he79 : (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) ≤ (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))))) = N3.frac (-6968926884670498355688589984136947523884383902179354382313561) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 54851637062792043751789705887219711999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 54851637062792043751789705887219711999999999999999999999999999999999999 rfl
+  have he83 : (-6968926884670498355688589984136947523884383902179354382313561 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) ≤ (-6968926856397695299300402428577381388362100915039485394274009 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (4893492044945485108361041642098459231941601848912056924126941075425289454869925975799560546875 * 2 ^ 98) rfl
+  have he84 : (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))) ≤ (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))) (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))) = N3.frac (-6968926884670498355688589984136947523884383902179354382313561) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (-1305438666917367 : Int) * (-1305438666917367) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (1704170113082992262266406212689 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he89 : (N3.frac (-1305438666917367) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (1704170113082992262266406212689) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat) = N3.frac (1704170113082992262266406212689) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (321699087122559210033181 : Int) * (321699087122559210033181) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = (103490302655487940957251894775451374295120978761 : Int) * 13107200000000000000000000 * 13107200000000000000000000 := rfl
+  have he94 : (N3.frac (321699087122559210033181) 13107200000000000000000000) ^ (2 : Nat) = N3.frac (103490302655487940957251894775451374295120978761) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat) = N3.frac (103490302655487940957251894775451374295120978761) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 171798691839999999999999999999999999999999999999999 rfl
+  have he98 : (1704170113082992262266406212689 : Int) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) ≤ (103490302655487940957251894775451374295120978761 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3764955278001723510213537029074479823194248659592631156556308269500732421875 * 2 ^ 74) rfl
+  have he99 : ((((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ≤ ((((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)) := by simpa only [he90, he95] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)) = N3.frac (103490302655487940957251894775451374295120978761) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := (max_eq_right he99).trans he95
+  have he101 : (1532537035535798699179376640000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 22154399777898768792510963976383209228515625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 22154399777898768792510963976383209228515624)
+  have he103 : (((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 66463199333696306377532891929149627685546875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 66463199333696306377532891929149627685546874)
+  have he104 : ((-8588217168233700177534752088108115304067450213146021 : Int) * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) + (-6968926884670498355688589984136947523884383902179354382313561 : Int) * 1532537035535798699179376640000000000000000000000000) * ((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) = (-922152796733643589343540348114367413531580703660912888394768463146940683 : Int) * 1532537035535798699179376640000000000000000000000000 * ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) := rfl
+  have he105 : N3.frac (-8588217168233700177534752088108115304067450213146021) 1532537035535798699179376640000000000000000000000000 + N3.frac (-6968926884670498355688589984136947523884383902179354382313561) ((22154399777898768792510963976383209228515625 * 2 ^ 91 : Nat) : Int) = N3.frac (-922152796733643589343540348114367413531580703660912888394768463146940683) ((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G001082W.lo) + (min (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))) (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))))) = N3.frac (-922152796733643589343540348114367413531580703660912888394768463146940683) ((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 72 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (103490302655487940957251894775451374295120978761) * ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) = (1138393329210367350529770842529965117246330766371 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (103490302655487940957251894775451374295120978761) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = N3.frac (1138393329210367350529770842529965117246330766371) ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)))) = N3.frac (1138393329210367350529770842529965117246330766371) ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 66463199333696306377532891929149627685546875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 66463199333696306377532891929149627685546874)
+  have he115 : (((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 72 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1661579983342407659438322298228740692138671875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1661579983342407659438322298228740692138671874)
+  have he117 : ((-922152796733643589343540348114367413531580703660912888394768463146940683 : Int) * ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) - (1138393329210367350529770842529965117246330766371 : Int) * ((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int)) * ((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) = (-25779804196500128695443345234669220285379425106151651552336567229500477971 : Int) * ((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) := rfl
+  have he118 : N3.frac (-922152796733643589343540348114367413531580703660912888394768463146940683) ((66463199333696306377532891929149627685546875 * 2 ^ 91 : Nat) : Int) - N3.frac (1138393329210367350529770842529965117246330766371) ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) = N3.frac (-25779804196500128695443345234669220285379425106151651552336567229500477971) ((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G001082W.lo) + (min (min (((q11EdgeS005G001082D.lo) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.lo) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo)))))) (min (((q11EdgeS005G001082D.hi) * (((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))))) (((q11EdgeS005G001082D.hi) * (((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G001082C001.lo))) - (q11EdgeS005G001082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G001082C001.hi))) - (q11EdgeS005G001082T.lo))) ^ (2 : Nat)))))) = N3.frac (-25779804196500128695443345234669220285379425106151651552336567229500477971) ((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C001 = N3.frac (-25779804196500128695443345234669220285379425106151651552336567229500477971) ((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 128 := by decide +kernel
+  have he124 : (0 : Int) * 128 ≤ (51 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G001082C001.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 128 := by decide +kernel
+  have he127 : (0 : Int) < 32 := by decide +kernel
+  have he128 : (51 : Int) * 32 ≤ (13 : Int) * 128 := by decide +kernel
+  have he129 : (q11ConsumerS005G001082C001.lo) ≤ (q11ConsumerS005G001082C001.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 32 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (13 : Int) * 1 ≤ (1 : Int) * 32 := by decide +kernel
+  have he134 : (q11ConsumerS005G001082C001.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 4113872779709403281384227941541478399999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((1661579983342407659438322298228740692138671875 * 2 ^ 91 : Nat) : Int) ≤ (-25779804196500128695443345234669220285379425106151651552336567229500477971 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 928596568793821274447949038303215802910287446924174223831716385249761014500 rfl
+  have he138 : (q11ConsumerS005G001082C001.lower) ≤ (cellLower q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C001) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G001082C001_left : (if q11ConsumerS005G001082C001.lo = 0 then decide (q11ConsumerS005G001082C001.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G001082C001.lo = N3.frac (51) 128 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G001082C001.hi = N3.frac (13) 32 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G001082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 128 := by decide +kernel
+  have he7 : (0 : Int) * 128 < (51 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G001082C001.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G001082C001_right : (if q11ConsumerS005G001082C001.hi = 1 then decide (q11ConsumerS005G001082C001.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G001082C001.lo = N3.frac (51) 128 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G001082C001.hi = N3.frac (13) 32 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G001082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G001082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 32 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (13 : Int) * 1 < (1 : Int) * 32 := by decide +kernel
+  have he8 : (q11ConsumerS005G001082C001.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G001082C001_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082C001 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G001082C001 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G001082C001_main q11ConsumerS005G001082C001_left q11ConsumerS005G001082C001_right
+theorem q11ConsumerS005G001082_positive : decide (0 < q11LiteralS005G001082T) = true := by
+  have he1 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11LiteralS005G001082T = N3.frac (722799253) 1000000000 := by simp only [q11LiteralS005G001082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : (0 : Int) < 1 := by decide +kernel
+  have he4 : (0 : Int) < 1000000000 := by decide +kernel
+  have he5 : (0 : Int) * 1000000000 < (722799253 : Int) * 1 := by decide +kernel
+  have he6 : ((0 : Rat)) < (q11LiteralS005G001082T) := by simpa only [he1, he2] using (N3.lt he3 he4 he5)
+  exact q11DecideTrue082 he6
+theorem q11ConsumerS005G001082_ok : q11CheckGrpFrom (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G001082 = true := by
+  apply q11CheckGrpFromLiteral082_exact (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G001082 q11LiteralS005G001082T q11LiteralS005G001082C q11LiteralS005G001082S [q11ConsumerS005G001082C000, q11ConsumerS005G001082C001] q11EdgeS005G001082W q11EdgeS005G001082D q11EdgeS005G001082T q11ConsumerS005G001082_t q11ConsumerS005G001082_cells q11LiteralS005G001082C_exact q11LiteralS005G001082S_exact q11EdgeS005G001082WDI_exact q11EdgeS005G001082T_exact q11ConsumerS005G001082_positive
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G001082C000_ok
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G001082C001_ok
+  exact q11AllCellsFromNil082_exact _ _ _ _
+
+theorem q11ConsumerS005G002082_t : q11ConsumerS005G002082.t = q11LiteralS005G002082T := by
+  have hBridge1 : q11ConsumerS005G002082.t = N3.frac (760848156) (1000000000) := by simp only [q11ConsumerS005G002082, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge2 : q11LiteralS005G002082T = N3.frac (190212039) (250000000) := by simp only [q11LiteralS005G002082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hInt3 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt4 : (250000000 : Int) ≠ 0 := by decide +kernel
+  have hInt5 : (760848156 : Int) * 250000000 = (190212039 : Int) * 1000000000 := by decide +kernel
+  have hBridge6 : q11ConsumerS005G002082.t = q11LiteralS005G002082T := by simpa only [hBridge1, hBridge2] using N3.eq hInt3 hInt4 hInt5
+  exact hBridge6
+theorem q11ConsumerS005G002082C000_main : decide (0 ≤ q11ConsumerS005G002082C000.lo ∧ q11ConsumerS005G002082C000.lo ≤ q11ConsumerS005G002082C000.hi ∧ q11ConsumerS005G002082C000.hi ≤ 1 ∧ q11ConsumerS005G002082C000.lower ≤ cellLower q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C000) = true := by
+  have he1 : q11ConsumerS005G002082C000.lo = N3.frac (13) 32 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G002082C000.hi = N3.frac (53) 128 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G002082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G002082W.lo = N3.frac (-271990579634229829043049486642553538071201966188337) 49667582192158517577646080000000000000000000000000 := by simp only [q11EdgeS005G002082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G002082D.lo = N3.frac (2155477646009799869515838079625383510556996889) 813753666636325151992153374720000000000000000 := by simp only [q11EdgeS005G002082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G002082D.hi = N3.frac (2155477656547612170377119196980579020903588281) 813753666636325151992153374720000000000000000 := by simp only [q11EdgeS005G002082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G002082T.lo = N3.frac (357565499145) 274877906944 := by simp only [q11EdgeS005G002082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G002082T.hi = N3.frac (178782749573) 137438953472 := by simp only [q11EdgeS005G002082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (32 : Int) ≠ 0 := by decide +kernel
+  have he25 : (1600000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (13) * 1600000000000000000000 = (2042035224833365604999 : Int) * 50000000000000000000 * (32) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (13) 32 = N3.frac (2042035224833365604999) 1600000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G002082C000.lo)) = N3.frac (2042035224833365604999) 1600000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (1600000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (137438953472 : Int) ≠ 0 := by decide +kernel
+  have he31 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((2042035224833365604999 : Int) * 137438953472 - (178782749573 : Int) * 1600000000000000000000) * 13107200000000000000000000 = (-321699086591124872051317 : Int) * 1600000000000000000000 * 137438953472 := by decide +kernel
+  have he33 : N3.frac (2042035224833365604999) 1600000000000000000000 - N3.frac (178782749573) 137438953472 = N3.frac (-321699086591124872051317) 13107200000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi)) = N3.frac (-321699086591124872051317) 13107200000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (128 : Int) ≠ 0 := by decide +kernel
+  have he37 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (53) * 12800000000000000000000 = (16650441064025904163891 : Int) * 100000000000000000000 * (128) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (53) 128 = N3.frac (16650441064025904163891) 12800000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G002082C000.hi)) = N3.frac (16650441064025904163891) 12800000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he43 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((16650441064025904163891 : Int) * 274877906944 - (357565499145 : Int) * 12800000000000000000000) * 26214400000000000000000000 = (2368307342883143 : Int) * 12800000000000000000000 * 274877906944 := by decide +kernel
+  have he45 : N3.frac (16650441064025904163891) 12800000000000000000000 - N3.frac (357565499145) 274877906944 = N3.frac (2368307342883143) 26214400000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)) = N3.frac (2368307342883143) 26214400000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he50 : (2155477646009799869515838079625383510556996889 : Int) * (-321699086591124872051317) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) = (-693415189888940612773181277712932484440882148457194694325776617352813 : Int) * 813753666636325151992153374720000000000000000 * (13107200000000000000000000) := rfl
+  have he51 : N3.frac (2155477646009799869515838079625383510556996889) 813753666636325151992153374720000000000000000 * N3.frac (-321699086591124872051317) 13107200000000000000000000 = N3.frac (-693415189888940612773181277712932484440882148457194694325776617352813) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi)))) = N3.frac (-693415189888940612773181277712932484440882148457194694325776617352813) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he56 : (2155477646009799869515838079625383510556996889 : Int) * (2368307342883143) * ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) = (5104833536465481029655033995423802166772470311353696941542127 : Int) * 813753666636325151992153374720000000000000000 * (26214400000000000000000000) := rfl
+  have he57 : N3.frac (2155477646009799869515838079625383510556996889) 813753666636325151992153374720000000000000000 * N3.frac (2368307342883143) 26214400000000000000000000 = N3.frac (5104833536465481029655033995423802166772470311353696941542127) ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))) = N3.frac (5104833536465481029655033995423802166772470311353696941542127) ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 10666032059335641032191552713129983999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 21332064118671282064383105426259967999999999999999999999999999999999999 rfl
+  have he61 : (-693415189888940612773181277712932484440882148457194694325776617352813 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) ≤ (5104833536465481029655033995423802166772470311353696941542127 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (5974432071265226947999172250178161167987695043824846132900728021583448118428694219924203935079276561737060546875 * 2 ^ 91) rfl
+  have he62 : (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) ≤ (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))))) = N3.frac (-693415189888940612773181277712932484440882148457194694325776617352813) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he67 : (2155477656547612170377119196980579020903588281 : Int) * (-321699086591124872051317) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) = (-693415193278945204628975374002576821566589430166982486562534471816077 : Int) * 813753666636325151992153374720000000000000000 * (13107200000000000000000000) := rfl
+  have he68 : N3.frac (2155477656547612170377119196980579020903588281) 813753666636325151992153374720000000000000000 * N3.frac (-321699086591124872051317) 13107200000000000000000000 = N3.frac (-693415193278945204628975374002576821566589430166982486562534471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi)))) = N3.frac (-693415193278945204628975374002576821566589430166982486562534471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he73 : (2155477656547612170377119196980579020903588281 : Int) * (2368307342883143) * ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) = (5104833561422259279709114158001609705596159098295316767247183 : Int) * 813753666636325151992153374720000000000000000 * (26214400000000000000000000) := rfl
+  have he74 : N3.frac (2155477656547612170377119196980579020903588281) 813753666636325151992153374720000000000000000 * N3.frac (2368307342883143) 26214400000000000000000000 = N3.frac (5104833561422259279709114158001609705596159098295316767247183) ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))) = N3.frac (5104833561422259279709114158001609705596159098295316767247183) ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 10666032059335641032191552713129983999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 21332064118671282064383105426259967999999999999999999999999999999999999 rfl
+  have he78 : (-693415193278945204628975374002576821566589430166982486562534471816077 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 92 : Nat) : Int) ≤ (5104833561422259279709114158001609705596159098295316767247183 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (5974432100473344177971417059606417920695925885868599648157017062355130667995403874530617031268775463104248046875 * 2 ^ 91) rfl
+  have he79 : (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) ≤ (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))))) = N3.frac (-693415193278945204628975374002576821566589430166982486562534471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 10666032059335641032191552713129983999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 10666032059335641032191552713129983999999999999999999999999999999999999 rfl
+  have he83 : (-693415193278945204628975374002576821566589430166982486562534471816077 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) ≤ (-693415189888940612773181277712932484440882148457194694325776617352813 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (456376830038422531921441104552873772595899569842876732427733475215678756460707518272101879119873046875 * 2 ^ 96) rfl
+  have he84 : (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))) ≤ (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))) (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))) = N3.frac (-693415193278945204628975374002576821566589430166982486562534471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (-321699086591124872051317 : Int) * (-321699086591124872051317) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = (103490302313564058450979862350209894115481434489 : Int) * 13107200000000000000000000 * 13107200000000000000000000 := rfl
+  have he89 : (N3.frac (-321699086591124872051317) 13107200000000000000000000) ^ (2 : Nat) = N3.frac (103490302313564058450979862350209894115481434489) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat) = N3.frac (103490302313564058450979862350209894115481434489) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (2368307342883143 : Int) * (2368307342883143) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (5608879670354213066651753558449 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he94 : (N3.frac (2368307342883143) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (5608879670354213066651753558449) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat) = N3.frac (5608879670354213066651753558449) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 171798691839999999999999999999999999999999999999999 rfl
+  have he98 : (5608879670354213066651753558449 : Int) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) ≤ (103490302313564058450979862350209894115481434489 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3764955265562605092737065015595603743442299487533091451041400432586669921875 * 2 ^ 74) rfl
+  have he99 : ((((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)) ≤ ((((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) := by simpa only [he95, he90] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)) = N3.frac (103490302313564058450979862350209894115481434489) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := (max_eq_left he99).trans he90
+  have he101 : (49667582192158517577646080000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he103 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he104 : ((-271990579634229829043049486642553538071201966188337 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) + (-693415193278945204628975374002576821566589430166982486562534471816077 : Int) * 49667582192158517577646080000000000000000000000000) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) = (-59102947410733983099007401435970391218811757639657242067900134471816077 : Int) * 49667582192158517577646080000000000000000000000000 * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := rfl
+  have he105 : N3.frac (-271990579634229829043049486642553538071201966188337) 49667582192158517577646080000000000000000000000000 + N3.frac (-693415193278945204628975374002576821566589430166982486562534471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) = N3.frac (-59102947410733983099007401435970391218811757639657242067900134471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G002082W.lo) + (min (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))) (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))))) = N3.frac (-59102947410733983099007401435970391218811757639657242067900134471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 72 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (103490302313564058450979862350209894115481434489) * ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) = (1138393325449204642960778485852308835270295779379 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (103490302313564058450979862350209894115481434489) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = N3.frac (1138393325449204642960778485852308835270295779379) ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)))) = N3.frac (1138393325449204642960778485852308835270295779379) ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he115 : (((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 72 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 107699401029681235013413242995738983154296875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 107699401029681235013413242995738983154296874)
+  have he117 : ((-59102947410733983099007401435970391218811757639657242067900134471816077 : Int) * ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) - (1138393325449204642960778485852308835270295779379 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int)) * ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) = (-1654265072951952803342813639632573446395576255675866615254003106613602501 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) := rfl
+  have he118 : N3.frac (-59102947410733983099007401435970391218811757639657242067900134471816077) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) - N3.frac (1138393325449204642960778485852308835270295779379) ((363797880709171295166015625 * 2 ^ 72 : Nat) : Int) = N3.frac (-1654265072951952803342813639632573446395576255675866615254003106613602501) ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G002082W.lo) + (min (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo)))))) (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G002082C000.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G002082C000.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)))))) = N3.frac (-1654265072951952803342813639632573446395576255675866615254003106613602501) ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C000 = N3.frac (-1654265072951952803342813639632573446395576255675866615254003106613602501) ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 32 := by decide +kernel
+  have he124 : (0 : Int) * 32 ≤ (13 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G002082C000.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 32 := by decide +kernel
+  have he127 : (0 : Int) < 128 := by decide +kernel
+  have he128 : (13 : Int) * 128 ≤ (53 : Int) * 32 := by decide +kernel
+  have he129 : (q11ConsumerS005G002082C000.lo) ≤ (q11ConsumerS005G002082C000.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 128 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (53 : Int) * 1 ≤ (1 : Int) * 128 := by decide +kernel
+  have he134 : (q11ConsumerS005G002082C000.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 266650801483391025804788817828249599999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) ≤ (-1654265072951952803342813639632573446395576255675866615254003106613602501 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 68547505706734054006878819268803683202211872162066692372998446693198749500 rfl
+  have he138 : (q11ConsumerS005G002082C000.lower) ≤ (cellLower q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C000) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G002082C000_left : (if q11ConsumerS005G002082C000.lo = 0 then decide (q11ConsumerS005G002082C000.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G002082C000.lo = N3.frac (13) 32 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G002082C000.hi = N3.frac (53) 128 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G002082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 32 := by decide +kernel
+  have he7 : (0 : Int) * 32 < (13 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G002082C000.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G002082C000_right : (if q11ConsumerS005G002082C000.hi = 1 then decide (q11ConsumerS005G002082C000.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G002082C000.lo = N3.frac (13) 32 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G002082C000.hi = N3.frac (53) 128 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G002082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G002082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 128 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (53 : Int) * 1 < (1 : Int) * 128 := by decide +kernel
+  have he8 : (q11ConsumerS005G002082C000.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G002082C000_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C000 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G002082C000 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G002082C000_main q11ConsumerS005G002082C000_left q11ConsumerS005G002082C000_right
+theorem q11ConsumerS005G002082C001_main : decide (0 ≤ q11ConsumerS005G002082C001.lo ∧ q11ConsumerS005G002082C001.lo ≤ q11ConsumerS005G002082C001.hi ∧ q11ConsumerS005G002082C001.hi ≤ 1 ∧ q11ConsumerS005G002082C001.lower ≤ cellLower q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C001) = true := by
+  have he1 : q11ConsumerS005G002082C001.lo = N3.frac (53) 128 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G002082C001.hi = N3.frac (27) 64 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G002082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G002082W.lo = N3.frac (-271990579634229829043049486642553538071201966188337) 49667582192158517577646080000000000000000000000000 := by simp only [q11EdgeS005G002082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G002082D.lo = N3.frac (2155477646009799869515838079625383510556996889) 813753666636325151992153374720000000000000000 := by simp only [q11EdgeS005G002082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G002082D.hi = N3.frac (2155477656547612170377119196980579020903588281) 813753666636325151992153374720000000000000000 := by simp only [q11EdgeS005G002082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G002082T.lo = N3.frac (357565499145) 274877906944 := by simp only [q11EdgeS005G002082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G002082T.hi = N3.frac (178782749573) 137438953472 := by simp only [q11EdgeS005G002082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (128 : Int) ≠ 0 := by decide +kernel
+  have he25 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (53) * 6400000000000000000000 = (8325220532012952081919 : Int) * 50000000000000000000 * (128) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (53) 128 = N3.frac (8325220532012952081919) 6400000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G002082C001.lo)) = N3.frac (8325220532012952081919) 6400000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (137438953472 : Int) ≠ 0 := by decide +kernel
+  have he31 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((8325220532012952081919 : Int) * 137438953472 - (178782749573 : Int) * 6400000000000000000000) * 13107200000000000000000000 = (1136469955566987 : Int) * 6400000000000000000000 * 137438953472 := by decide +kernel
+  have he33 : N3.frac (8325220532012952081919) 6400000000000000000000 - N3.frac (178782749573) 137438953472 = N3.frac (1136469955566987) 13107200000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi)) = N3.frac (1136469955566987) 13107200000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (64 : Int) ≠ 0 := by decide +kernel
+  have he37 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (27) * 6400000000000000000000 = (8482300164692441743869 : Int) * 100000000000000000000 * (64) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (27) 64 = N3.frac (8482300164692441743869) 6400000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G002082C001.hi)) = N3.frac (8482300164692441743869) 6400000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he43 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((8482300164692441743869 : Int) * 274877906944 - (357565499145 : Int) * 6400000000000000000000) * 26214400000000000000000000 = (643398177823496998121799 : Int) * 6400000000000000000000 * 274877906944 := by decide +kernel
+  have he45 : N3.frac (8482300164692441743869) 6400000000000000000000 - N3.frac (357565499145) 274877906944 = N3.frac (643398177823496998121799) 26214400000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)) = N3.frac (643398177823496998121799) 26214400000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1435992013729083133512176573276519775390625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1435992013729083133512176573276519775390624)
+  have he50 : (2155477646009799869515838079625383510556996889 : Int) * (1136469955566987) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) = (816545194862130330448609590918774166784336533292383330034481 : Int) * 813753666636325151992153374720000000000000000 * (13107200000000000000000000) := rfl
+  have he51 : N3.frac (2155477646009799869515838079625383510556996889) 813753666636325151992153374720000000000000000 * N3.frac (1136469955566987) 13107200000000000000000000 = N3.frac (816545194862130330448609590918774166784336533292383330034481) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi)))) = N3.frac (816545194862130330448609590918774166784336533292383330034481) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1435992013729083133512176573276519775390625 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1435992013729083133512176573276519775390624)
+  have he56 : (2155477646009799869515838079625383510556996889 : Int) * (643398177823496998121799) * ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) = (462276796593995310396346661997194859983659966926650561729723628694437 : Int) * 813753666636325151992153374720000000000000000 * (26214400000000000000000000) := rfl
+  have he57 : N3.frac (2155477646009799869515838079625383510556996889) 813753666636325151992153374720000000000000000 * N3.frac (643398177823496998121799) 26214400000000000000000000 = N3.frac (462276796593995310396346661997194859983659966926650561729723628694437) ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))) = N3.frac (462276796593995310396346661997194859983659966926650561729723628694437) ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 3555344019778547010730517571043327999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 7110688039557094021461035142086655999999999999999999999999999999999999 rfl
+  have he61 : (816545194862130330448609590918774166784336533292383330034481 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) ≤ (462276796593995310396346661997194859983659966926650561729723628694437 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (663825785696136327557576606455723842399039966451908081936861097733485805098142503229246358387172222137451171875 * 2 ^ 91) rfl
+  have he62 : (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) ≤ (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))))) = N3.frac (816545194862130330448609590918774166784336533292383330034481) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1435992013729083133512176573276519775390625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1435992013729083133512176573276519775390624)
+  have he67 : (2155477656547612170377119196980579020903588281 : Int) * (1136469955566987) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) = (816545198854099356226299322822588819299557530123886721226449 : Int) * 813753666636325151992153374720000000000000000 * (13107200000000000000000000) := rfl
+  have he68 : N3.frac (2155477656547612170377119196980579020903588281) 813753666636325151992153374720000000000000000 * N3.frac (1136469955566987) 13107200000000000000000000 = N3.frac (816545198854099356226299322822588819299557530123886721226449) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi)))) = N3.frac (816545198854099356226299322822588819299557530123886721226449) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (813753666636325151992153374720000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1435992013729083133512176573276519775390625 92 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1435992013729083133512176573276519775390624)
+  have he73 : (2155477656547612170377119196980579020903588281 : Int) * (643398177823496998121799) * ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) = (462276798853998387936406861104224415931751273947628492666172195679173 : Int) * 813753666636325151992153374720000000000000000 * (26214400000000000000000000) := rfl
+  have he74 : N3.frac (2155477656547612170377119196980579020903588281) 813753666636325151992153374720000000000000000 * N3.frac (643398177823496998121799) 26214400000000000000000000 = N3.frac (462276798853998387936406861104224415931751273947628492666172195679173) ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))) = N3.frac (462276798853998387936406861104224415931751273947628492666172195679173) ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 3555344019778547010730517571043327999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 7110688039557094021461035142086655999999999999999999999999999999999999 rfl
+  have he78 : (816545198854099356226299322822588819299557530123886721226449 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 92 : Nat) : Int) ≤ (462276798853998387936406861104224415931751273947628492666172195679173 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (663825788941482686443381585291415962110773617816000931776200035998118425733299817719307611696422100067138671875 * 2 ^ 91) rfl
+  have he79 : (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) ≤ (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))))) = N3.frac (816545198854099356226299322822588819299557530123886721226449) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 3555344019778547010730517571043327999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 3555344019778547010730517571043327999999999999999999999999999999999999 rfl
+  have he83 : (816545194862130330448609590918774166784336533292383330034481 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) ≤ (816545198854099356226299322822588819299557530123886721226449 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (179138613752207214212610560397856722468912632838252221396152862249131430871784687042236328125 * 2 ^ 96) rfl
+  have he84 : (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))) ≤ (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))) := by simpa only [he63, he80] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))) (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))) = N3.frac (816545194862130330448609590918774166784336533292383330034481) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := (min_eq_left he84).trans he63
+  have he86 : (13107200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (1136469955566987 : Int) * (1136469955566987) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) = (1291563959906429406072644258169 : Int) * 13107200000000000000000000 * 13107200000000000000000000 := rfl
+  have he89 : (N3.frac (1136469955566987) 13107200000000000000000000) ^ (2 : Nat) = N3.frac (1291563959906429406072644258169) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat) = N3.frac (1291563959906429406072644258169) ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (643398177823496998121799 : Int) * (643398177823496998121799) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (413961215226596264391223107036460225733638996401 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he94 : (N3.frac (643398177823496998121799) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (413961215226596264391223107036460225733638996401) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat) = N3.frac (413961215226596264391223107036460225733638996401) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 171798691839999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he98 : (1291563959906429406072644258169 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) ≤ (413961215226596264391223107036460225733638996401 : Int) * ((9094947017729282379150390625 * 2 ^ 74 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3764955319880721246817913810543746889771336679814339731819927692413330078125 * 2 ^ 74) rfl
+  have he99 : ((((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ≤ ((((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)) := by simpa only [he90, he95] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)) = N3.frac (413961215226596264391223107036460225733638996401) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := (max_eq_right he99).trans he95
+  have he101 : (49667582192158517577646080000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1435992013729083133512176573276519775390625 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1435992013729083133512176573276519775390624)
+  have he103 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he104 : ((-271990579634229829043049486642553538071201966188337 : Int) * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) + (816545194862130330448609590918774166784336533292383330034481 : Int) * 49667582192158517577646080000000000000000000000000) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) = (-58409532215005402309792035070621985624488845709137249981460450009896557 : Int) * 49667582192158517577646080000000000000000000000000 * ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) := rfl
+  have he105 : N3.frac (-271990579634229829043049486642553538071201966188337) 49667582192158517577646080000000000000000000000000 + N3.frac (816545194862130330448609590918774166784336533292383330034481) ((1435992013729083133512176573276519775390625 * 2 ^ 91 : Nat) : Int) = N3.frac (-58409532215005402309792035070621985624488845709137249981460450009896557) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G002082W.lo) + (min (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))) (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))))) = N3.frac (-58409532215005402309792035070621985624488845709137249981460450009896557) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (413961215226596264391223107036460225733638996401) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) = (4553573367492558908303454177401062483070028960411 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (413961215226596264391223107036460225733638996401) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = N3.frac (4553573367492558908303454177401062483070028960411) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)))) = N3.frac (4553573367492558908303454177401062483070028960411) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4307976041187249400536529719829559326171875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4307976041187249400536529719829559326171874)
+  have he115 : (((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 107699401029681235013413242995738983154296875 91 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 107699401029681235013413242995738983154296874)
+  have he117 : ((-58409532215005402309792035070621985624488845709137249981460450009896557 : Int) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) - (4553573367492558908303454177401062483070028960411 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int)) * ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) = (-1636929695607916863952935427795640766410984511587814686694400363493421221 : Int) * ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := rfl
+  have he118 : N3.frac (-58409532215005402309792035070621985624488845709137249981460450009896557) ((4307976041187249400536529719829559326171875 * 2 ^ 91 : Nat) : Int) - N3.frac (4553573367492558908303454177401062483070028960411) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) = N3.frac (-1636929695607916863952935427795640766410984511587814686694400363493421221) ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G002082W.lo) + (min (min (((q11EdgeS005G002082D.lo) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.lo) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo)))))) (min (((q11EdgeS005G002082D.hi) * (((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))))) (((q11EdgeS005G002082D.hi) * (((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G002082C001.lo))) - (q11EdgeS005G002082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G002082C001.hi))) - (q11EdgeS005G002082T.lo))) ^ (2 : Nat)))))) = N3.frac (-1636929695607916863952935427795640766410984511587814686694400363493421221) ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C001 = N3.frac (-1636929695607916863952935427795640766410984511587814686694400363493421221) ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 128 := by decide +kernel
+  have he124 : (0 : Int) * 128 ≤ (53 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G002082C001.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 128 := by decide +kernel
+  have he127 : (0 : Int) < 64 := by decide +kernel
+  have he128 : (53 : Int) * 64 ≤ (27 : Int) * 128 := by decide +kernel
+  have he129 : (q11ConsumerS005G002082C001.lo) ≤ (q11ConsumerS005G002082C001.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 64 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (27 : Int) * 1 ≤ (1 : Int) * 64 := by decide +kernel
+  have he134 : (q11ConsumerS005G002082C001.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 266650801483391025804788817828249599999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((107699401029681235013413242995738983154296875 * 2 ^ 91 : Nat) : Int) ≤ (-1636929695607916863952935427795640766410984511587814686694400363493421221 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 77215194378752023701817925187270023194507744206092656652799818253289389500 rfl
+  have he138 : (q11ConsumerS005G002082C001.lower) ≤ (cellLower q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C001) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G002082C001_left : (if q11ConsumerS005G002082C001.lo = 0 then decide (q11ConsumerS005G002082C001.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G002082C001.lo = N3.frac (53) 128 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G002082C001.hi = N3.frac (27) 64 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G002082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 128 := by decide +kernel
+  have he7 : (0 : Int) * 128 < (53 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G002082C001.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G002082C001_right : (if q11ConsumerS005G002082C001.hi = 1 then decide (q11ConsumerS005G002082C001.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G002082C001.lo = N3.frac (53) 128 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G002082C001.hi = N3.frac (27) 64 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G002082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G002082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 64 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (27 : Int) * 1 < (1 : Int) * 64 := by decide +kernel
+  have he8 : (q11ConsumerS005G002082C001.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G002082C001_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082C001 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G002082C001 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G002082C001_main q11ConsumerS005G002082C001_left q11ConsumerS005G002082C001_right
+theorem q11ConsumerS005G002082_positive : decide (0 < q11LiteralS005G002082T) = true := by
+  have he1 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11LiteralS005G002082T = N3.frac (190212039) 250000000 := by simp only [q11LiteralS005G002082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : (0 : Int) < 1 := by decide +kernel
+  have he4 : (0 : Int) < 250000000 := by decide +kernel
+  have he5 : (0 : Int) * 250000000 < (190212039 : Int) * 1 := by decide +kernel
+  have he6 : ((0 : Rat)) < (q11LiteralS005G002082T) := by simpa only [he1, he2] using (N3.lt he3 he4 he5)
+  exact q11DecideTrue082 he6
+theorem q11ConsumerS005G002082_ok : q11CheckGrpFrom (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G002082 = true := by
+  apply q11CheckGrpFromLiteral082_exact (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G002082 q11LiteralS005G002082T q11LiteralS005G002082C q11LiteralS005G002082S [q11ConsumerS005G002082C000, q11ConsumerS005G002082C001] q11EdgeS005G002082W q11EdgeS005G002082D q11EdgeS005G002082T q11ConsumerS005G002082_t q11ConsumerS005G002082_cells q11LiteralS005G002082C_exact q11LiteralS005G002082S_exact q11EdgeS005G002082WDI_exact q11EdgeS005G002082T_exact q11ConsumerS005G002082_positive
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G002082C000_ok
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G002082C001_ok
+  exact q11AllCellsFromNil082_exact _ _ _ _
+
+theorem q11ConsumerS005G003082_t : q11ConsumerS005G003082.t = q11LiteralS005G003082T := by
+  have hBridge1 : q11ConsumerS005G003082.t = N3.frac (800345449) (1000000000) := by simp only [q11ConsumerS005G003082, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge2 : q11LiteralS005G003082T = N3.frac (800345449) (1000000000) := by simp only [q11LiteralS005G003082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hInt3 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt4 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt5 : (800345449 : Int) * 1000000000 = (800345449 : Int) * 1000000000 := by decide +kernel
+  have hBridge6 : q11ConsumerS005G003082.t = q11LiteralS005G003082T := by simpa only [hBridge1, hBridge2] using N3.eq hInt3 hInt4 hInt5
+  exact hBridge6
+theorem q11ConsumerS005G003082C000_main : decide (0 ≤ q11ConsumerS005G003082C000.lo ∧ q11ConsumerS005G003082C000.lo ≤ q11ConsumerS005G003082C000.hi ∧ q11ConsumerS005G003082C000.hi ≤ 1 ∧ q11ConsumerS005G003082C000.lower ≤ cellLower q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C000) = true := by
+  have he1 : q11ConsumerS005G003082C000.lo = N3.frac (27) 64 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G003082C000.hi = N3.frac (55) 128 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G003082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G003082W.lo = N3.frac (-17651115420168120113946254196290408140637158067833013) 3302869118171188847097937920000000000000000000000000 := by simp only [q11EdgeS005G003082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G003082D.lo = N3.frac (12307541099095855868645734519108289640499307007) 4509517302676396505904384573440000000000000000 := by simp only [q11EdgeS005G003082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G003082D.hi = N3.frac (12307541118979422577800147089716415600485281503) 4509517302676396505904384573440000000000000000 := by simp only [q11EdgeS005G003082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G003082T.lo = N3.frac (742117073413) 549755813888 := by simp only [q11EdgeS005G003082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G003082T.hi = N3.frac (742117073415) 549755813888 := by simp only [q11EdgeS005G003082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (64 : Int) ≠ 0 := by decide +kernel
+  have he25 : (3200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (27) * 3200000000000000000000 = (4241150082346220871921 : Int) * 50000000000000000000 * (64) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (27) 64 = N3.frac (4241150082346220871921) 3200000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G003082C000.lo)) = N3.frac (4241150082346220871921) 3200000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (3200000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (549755813888 : Int) ≠ 0 := by decide +kernel
+  have he31 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((4241150082346220871921 : Int) * 549755813888 - (742117073415 : Int) * 3200000000000000000000) * 52428800000000000000000000 = (-1286796319085214255930711 : Int) * 3200000000000000000000 * 549755813888 := by decide +kernel
+  have he33 : N3.frac (4241150082346220871921) 3200000000000000000000 - N3.frac (742117073415) 549755813888 = N3.frac (-1286796319085214255930711) 52428800000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi)) = N3.frac (-1286796319085214255930711) 52428800000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (128 : Int) ≠ 0 := by decide +kernel
+  have he37 : (2560000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (55) * 2560000000000000000000 = (3455751918948772562317 : Int) * 100000000000000000000 * (128) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (55) 128 = N3.frac (3455751918948772562317) 2560000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G003082C000.hi)) = N3.frac (3455751918948772562317) 2560000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (2560000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (549755813888 : Int) ≠ 0 := by decide +kernel
+  have he43 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((3455751918948772562317 : Int) * 549755813888 - (742117073413 : Int) * 2560000000000000000000) * 10485760000000000000000000 = (6403179983609807 : Int) * 2560000000000000000000 * 549755813888 := by decide +kernel
+  have he45 : N3.frac (3455751918948772562317) 2560000000000000000000 - N3.frac (742117073413) 549755813888 = N3.frac (6403179983609807) 10485760000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)) = N3.frac (6403179983609807) 10485760000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 23873185822376568117761053144931793212890625 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 23873185822376568117761053144931793212890624)
+  have he50 : (12307541099095855868645734519108289640499307007 : Int) * (-1286796319085214255930711) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) = (-15837298583306539517023977109554409509117077964711668867216535308791977 : Int) * 4509517302676396505904384573440000000000000000 * (52428800000000000000000000) := rfl
+  have he51 : N3.frac (12307541099095855868645734519108289640499307007) 4509517302676396505904384573440000000000000000 * N3.frac (-1286796319085214255930711) 52428800000000000000000000 = N3.frac (-15837298583306539517023977109554409509117077964711668867216535308791977) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi)))) = N3.frac (-15837298583306539517023977109554409509117077964711668867216535308791977) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4774637164475313623552210628986358642578125 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4774637164475313623552210628986358642578124)
+  have he56 : (12307541099095855868645734519108289640499307007 : Int) * (6403179983609807) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) = (78807400813185628411381791170777580665305297533398001789017649 : Int) * 4509517302676396505904384573440000000000000000 * (10485760000000000000000000) := rfl
+  have he57 : N3.frac (12307541099095855868645734519108289640499307007) 4509517302676396505904384573440000000000000000 * N3.frac (6403179983609807) 10485760000000000000000000 = N3.frac (78807400813185628411381791170777580665305297533398001789017649) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))) = N3.frac (78807400813185628411381791170777580665305297533398001789017649) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 236428580758560257128759797923971071999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 47285716151712051425751959584794214399999999999999999999999999999999999 rfl
+  have he61 : (-15837298583306539517023977109554409509117077964711668867216535308791977 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) ≤ (78807400813185628411381791170777580665305297533398001789017649 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (37808678141065680575408892225273976099168620691900895929852614682989965974428438398834873805753886699676513671875 * 2 ^ 94) rfl
+  have he62 : (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) ≤ (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))))) = N3.frac (-15837298583306539517023977109554409509117077964711668867216535308791977) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 23873185822376568117761053144931793212890625 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 23873185822376568117761053144931793212890624)
+  have he67 : (12307541118979422577800147089716415600485281503 : Int) * (-1286796319085214255930711) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) = (-15837298608892639968649182150389522788526190066421973238686682097938633 : Int) * 4509517302676396505904384573440000000000000000 * (52428800000000000000000000) := rfl
+  have he68 : N3.frac (12307541118979422577800147089716415600485281503) 4509517302676396505904384573440000000000000000 * N3.frac (-1286796319085214255930711) 52428800000000000000000000 = N3.frac (-15837298608892639968649182150389522788526190066421973238686682097938633) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi)))) = N3.frac (-15837298608892639968649182150389522788526190066421973238686682097938633) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4774637164475313623552210628986358642578125 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4774637164475313623552210628986358642578124)
+  have he73 : (12307541118979422577800147089716415600485281503 : Int) * (6403179983609807) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) = (78807400940503684766209646763228431815874977854214882506499921 : Int) * 4509517302676396505904384573440000000000000000 * (10485760000000000000000000) := rfl
+  have he74 : N3.frac (12307541118979422577800147089716415600485281503) 4509517302676396505904384573440000000000000000 * N3.frac (6403179983609807) 10485760000000000000000000 = N3.frac (78807400940503684766209646763228431815874977854214882506499921) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))) = N3.frac (78807400940503684766209646763228431815874977854214882506499921) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 236428580758560257128759797923971071999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 47285716151712051425751959584794214399999999999999999999999999999999999 rfl
+  have he78 : (-15837298608892639968649182150389522788526190066421973238686682097938633 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) ≤ (78807400940503684766209646763228431815874977854214882506499921 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (37808678202147855150316856329244767473512750292268431506478574479504165641282624920130238751880824565887451171875 * 2 ^ 94) rfl
+  have he79 : (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) ≤ (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))))) = N3.frac (-15837298608892639968649182150389522788526190066421973238686682097938633) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 236428580758560257128759797923971071999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 236428580758560257128759797923971071999999999999999999999999999999999999 rfl
+  have he83 : (-15837298608892639968649182150389522788526190066421973238686682097938633 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) ≤ (-15837298583306539517023977109554409509117077964711668867216535308791977 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (19088179079738798485206921645280308225950068030495193320354045965841016846005120896734297275543212890625 * 2 ^ 98) rfl
+  have he84 : (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))) ≤ (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))) (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))) = N3.frac (-15837298608892639968649182150389522788526190066421973238686682097938633) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 78 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (-1286796319085214255930711 : Int) * (-1286796319085214255930711) * ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) = (1655844766811256542723187137119442714836832965521 : Int) * 52428800000000000000000000 * 52428800000000000000000000 := rfl
+  have he89 : (N3.frac (-1286796319085214255930711) 52428800000000000000000000) ^ (2 : Nat) = N3.frac (1655844766811256542723187137119442714836832965521) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat) = N3.frac (1655844766811256542723187137119442714836832965521) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 78 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he93 : (6403179983609807 : Int) * (6403179983609807) * ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) = (41000713902501288241158426577249 : Int) * 10485760000000000000000000 * 10485760000000000000000000 := rfl
+  have he94 : (N3.frac (6403179983609807) 10485760000000000000000000) ^ (2 : Nat) = N3.frac (41000713902501288241158426577249) ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat) = N3.frac (41000713902501288241158426577249) ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 109951162777599999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2748779069439999999999999999999999999999999999999999 rfl
+  have he98 : (41000713902501288241158426577249 : Int) * ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) ≤ (1655844766811256542723187137119442714836832965521 : Int) * ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (75299102118663336919114025230884939713913287700779619626700878143310546875 * 2 ^ 81) rfl
+  have he99 : ((((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)) ≤ ((((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) := by simpa only [he95, he90] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)) = N3.frac (1655844766811256542723187137119442714836832965521) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := (max_eq_left he99).trans he90
+  have he101 : (3302869118171188847097937920000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 23873185822376568117761053144931793212890625 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 23873185822376568117761053144931793212890624)
+  have he103 : (((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 71619557467129704353283159434795379638671875 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 71619557467129704353283159434795379638671874)
+  have he104 : ((-17651115420168120113946254196290408140637158067833013 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) + (-15837298608892639968649182150389522788526190066421973238686682097938633 : Int) * 3302869118171188847097937920000000000000000000000000) * ((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) = (-3838060069203846655465895310189671942492016695385532940923202446293815899 : Int) * 3302869118171188847097937920000000000000000000000000 * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := rfl
+  have he105 : N3.frac (-17651115420168120113946254196290408140637158067833013) 3302869118171188847097937920000000000000000000000000 + N3.frac (-15837298608892639968649182150389522788526190066421973238686682097938633) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) = N3.frac (-3838060069203846655465895310189671942492016695385532940923202446293815899) ((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G003082W.lo) + (min (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))) (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))))) = N3.frac (-3838060069203846655465895310189671942492016695385532940923202446293815899) ((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 78 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (1655844766811256542723187137119442714836832965521) * ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) = (18214292434923821969955058508313869863205162620731 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (1655844766811256542723187137119442714836832965521) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) = N3.frac (18214292434923821969955058508313869863205162620731) ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)))) = N3.frac (18214292434923821969955058508313869863205162620731) ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 71619557467129704353283159434795379638671875 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 71619557467129704353283159434795379638671874)
+  have he115 : (((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1790488936678242608832078985869884490966796875 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1790488936678242608832078985869884490966796874)
+  have he117 : ((-3838060069203846655465895310189671942492016695385532940923202446293815899 : Int) * ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) - (18214292434923821969955058508313869863205162620731 : Int) * ((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int)) * ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) = (-107701389228660424197142263248142399463139227606894782335638935443965151971 : Int) * ((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) := rfl
+  have he118 : N3.frac (-3838060069203846655465895310189671942492016695385532940923202446293815899) ((71619557467129704353283159434795379638671875 * 2 ^ 93 : Nat) : Int) - N3.frac (18214292434923821969955058508313869863205162620731) ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) = N3.frac (-107701389228660424197142263248142399463139227606894782335638935443965151971) ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G003082W.lo) + (min (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo)))))) (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G003082C000.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G003082C000.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)))))) = N3.frac (-107701389228660424197142263248142399463139227606894782335638935443965151971) ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C000 = N3.frac (-107701389228660424197142263248142399463139227606894782335638935443965151971) ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 64 := by decide +kernel
+  have he124 : (0 : Int) * 64 ≤ (27 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G003082C000.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 64 := by decide +kernel
+  have he127 : (0 : Int) < 128 := by decide +kernel
+  have he128 : (27 : Int) * 128 ≤ (55 : Int) * 64 := by decide +kernel
+  have he129 : (q11ConsumerS005G003082C000.lo) ≤ (q11ConsumerS005G003082C000.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 128 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (55 : Int) * 1 ≤ (1 : Int) * 128 := by decide +kernel
+  have he134 : (q11ConsumerS005G003082C000.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 17732143556892019284656984844297830399999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) ≤ (-107701389228660424197142263248142399463139227606894782335638935443965151971 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 5711575593270080678591680467925212582030386196552608832180532278017424014500 rfl
+  have he138 : (q11ConsumerS005G003082C000.lower) ≤ (cellLower q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C000) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G003082C000_left : (if q11ConsumerS005G003082C000.lo = 0 then decide (q11ConsumerS005G003082C000.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G003082C000.lo = N3.frac (27) 64 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G003082C000.hi = N3.frac (55) 128 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G003082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 64 := by decide +kernel
+  have he7 : (0 : Int) * 64 < (27 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G003082C000.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G003082C000_right : (if q11ConsumerS005G003082C000.hi = 1 then decide (q11ConsumerS005G003082C000.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G003082C000.lo = N3.frac (27) 64 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G003082C000.hi = N3.frac (55) 128 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G003082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G003082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 128 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (55 : Int) * 1 < (1 : Int) * 128 := by decide +kernel
+  have he8 : (q11ConsumerS005G003082C000.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G003082C000_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C000 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G003082C000 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G003082C000_main q11ConsumerS005G003082C000_left q11ConsumerS005G003082C000_right
+theorem q11ConsumerS005G003082C001_main : decide (0 ≤ q11ConsumerS005G003082C001.lo ∧ q11ConsumerS005G003082C001.lo ≤ q11ConsumerS005G003082C001.hi ∧ q11ConsumerS005G003082C001.hi ≤ 1 ∧ q11ConsumerS005G003082C001.lower ≤ cellLower q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C001) = true := by
+  have he1 : q11ConsumerS005G003082C001.lo = N3.frac (55) 128 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G003082C001.hi = N3.frac (7) 16 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G003082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G003082W.lo = N3.frac (-17651115420168120113946254196290408140637158067833013) 3302869118171188847097937920000000000000000000000000 := by simp only [q11EdgeS005G003082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G003082D.lo = N3.frac (12307541099095855868645734519108289640499307007) 4509517302676396505904384573440000000000000000 := by simp only [q11EdgeS005G003082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G003082D.hi = N3.frac (12307541118979422577800147089716415600485281503) 4509517302676396505904384573440000000000000000 := by simp only [q11EdgeS005G003082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G003082T.lo = N3.frac (742117073413) 549755813888 := by simp only [q11EdgeS005G003082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G003082T.hi = N3.frac (742117073415) 549755813888 := by simp only [q11EdgeS005G003082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (128 : Int) ≠ 0 := by decide +kernel
+  have he25 : (1280000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (55) * 1280000000000000000000 = (1727875959474386281153 : Int) * 50000000000000000000 * (128) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (55) 128 = N3.frac (1727875959474386281153) 1280000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G003082C001.lo)) = N3.frac (1727875959474386281153) 1280000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (1280000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (549755813888 : Int) ≠ 0 := by decide +kernel
+  have he31 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((1727875959474386281153 : Int) * 549755813888 - (742117073415 : Int) * 1280000000000000000000) * 10485760000000000000000000 = (6365033010908501 : Int) * 1280000000000000000000 * 549755813888 := by decide +kernel
+  have he33 : N3.frac (1727875959474386281153) 1280000000000000000000 - N3.frac (742117073415) 549755813888 = N3.frac (6365033010908501) 10485760000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi)) = N3.frac (6365033010908501) 10485760000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (16 : Int) ≠ 0 := by decide +kernel
+  have he37 : (1600000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (7) * 1600000000000000000000 = (2199114857512855266929 : Int) * 100000000000000000000 * (16) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (7) 16 = N3.frac (2199114857512855266929) 1600000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G003082C001.hi)) = N3.frac (2199114857512855266929) 1600000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (1600000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (549755813888 : Int) ≠ 0 := by decide +kernel
+  have he43 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((2199114857512855266929 : Int) * 549755813888 - (742117073413 : Int) * 1600000000000000000000) * 52428800000000000000000000 = (1286796382926279228526347 : Int) * 1600000000000000000000 * 549755813888 := by decide +kernel
+  have he45 : N3.frac (2199114857512855266929) 1600000000000000000000 - N3.frac (742117073413) 549755813888 = N3.frac (1286796382926279228526347) 52428800000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)) = N3.frac (1286796382926279228526347) 52428800000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4774637164475313623552210628986358642578125 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4774637164475313623552210628986358642578124)
+  have he50 : (12307541099095855868645734519108289640499307007 : Int) * (6365033010908501) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) = (78337905378858217154202008362341257782763522228362561985166507 : Int) * 4509517302676396505904384573440000000000000000 * (10485760000000000000000000) := rfl
+  have he51 : N3.frac (12307541099095855868645734519108289640499307007) 4509517302676396505904384573440000000000000000 * N3.frac (6365033010908501) 10485760000000000000000000 = N3.frac (78337905378858217154202008362341257782763522228362561985166507) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi)))) = N3.frac (78337905378858217154202008362341257782763522228362561985166507) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 23873185822376568117761053144931793212890625 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 23873185822376568117761053144931793212890624)
+  have he56 : (12307541099095855868645734519108289640499307007 : Int) * (1286796382926279228526347) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) = (15837299369033070477293616625815303800349243133646035230386839341213429 : Int) * 4509517302676396505904384573440000000000000000 * (52428800000000000000000000) := rfl
+  have he57 : N3.frac (12307541099095855868645734519108289640499307007) 4509517302676396505904384573440000000000000000 * N3.frac (1286796382926279228526347) 52428800000000000000000000 = N3.frac (15837299369033070477293616625815303800349243133646035230386839341213429) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))) = N3.frac (15837299369033070477293616625815303800349243133646035230386839341213429) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 47285716151712051425751959584794214399999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 236428580758560257128759797923971071999999999999999999999999999999999999 rfl
+  have he61 : (78337905378858217154202008362341257782763522228362561985166507 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) ≤ (15837299369033070477293616625815303800349243133646035230386839341213429 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (37808678141065680575529240985614559363804836878112902035696692730670242242801007412710596690885722637176513671875 * 2 ^ 94) rfl
+  have he62 : (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) ≤ (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))))) = N3.frac (78337905378858217154202008362341257782763522228362561985166507) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4774637164475313623552210628986358642578125 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4774637164475313623552210628986358642578124)
+  have he67 : (12307541118979422577800147089716415600485281503 : Int) * (6365033010908501) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) = (78337905505417775632571153800254428267122242075193892760757003 : Int) * 4509517302676396505904384573440000000000000000 * (10485760000000000000000000) := rfl
+  have he68 : N3.frac (12307541118979422577800147089716415600485281503) 4509517302676396505904384573440000000000000000 * N3.frac (6365033010908501) 10485760000000000000000000 = N3.frac (78337905505417775632571153800254428267122242075193892760757003) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi)))) = N3.frac (78337905505417775632571153800254428267122242075193892760757003) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (4509517302676396505904384573440000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 23873185822376568117761053144931793212890625 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 23873185822376568117761053144931793212890624)
+  have he73 : (12307541118979422577800147089716415600485281503 : Int) * (1286796382926279228526347) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) = (15837299394619172198306895832716865320819159883887551324030146147259541 : Int) * 4509517302676396505904384573440000000000000000 * (52428800000000000000000000) := rfl
+  have he74 : N3.frac (12307541118979422577800147089716415600485281503) 4509517302676396505904384573440000000000000000 * N3.frac (1286796382926279228526347) 52428800000000000000000000 = N3.frac (15837299394619172198306895832716865320819159883887551324030146147259541) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))) = N3.frac (15837299394619172198306895832716865320819159883887551324030146147259541) ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 47285716151712051425751959584794214399999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 236428580758560257128759797923971071999999999999999999999999999999999999 rfl
+  have he78 : (78337905505417775632571153800254428267122242075193892760757003 : Int) * ((23873185822376568117761053144931793212890625 * 2 ^ 93 : Nat) : Int) ≤ (15837299394619172198306895832716865320819159883887551324030146147259541 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (37808678202147855150437205089779781338488120946148169314642307606698715304024379668373332242481410503387451171875 * 2 ^ 94) rfl
+  have he79 : (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) ≤ (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))))) = N3.frac (78337905505417775632571153800254428267122242075193892760757003) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 47285716151712051425751959584794214399999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 47285716151712051425751959584794214399999999999999999999999999999999999 rfl
+  have he83 : (78337905378858217154202008362341257782763522228362561985166507 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) ≤ (78337905505417775632571153800254428267122242075193892760757003 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (18883624107200252945446963045024109988580839244360538011584548638470013975165784358978271484375 * 2 ^ 98) rfl
+  have he84 : (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))) ≤ (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))) := by simpa only [he63, he80] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))) (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))) = N3.frac (78337905378858217154202008362341257782763522228362561985166507) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := (min_eq_left he84).trans he63
+  have he86 : (10485760000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 78 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he88 : (6365033010908501 : Int) * (6365033010908501) * ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) = (40513645229954937810061394067001 : Int) * 10485760000000000000000000 * 10485760000000000000000000 := rfl
+  have he89 : (N3.frac (6365033010908501) 10485760000000000000000000) ^ (2 : Nat) = N3.frac (40513645229954937810061394067001) ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat) = N3.frac (40513645229954937810061394067001) ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (52428800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 78 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (1286796382926279228526347 : Int) * (1286796382926279228526347) * ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) = (1655844931112155444836902231752472569917273164409 : Int) * 52428800000000000000000000 * 52428800000000000000000000 := rfl
+  have he94 : (N3.frac (1286796382926279228526347) 52428800000000000000000000) ^ (2 : Nat) = N3.frac (1655844931112155444836902231752472569917273164409) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat) = N3.frac (1655844931112155444836902231752472569917273164409) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 109951162777599999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2748779069439999999999999999999999999999999999999999 rfl
+  have he98 : (40513645229954937810061394067001 : Int) * ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) ≤ (1655844931112155444836902231752472569917273164409 : Int) * ((363797880709171295166015625 * 2 ^ 78 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (75299109590203189872944289294492924381412262363664922304451465606689453125 * 2 ^ 81) rfl
+  have he99 : ((((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ≤ ((((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)) := by simpa only [he90, he95] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)) = N3.frac (1655844931112155444836902231752472569917273164409) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) := (max_eq_right he99).trans he95
+  have he101 : (3302869118171188847097937920000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 4774637164475313623552210628986358642578125 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 4774637164475313623552210628986358642578124)
+  have he103 : (((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 14323911493425940870656631886959075927734375 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 14323911493425940870656631886959075927734374)
+  have he104 : ((-17651115420168120113946254196290408140637158067833013 : Int) * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) + (78337905378858217154202008362341257782763522228362561985166507 : Int) * 3302869118171188847097937920000000000000000000000000) * ((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) = (-758109634440420030975414901285094649738263851688962837556340794044500479 : Int) * 3302869118171188847097937920000000000000000000000000 * ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) := rfl
+  have he105 : N3.frac (-17651115420168120113946254196290408140637158067833013) 3302869118171188847097937920000000000000000000000000 + N3.frac (78337905378858217154202008362341257782763522228362561985166507) ((4774637164475313623552210628986358642578125 * 2 ^ 93 : Nat) : Int) = N3.frac (-758109634440420030975414901285094649738263851688962837556340794044500479) ((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G003082W.lo) + (min (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))) (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))))) = N3.frac (-758109634440420030975414901285094649738263851688962837556340794044500479) ((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 78 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (1655844931112155444836902231752472569917273164409) * ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) = (18214294242233709893205924549277198269090004808499 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (1655844931112155444836902231752472569917273164409) ((9094947017729282379150390625 * 2 ^ 78 : Nat) : Int) = N3.frac (18214294242233709893205924549277198269090004808499) ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)))) = N3.frac (18214294242233709893205924549277198269090004808499) ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 14323911493425940870656631886959075927734375 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 14323911493425940870656631886959075927734374)
+  have he115 : (((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1790488936678242608832078985869884490966796875 93 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1790488936678242608832078985869884490966796874)
+  have he117 : ((-758109634440420030975414901285094649738263851688962837556340794044500479 : Int) * ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) - (18214294242233709893205924549277198269090004808499 : Int) * ((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int)) * ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) = (-106513592969497233515847082153204895366213489172364868561373785773997597059 : Int) * ((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) := rfl
+  have he118 : N3.frac (-758109634440420030975414901285094649738263851688962837556340794044500479) ((14323911493425940870656631886959075927734375 * 2 ^ 93 : Nat) : Int) - N3.frac (18214294242233709893205924549277198269090004808499) ((363797880709171295166015625 * 2 ^ 76 : Nat) : Int) = N3.frac (-106513592969497233515847082153204895366213489172364868561373785773997597059) ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G003082W.lo) + (min (min (((q11EdgeS005G003082D.lo) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.lo) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo)))))) (min (((q11EdgeS005G003082D.hi) * (((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))))) (((q11EdgeS005G003082D.hi) * (((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G003082C001.lo))) - (q11EdgeS005G003082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G003082C001.hi))) - (q11EdgeS005G003082T.lo))) ^ (2 : Nat)))))) = N3.frac (-106513592969497233515847082153204895366213489172364868561373785773997597059) ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C001 = N3.frac (-106513592969497233515847082153204895366213489172364868561373785773997597059) ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 128 := by decide +kernel
+  have he124 : (0 : Int) * 128 ≤ (55 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G003082C001.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 128 := by decide +kernel
+  have he127 : (0 : Int) < 16 := by decide +kernel
+  have he128 : (55 : Int) * 16 ≤ (7 : Int) * 128 := by decide +kernel
+  have he129 : (q11ConsumerS005G003082C001.lo) ≤ (q11ConsumerS005G003082C001.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 16 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (7 : Int) * 1 ≤ (1 : Int) * 16 := by decide +kernel
+  have he134 : (q11ConsumerS005G003082C001.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 17732143556892019284656984844297830399999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((1790488936678242608832078985869884490966796875 * 2 ^ 93 : Nat) : Int) ≤ (-106513592969497233515847082153204895366213489172364868561373785773997597059 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 6305473722851676019239271015393964630493255413817565719313107113001201470500 rfl
+  have he138 : (q11ConsumerS005G003082C001.lower) ≤ (cellLower q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C001) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G003082C001_left : (if q11ConsumerS005G003082C001.lo = 0 then decide (q11ConsumerS005G003082C001.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G003082C001.lo = N3.frac (55) 128 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G003082C001.hi = N3.frac (7) 16 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G003082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 128 := by decide +kernel
+  have he7 : (0 : Int) * 128 < (55 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G003082C001.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G003082C001_right : (if q11ConsumerS005G003082C001.hi = 1 then decide (q11ConsumerS005G003082C001.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G003082C001.lo = N3.frac (55) 128 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G003082C001.hi = N3.frac (7) 16 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G003082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G003082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 16 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (7 : Int) * 1 < (1 : Int) * 16 := by decide +kernel
+  have he8 : (q11ConsumerS005G003082C001.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G003082C001_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082C001 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G003082C001 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G003082C001_main q11ConsumerS005G003082C001_left q11ConsumerS005G003082C001_right
+theorem q11ConsumerS005G003082_positive : decide (0 < q11LiteralS005G003082T) = true := by
+  have he1 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11LiteralS005G003082T = N3.frac (800345449) 1000000000 := by simp only [q11LiteralS005G003082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : (0 : Int) < 1 := by decide +kernel
+  have he4 : (0 : Int) < 1000000000 := by decide +kernel
+  have he5 : (0 : Int) * 1000000000 < (800345449 : Int) * 1 := by decide +kernel
+  have he6 : ((0 : Rat)) < (q11LiteralS005G003082T) := by simpa only [he1, he2] using (N3.lt he3 he4 he5)
+  exact q11DecideTrue082 he6
+theorem q11ConsumerS005G003082_ok : q11CheckGrpFrom (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G003082 = true := by
+  apply q11CheckGrpFromLiteral082_exact (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G003082 q11LiteralS005G003082T q11LiteralS005G003082C q11LiteralS005G003082S [q11ConsumerS005G003082C000, q11ConsumerS005G003082C001] q11EdgeS005G003082W q11EdgeS005G003082D q11EdgeS005G003082T q11ConsumerS005G003082_t q11ConsumerS005G003082_cells q11LiteralS005G003082C_exact q11LiteralS005G003082S_exact q11EdgeS005G003082WDI_exact q11EdgeS005G003082T_exact q11ConsumerS005G003082_positive
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G003082C000_ok
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G003082C001_ok
+  exact q11AllCellsFromNil082_exact _ _ _ _
+
+theorem q11ConsumerS005G004082_t : q11ConsumerS005G004082.t = q11LiteralS005G004082T := by
+  have hBridge1 : q11ConsumerS005G004082.t = N3.frac (841425884) (1000000000) := by simp only [q11ConsumerS005G004082, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hBridge2 : q11LiteralS005G004082T = N3.frac (210356471) (250000000) := by simp only [q11LiteralS005G004082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_neg, Int.cast_ofNat, Nat.cast_ofNat]
+  have hInt3 : (1000000000 : Int) ≠ 0 := by decide +kernel
+  have hInt4 : (250000000 : Int) ≠ 0 := by decide +kernel
+  have hInt5 : (841425884 : Int) * 250000000 = (210356471 : Int) * 1000000000 := by decide +kernel
+  have hBridge6 : q11ConsumerS005G004082.t = q11LiteralS005G004082T := by simpa only [hBridge1, hBridge2] using N3.eq hInt3 hInt4 hInt5
+  exact hBridge6
+theorem q11ConsumerS005G004082C000_main : decide (0 ≤ q11ConsumerS005G004082C000.lo ∧ q11ConsumerS005G004082C000.lo ≤ q11ConsumerS005G004082C000.hi ∧ q11ConsumerS005G004082C000.hi ≤ 1 ∧ q11ConsumerS005G004082C000.lower ≤ cellLower q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C000) = true := by
+  have he1 : q11ConsumerS005G004082C000.lo = N3.frac (7) 16 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G004082C000.hi = N3.frac (57) 128 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G004082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G004082W.lo = N3.frac (-186559520881448831907884111035722902666563025226793) 35819304114248618208133120000000000000000000000000 := by simp only [q11EdgeS005G004082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G004082D.lo = N3.frac (205693056255328778749464721133556710940614133) 73357934825981170090256629760000000000000000 := by simp only [q11EdgeS005G004082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G004082D.hi = N3.frac (205693056639008982018040623918767693298949157) 73357934825981170090256629760000000000000000 := by simp only [q11EdgeS005G004082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G004082T.lo = N3.frac (24034473411) 17179869184 := by simp only [q11EdgeS005G004082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G004082T.hi = N3.frac (384551574577) 274877906944 := by simp only [q11EdgeS005G004082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (16 : Int) ≠ 0 := by decide +kernel
+  have he25 : (800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (7) * 800000000000000000000 = (1099557428756427633461 : Int) * 50000000000000000000 * (16) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (7) 16 = N3.frac (1099557428756427633461) 800000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G004082C000.lo)) = N3.frac (1099557428756427633461) 800000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he31 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((1099557428756427633461 : Int) * 274877906944 - (384551574577 : Int) * 800000000000000000000) * 26214400000000000000000000 = (-643398175276133457140577 : Int) * 800000000000000000000 * 274877906944 := by decide +kernel
+  have he33 : N3.frac (1099557428756427633461) 800000000000000000000 - N3.frac (384551574577) 274877906944 = N3.frac (-643398175276133457140577) 26214400000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi)) = N3.frac (-643398175276133457140577) 26214400000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (128 : Int) ≠ 0 := by decide +kernel
+  have he37 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (57) * 12800000000000000000000 = (17907078125461821459279 : Int) * 100000000000000000000 * (128) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (57) 128 = N3.frac (17907078125461821459279) 12800000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G004082C000.hi)) = N3.frac (17907078125461821459279) 12800000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (12800000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (17179869184 : Int) ≠ 0 := by decide +kernel
+  have he43 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((17907078125461821459279 : Int) * 17179869184 - (24034473411 : Int) * 12800000000000000000000) * 1638400000000000000000000 = (17151476865837 : Int) * 12800000000000000000000 * 17179869184 := by decide +kernel
+  have he45 : N3.frac (17907078125461821459279) 12800000000000000000000 - N3.frac (24034473411) 17179869184 = N3.frac (17151476865837) 1638400000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)) = N3.frac (17151476865837) 1638400000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he50 : (205693056255328778749464721133556710940614133 : Int) * (-643398175276133457140577) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = (-132342537061649605005979506921097503154607141951780779002246493974741 : Int) * 73357934825981170090256629760000000000000000 * (26214400000000000000000000) := rfl
+  have he51 : N3.frac (205693056255328778749464721133556710940614133) 73357934825981170090256629760000000000000000 * N3.frac (-643398175276133457140577) 26214400000000000000000000 = N3.frac (-132342537061649605005979506921097503154607141951780779002246493974741) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi)))) = N3.frac (-132342537061649605005979506921097503154607141951780779002246493974741) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 86 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he56 : (205693056255328778749464721133556710940614133 : Int) * (17151476865837) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) = (3527939695826580169775857983469176474452222658098827074321 : Int) * 73357934825981170090256629760000000000000000 * (1638400000000000000000000) := rfl
+  have he57 : N3.frac (205693056255328778749464721133556710940614133) 73357934825981170090256629760000000000000000 * N3.frac (17151476865837) 1638400000000000000000000 = N3.frac (3527939695826580169775857983469176474452222658098827074321) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))) = N3.frac (3527939695826580169775857983469176474452222658098827074321) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 120189640418887549075876462198783999999999999999999999999999999999999 rfl
+  have he61 : (-132342537061649605005979506921097503154607141951780779002246493974741 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) ≤ (3527939695826580169775857983469176474452222658098827074321 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (205582841734782706158159149868337109051652554906833784988005372796293561157448178587321308441460132598876953125 * 2 ^ 86) rfl
+  have he62 : (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) ≤ (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))))) = N3.frac (-132342537061649605005979506921097503154607141951780779002246493974741) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he67 : (205693056639008982018040623918767693298949157 : Int) * (-643398175276133457140577) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = (-132342537308508747678557218587030841631779924150771646210532124643589 : Int) * 73357934825981170090256629760000000000000000 * (26214400000000000000000000) := rfl
+  have he68 : N3.frac (205693056639008982018040623918767693298949157) 73357934825981170090256629760000000000000000 * N3.frac (-643398175276133457140577) 26214400000000000000000000 = N3.frac (-132342537308508747678557218587030841631779924150771646210532124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi)))) = N3.frac (-132342537308508747678557218587030841631779924150771646210532124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 86 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he73 : (205693056639008982018040623918767693298949157 : Int) * (17151476865837) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) = (3527939702407262300016475291722009733146350554387973249409 : Int) * 73357934825981170090256629760000000000000000 * (1638400000000000000000000) := rfl
+  have he74 : N3.frac (205693056639008982018040623918767693298949157) 73357934825981170090256629760000000000000000 * N3.frac (17151476865837) 1638400000000000000000000 = N3.frac (3527939702407262300016475291722009733146350554387973249409) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))) = N3.frac (3527939702407262300016475291722009733146350554387973249409) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 120189640418887549075876462198783999999999999999999999999999999999999 rfl
+  have he78 : (-132342537308508747678557218587030841631779924150771646210532124643589 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) ≤ (3527939702407262300016475291722009733146350554387973249409 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (205582842118257325774976899260629014466520877854318193863206225922460424401225908002423238940536975860595703125 * 2 ^ 86) rfl
+  have he79 : (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) ≤ (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))))) = N3.frac (-132342537308508747678557218587030841631779924150771646210532124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he83 : (-132342537308508747678557218587030841631779924150771646210532124643589 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) ≤ (-132342537061649605005979506921097503154607141951780779002246493974741 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (23967163715828581022626603733282615846141452746196519348953467142786585468609700910747051239013671875 * 2 ^ 94) rfl
+  have he84 : (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))) ≤ (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))) := by simpa only [he80, he63] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))) (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))) = N3.frac (-132342537308508747678557218587030841631779924150771646210532124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := (min_eq_right he84).trans he80
+  have he86 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (-643398175276133457140577 : Int) * (-643398175276133457140577) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (413961211948658149837625606646356874989139892929 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he89 : (N3.frac (-643398175276133457140577) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (413961211948658149837625606646356874989139892929) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat) = N3.frac (413961211948658149837625606646356874989139892929) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 68 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (17151476865837 : Int) * (17151476865837) * ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) = (294173158679341800497710569 : Int) * 1638400000000000000000000 * 1638400000000000000000000 := rfl
+  have he94 : (N3.frac (17151476865837) 1638400000000000000000000) ^ (2 : Nat) = N3.frac (294173158679341800497710569) ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat) = N3.frac (294173158679341800497710569) ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2684354559999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he98 : (294173158679341800497710569 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) ≤ (413961211948658149837625606646356874989139892929 : Int) * ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3764955290068047813859423313483106304026714381188867264427244663238525390625 * 2 ^ 68) rfl
+  have he99 : ((((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)) ≤ ((((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) := by simpa only [he95, he90] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)) = N3.frac (413961211948658149837625606646356874989139892929) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := (max_eq_left he99).trans he90
+  have he101 : (35819304114248618208133120000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he103 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he104 : ((-186559520881448831907884111035722902666563025226793 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) + (-132342537308508747678557218587030841631779924150771646210532124643589 : Int) * 35819304114248618208133120000000000000000000000000) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = (-10148180549099156574450601486792812775020272250049508120732132124643589 : Int) * 35819304114248618208133120000000000000000000000000 * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := rfl
+  have he105 : N3.frac (-186559520881448831907884111035722902666563025226793) 35819304114248618208133120000000000000000000000000 + N3.frac (-132342537308508747678557218587030841631779924150771646210532124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = N3.frac (-10148180549099156574450601486792812775020272250049508120732132124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G004082W.lo) + (min (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))) (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))))) = N3.frac (-10148180549099156574450601486792812775020272250049508120732132124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (413961211948658149837625606646356874989139892929) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) = (4553573331435239648213881673109925624880538822219 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (413961211948658149837625606646356874989139892929) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = N3.frac (4553573331435239648213881673109925624880538822219) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)))) = N3.frac (4553573331435239648213881673109925624880538822219) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he115 : (((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 74 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 38835367337587318979785777628421783447265625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 38835367337587318979785777628421783447265624)
+  have he117 : ((-10148180549099156574450601486792812775020272250049508120732132124643589 : Int) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) - (4553573331435239648213881673109925624880538822219 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int)) * ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) = (-285561120751934200747614176934821433999292034457769190202718267118348669 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) := rfl
+  have he118 : N3.frac (-10148180549099156574450601486792812775020272250049508120732132124643589) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) - N3.frac (4553573331435239648213881673109925624880538822219) ((363797880709171295166015625 * 2 ^ 74 : Nat) : Int) = N3.frac (-285561120751934200747614176934821433999292034457769190202718267118348669) ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G004082W.lo) + (min (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo)))))) (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G004082C000.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G004082C000.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)))))) = N3.frac (-285561120751934200747614176934821433999292034457769190202718267118348669) ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C000 = N3.frac (-285561120751934200747614176934821433999292034457769190202718267118348669) ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 16 := by decide +kernel
+  have he124 : (0 : Int) * 16 ≤ (7 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G004082C000.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 16 := by decide +kernel
+  have he127 : (0 : Int) < 128 := by decide +kernel
+  have he128 : (7 : Int) * 128 ≤ (57 : Int) * 16 := by decide +kernel
+  have he129 : (q11ConsumerS005G004082C000.lo) ≤ (q11ConsumerS005G004082C000.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 128 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (57 : Int) * 1 ≤ (1 : Int) * 128 := by decide +kernel
+  have he134 : (q11ConsumerS005G004082C000.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 48075856167555019630350584879513599999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) ≤ (-285561120751934200747614176934821433999292034457769190202718267118348669 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 18706240490850210564540526142875465400353982771115404898640866440825665500 rfl
+  have he138 : (q11ConsumerS005G004082C000.lower) ≤ (cellLower q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C000) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G004082C000_left : (if q11ConsumerS005G004082C000.lo = 0 then decide (q11ConsumerS005G004082C000.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G004082C000.lo = N3.frac (7) 16 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G004082C000.hi = N3.frac (57) 128 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G004082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 16 := by decide +kernel
+  have he7 : (0 : Int) * 16 < (7 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G004082C000.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G004082C000_right : (if q11ConsumerS005G004082C000.hi = 1 then decide (q11ConsumerS005G004082C000.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G004082C000.lo = N3.frac (7) 16 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G004082C000.hi = N3.frac (57) 128 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G004082C000.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G004082C000, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 128 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (57 : Int) * 1 < (1 : Int) * 128 := by decide +kernel
+  have he8 : (q11ConsumerS005G004082C000.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G004082C000_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C000 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G004082C000 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G004082C000_main q11ConsumerS005G004082C000_left q11ConsumerS005G004082C000_right
+theorem q11ConsumerS005G004082C001_main : decide (0 ≤ q11ConsumerS005G004082C001.lo ∧ q11ConsumerS005G004082C001.lo ≤ q11ConsumerS005G004082C001.hi ∧ q11ConsumerS005G004082C001.hi ≤ 1 ∧ q11ConsumerS005G004082C001.lower ≤ cellLower q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C001) = true := by
+  have he1 : q11ConsumerS005G004082C001.lo = N3.frac (57) 128 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G004082C001.hi = N3.frac (29) 64 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G004082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : q11EdgeS005G004082W.lo = N3.frac (-186559520881448831907884111035722902666563025226793) 35819304114248618208133120000000000000000000000000 := by simp only [q11EdgeS005G004082W, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : q11EdgeS005G004082D.lo = N3.frac (205693056255328778749464721133556710940614133) 73357934825981170090256629760000000000000000 := by simp only [q11EdgeS005G004082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he6 : q11EdgeS005G004082D.hi = N3.frac (205693056639008982018040623918767693298949157) 73357934825981170090256629760000000000000000 := by simp only [q11EdgeS005G004082D, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he7 : q11EdgeS005G004082T.lo = N3.frac (24034473411) 17179869184 := by simp only [q11EdgeS005G004082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he8 : q11EdgeS005G004082T.hi = N3.frac (384551574577) 274877906944 := by simp only [q11EdgeS005G004082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he9 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he10 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he9
+  have he11 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he12 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he13 : (314159265358979323846 : Int) * 50000000000000000000 = (157079632679489661923 : Int) * 100000000000000000000 := by decide +kernel
+  have he14 : N3.frac 314159265358979323846 100000000000000000000 = N3.frac 157079632679489661923 50000000000000000000 := N3.eq he11 he12 he13
+  have he15 : PI.lo = N3.frac (157079632679489661923) 50000000000000000000 := by simpa only [PI, he10, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he14
+  have he16 : (10 : Nat) ^ 20 = 100000000000000000000 := by decide +kernel
+  have he17 : (10 : Rat) ^ 20 = (100000000000000000000 : Rat) := by exact_mod_cast he16
+  have he18 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he19 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he20 : (314159265358979323847 : Int) * 100000000000000000000 = (314159265358979323847 : Int) * 100000000000000000000 := by decide +kernel
+  have he21 : N3.frac 314159265358979323847 100000000000000000000 = N3.frac 314159265358979323847 100000000000000000000 := N3.eq he18 he19 he20
+  have he22 : PI.hi = N3.frac (314159265358979323847) 100000000000000000000 := by simpa only [PI, he17, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg] using he21
+  have he23 : (50000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he24 : (128 : Int) ≠ 0 := by decide +kernel
+  have he25 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he26 : (157079632679489661923 : Int) * (57) * 6400000000000000000000 = (8953539062730910729611 : Int) * 50000000000000000000 * (128) := by decide +kernel
+  have he27 : N3.frac (157079632679489661923) 50000000000000000000 * N3.frac (57) 128 = N3.frac (8953539062730910729611) 6400000000000000000000 := N3.mul he23 he24 he25 he26
+  have he28 : ((PI.lo) * (q11ConsumerS005G004082C001.lo)) = N3.frac (8953539062730910729611) 6400000000000000000000 := by simpa only [he15, he1] using he27
+  have he29 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he30 : (274877906944 : Int) ≠ 0 := by decide +kernel
+  have he31 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he32 : ((8953539062730910729611 : Int) * 274877906944 - (384551574577 : Int) * 6400000000000000000000) * 26214400000000000000000000 = (179056198096031 : Int) * 6400000000000000000000 * 274877906944 := by decide +kernel
+  have he33 : N3.frac (8953539062730910729611) 6400000000000000000000 - N3.frac (384551574577) 274877906944 = N3.frac (179056198096031) 26214400000000000000000000 := N3.sub he29 he30 he31 he32
+  have he34 : ((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi)) = N3.frac (179056198096031) 26214400000000000000000000 := by simpa only [he28, he8] using he33
+  have he35 : (100000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he36 : (64 : Int) ≠ 0 := by decide +kernel
+  have he37 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he38 : (314159265358979323847 : Int) * (29) * 6400000000000000000000 = (9110618695410400391563 : Int) * 100000000000000000000 * (64) := by decide +kernel
+  have he39 : N3.frac (314159265358979323847) 100000000000000000000 * N3.frac (29) 64 = N3.frac (9110618695410400391563) 6400000000000000000000 := N3.mul he35 he36 he37 he38
+  have he40 : ((PI.hi) * (q11ConsumerS005G004082C001.hi)) = N3.frac (9110618695410400391563) 6400000000000000000000 := by simpa only [he22, he2] using he39
+  have he41 : (6400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he42 : (17179869184 : Int) ≠ 0 := by decide +kernel
+  have he43 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he44 : ((9110618695410400391563 : Int) * 17179869184 - (24034473411 : Int) * 6400000000000000000000) * 1638400000000000000000000 = (40212385983100830318253 : Int) * 6400000000000000000000 * 17179869184 := by decide +kernel
+  have he45 : N3.frac (9110618695410400391563) 6400000000000000000000 - N3.frac (24034473411) 17179869184 = N3.frac (40212385983100830318253) 1638400000000000000000000 := N3.sub he41 he42 he43 he44
+  have he46 : ((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)) = N3.frac (40212385983100830318253) 1638400000000000000000000 := by simpa only [he40, he7] using he45
+  have he47 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he48 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he49 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he50 : (205693056255328778749464721133556710940614133 : Int) * (179056198096031) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = (36830616627832198248117825453394761513587954948384449806123 : Int) * 73357934825981170090256629760000000000000000 * (26214400000000000000000000) := rfl
+  have he51 : N3.frac (205693056255328778749464721133556710940614133) 73357934825981170090256629760000000000000000 * N3.frac (179056198096031) 26214400000000000000000000 = N3.frac (36830616627832198248117825453394761513587954948384449806123) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := N3.mul he47 he48 he49 he50
+  have he52 : ((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi)))) = N3.frac (36830616627832198248117825453394761513587954948384449806123) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := by simpa only [he5, he34] using he51
+  have he53 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he54 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he55 : (((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 86 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he56 : (205693056255328778749464721133556710940614133 : Int) * (40212385983100830318253) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) = (8271408572182953547966140454052498105149226925342863789013659669649 : Int) * 73357934825981170090256629760000000000000000 * (1638400000000000000000000) := rfl
+  have he57 : N3.frac (205693056255328778749464721133556710940614133) 73357934825981170090256629760000000000000000 * N3.frac (40212385983100830318253) 1638400000000000000000000 = N3.frac (8271408572182953547966140454052498105149226925342863789013659669649) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := N3.mul he53 he54 he55 he56
+  have he58 : ((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))) = N3.frac (8271408572182953547966140454052498105149226925342863789013659669649) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := by simpa only [he5, he46] using he57
+  have he59 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he60 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 120189640418887549075876462198783999999999999999999999999999999999999 rfl
+  have he61 : (36830616627832198248117825453394761513587954948384449806123 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) ≤ (8271408572182953547966140454052498105149226925342863789013659669649 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (205582841734782706158813540377779501625390904286492785628311329479648991446290345636967686004936695098876953125 * 2 ^ 86) rfl
+  have he62 : (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) ≤ (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))))) := by simpa only [he52, he58] using (N3.le he59 he60 he61)
+  have he63 : min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))))) = N3.frac (36830616627832198248117825453394761513587954948384449806123) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := (min_eq_left he62).trans he52
+  have he64 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he65 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he66 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he67 : (205693056639008982018040623918767693298949157 : Int) * (179056198096031) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = (36830616696532516730101393080616863162883093802916472495867 : Int) * 73357934825981170090256629760000000000000000 * (26214400000000000000000000) := rfl
+  have he68 : N3.frac (205693056639008982018040623918767693298949157) 73357934825981170090256629760000000000000000 * N3.frac (179056198096031) 26214400000000000000000000 = N3.frac (36830616696532516730101393080616863162883093802916472495867) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := N3.mul he64 he65 he66 he67
+  have he69 : ((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi)))) = N3.frac (36830616696532516730101393080616863162883093802916472495867) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := by simpa only [he6, he34] using he68
+  have he70 : (73357934825981170090256629760000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he71 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he72 : (((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 86 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he73 : (205693056639008982018040623918767693298949157 : Int) * (40212385983100830318253) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) = (8271408587611649975876699468587033110945118140111374069970776062721 : Int) * 73357934825981170090256629760000000000000000 * (1638400000000000000000000) := rfl
+  have he74 : N3.frac (205693056639008982018040623918767693298949157) 73357934825981170090256629760000000000000000 * N3.frac (40212385983100830318253) 1638400000000000000000000 = N3.frac (8271408587611649975876699468587033110945118140111374069970776062721) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := N3.mul he70 he71 he72 he73
+  have he75 : ((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))) = N3.frac (8271408587611649975876699468587033110945118140111374069970776062721) ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := by simpa only [he6, he46] using he74
+  have he76 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he77 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 120189640418887549075876462198783999999999999999999999999999999999999 rfl
+  have he78 : (36830616696532516730101393080616863162883093802916472495867 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 86 : Nat) : Int) ≤ (8271408587611649975876699468587033110945118140111374069970776062721 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (205582842118257325775631289771292044665324315514068045396773977931343649400242492070959997363388538360595703125 * 2 ^ 86) rfl
+  have he79 : (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) ≤ (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))))) := by simpa only [he69, he75] using (N3.le he76 he77 he78)
+  have he80 : min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))))) = N3.frac (36830616696532516730101393080616863162883093802916472495867) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := (min_eq_left he79).trans he69
+  have he81 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he82 : (0 : Int) < ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 1923034246702200785214023395180543999999999999999999999999999999999999 rfl
+  have he83 : (36830616627832198248117825453394761513587954948384449806123 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) ≤ (36830616696532516730101393080616863162883093802916472495867 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (6670005261142677665406870976494305168884360688296590639702307623068918474018573760986328125 * 2 ^ 94) rfl
+  have he84 : (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))) ≤ (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))) := by simpa only [he63, he80] using (N3.le he81 he82 he83)
+  have he85 : min (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))) (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))) = N3.frac (36830616627832198248117825453394761513587954948384449806123) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := (min_eq_left he84).trans he63
+  have he86 : (26214400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he87 : (((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 76 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he88 : (179056198096031 : Int) * (179056198096031) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) = (32061122076605095509497952961 : Int) * 26214400000000000000000000 * 26214400000000000000000000 := rfl
+  have he89 : (N3.frac (179056198096031) 26214400000000000000000000) ^ (2 : Nat) = N3.frac (32061122076605095509497952961) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := N3.square he86 he87 he88
+  have he90 : (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat) = N3.frac (32061122076605095509497952961) ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := by simpa only [he34] using he89
+  have he91 : (1638400000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he92 : (((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 68 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he93 : (40212385983100830318253 : Int) * (40212385983100830318253) * ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) = (1617035986453884131641766899248477001264972009 : Int) * 1638400000000000000000000 * 1638400000000000000000000 := rfl
+  have he94 : (N3.frac (40212385983100830318253) 1638400000000000000000000) ^ (2 : Nat) = N3.frac (1617035986453884131641766899248477001264972009) ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := N3.square he91 he92 he93
+  have he95 : (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat) = N3.frac (1617035986453884131641766899248477001264972009) ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := by simpa only [he46] using he94
+  have he96 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 687194767359999999999999999999999999999999999999999 rfl
+  have he97 : (0 : Int) < ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 2684354559999999999999999999999999999999999999999 rfl
+  have he98 : (32061122076605095509497952961 : Int) * ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) ≤ (1617035986453884131641766899248477001264972009 : Int) * ((9094947017729282379150390625 * 2 ^ 76 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ (3764955295375278525791429311821093659221650171666624373756349086761474609375 * 2 ^ 68) rfl
+  have he99 : ((((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ≤ ((((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)) := by simpa only [he90, he95] using (N3.le he96 he97 he98)
+  have he100 : max ((((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)) = N3.frac (1617035986453884131641766899248477001264972009) ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) := (max_eq_right he99).trans he95
+  have he101 : (35819304114248618208133120000000000000000000000000 : Int) ≠ 0 := by decide +kernel
+  have he102 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he103 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he104 : ((-186559520881448831907884111035722902666563025226793 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) + (36830616627832198248117825453394761513587954948384449806123 : Int) * 35819304114248618208133120000000000000000000000000) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = (-10015838011753817210144212069957664107935097564385148519573215550193877 : Int) * 35819304114248618208133120000000000000000000000000 * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := rfl
+  have he105 : N3.frac (-186559520881448831907884111035722902666563025226793) 35819304114248618208133120000000000000000000000000 + N3.frac (36830616627832198248117825453394761513587954948384449806123) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) = N3.frac (-10015838011753817210144212069957664107935097564385148519573215550193877) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := N3.add he101 he102 he103 he104
+  have he106 : ((q11EdgeS005G004082W.lo) + (min (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))) (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))))) = N3.frac (-10015838011753817210144212069957664107935097564385148519573215550193877) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) := by simpa only [he4, he85] using he105
+  have he107 : (1100 : Rat) = N3.frac (1100) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he108 : (1 : Int) ≠ 0 := by decide +kernel
+  have he109 : (((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 9094947017729282379150390625 68 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 9094947017729282379150390624)
+  have he110 : (((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 66 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he111 : (1100 : Int) * (1617035986453884131641766899248477001264972009) * ((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) = (17787395850992725448059435891733247013914692099 : Int) * 1 * (((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int)) := rfl
+  have he112 : N3.frac (1100) 1 * N3.frac (1617035986453884131641766899248477001264972009) ((9094947017729282379150390625 * 2 ^ 68 : Nat) : Int) = N3.frac (17787395850992725448059435891733247013914692099) ((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) := N3.mul he108 he109 he110 he111
+  have he113 : (((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)))) = N3.frac (17787395850992725448059435891733247013914692099) ((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) := by simpa only [he107, he100] using he112
+  have he114 : (((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 1553414693503492759191431105136871337890625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 1553414693503492759191431105136871337890624)
+  have he115 : (((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 363797880709171295166015625 66 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 363797880709171295166015624)
+  have he116 : (((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) : Int) ≠ 0 := Li2Lean.P0.Q11Data.DyadicCertificate.intMulPowNe 38835367337587318979785777628421783447265625 90 (Li2Lean.P0.Q11Data.DyadicCertificate.natPos 38835367337587318979785777628421783447265624)
+  have he117 : ((-10015838011753817210144212069957664107935097564385148519573215550193877 : Int) * ((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) - (17787395850992725448059435891733247013914692099 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int)) * ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) = (-282252557363207056859084109244486434648209040106592830336481261875057869 : Int) * ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) * ((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) := rfl
+  have he118 : N3.frac (-10015838011753817210144212069957664107935097564385148519573215550193877) ((1553414693503492759191431105136871337890625 * 2 ^ 90 : Nat) : Int) - N3.frac (17787395850992725448059435891733247013914692099) ((363797880709171295166015625 * 2 ^ 66 : Nat) : Int) = N3.frac (-282252557363207056859084109244486434648209040106592830336481261875057869) ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := N3.sub he114 he115 he116 he117
+  have he119 : ((((q11EdgeS005G004082W.lo) + (min (min (((q11EdgeS005G004082D.lo) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.lo) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo)))))) (min (((q11EdgeS005G004082D.hi) * (((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))))) (((q11EdgeS005G004082D.hi) * (((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))))))))) - ((((1100 : Rat)) * (max ((((((PI.lo) * (q11ConsumerS005G004082C001.lo))) - (q11EdgeS005G004082T.hi))) ^ (2 : Nat)) ((((((PI.hi) * (q11ConsumerS005G004082C001.hi))) - (q11EdgeS005G004082T.lo))) ^ (2 : Nat)))))) = N3.frac (-282252557363207056859084109244486434648209040106592830336481261875057869) ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := by simpa only [he106, he113] using he118
+  have he120 : cellLower q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C001 = N3.frac (-282252557363207056859084109244486434648209040106592830336481261875057869) ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := by simpa only [cellLower, QI.mul] using he119
+  have he121 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he122 : (0 : Int) < 1 := by decide +kernel
+  have he123 : (0 : Int) < 128 := by decide +kernel
+  have he124 : (0 : Int) * 128 ≤ (57 : Int) * 1 := by decide +kernel
+  have he125 : ((0 : Rat)) ≤ (q11ConsumerS005G004082C001.lo) := by simpa only [he121, he1] using (N3.le he122 he123 he124)
+  have he126 : (0 : Int) < 128 := by decide +kernel
+  have he127 : (0 : Int) < 64 := by decide +kernel
+  have he128 : (57 : Int) * 64 ≤ (29 : Int) * 128 := by decide +kernel
+  have he129 : (q11ConsumerS005G004082C001.lo) ≤ (q11ConsumerS005G004082C001.hi) := by simpa only [he1, he2] using (N3.le he126 he127 he128)
+  have he130 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he131 : (0 : Int) < 64 := by decide +kernel
+  have he132 : (0 : Int) < 1 := by decide +kernel
+  have he133 : (29 : Int) * 1 ≤ (1 : Int) * 64 := by decide +kernel
+  have he134 : (q11ConsumerS005G004082C001.hi) ≤ ((1 : Rat)) := by simpa only [he2, he130] using (N3.le he131 he132 he133)
+  have he135 : (0 : Int) < 500 := by decide +kernel
+  have he136 : (0 : Int) < ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) := Li2Lean.P0.Q11Data.DyadicCertificate.intLt _ _ 48075856167555019630350584879513599999999999999999999999999999999999999 rfl
+  have he137 : (-3359 : Int) * ((38835367337587318979785777628421783447265625 * 2 ^ 90 : Nat) : Int) ≤ (-282252557363207056859084109244486434648209040106592830336481261875057869 : Int) * 500 := Li2Lean.P0.Q11Data.DyadicCertificate.intLe _ _ 20360522185213782508805559988042965075895479946703584831759369062471065500 rfl
+  have he138 : (q11ConsumerS005G004082C001.lower) ≤ (cellLower q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C001) := by simpa only [he3, he120] using (N3.le he135 he136 he137)
+  exact q11DecideTrue082 ⟨he125, he129, he134, he138⟩
+theorem q11ConsumerS005G004082C001_left : (if q11ConsumerS005G004082C001.lo = 0 then decide (q11ConsumerS005G004082C001.lower ≤ q11EdgeEndpoint0082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G004082C001.lo = N3.frac (57) 128 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G004082C001.hi = N3.frac (29) 64 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G004082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 1 := by decide +kernel
+  have he6 : (0 : Int) < 128 := by decide +kernel
+  have he7 : (0 : Int) * 128 < (57 : Int) * 1 := by decide +kernel
+  have he8 : ((0 : Rat)) < (q11ConsumerS005G004082C001.lo) := by simpa only [he4, he1] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_gt he8)
+theorem q11ConsumerS005G004082C001_right : (if q11ConsumerS005G004082C001.hi = 1 then decide (q11ConsumerS005G004082C001.lower ≤ q11EdgeEndpointPi082W.lo) else true) = true := by
+  have he1 : q11ConsumerS005G004082C001.lo = N3.frac (57) 128 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11ConsumerS005G004082C001.hi = N3.frac (29) 64 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : q11ConsumerS005G004082C001.lower = N3.frac (-3359) 500 := by simp only [q11ConsumerS005G004082C001, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he4 : (1 : Rat) = N3.frac (1) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he5 : (0 : Int) < 64 := by decide +kernel
+  have he6 : (0 : Int) < 1 := by decide +kernel
+  have he7 : (29 : Int) * 1 < (1 : Int) * 64 := by decide +kernel
+  have he8 : (q11ConsumerS005G004082C001.hi) < ((1 : Rat)) := by simpa only [he2, he4] using (N3.lt he5 he6 he7)
+  exact q11DecideBranchFalse082 (ne_of_lt he8)
+theorem q11ConsumerS005G004082C001_ok : q11CheckCellFrom (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082C001 = true := by
+  exact q11CheckCellFromReceipts082_exact (fun k => q11BTab.getD k (pt 0)) q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11EdgeEndpoint0082W q11EdgeEndpointPi082W q11ConsumerS005G004082C001 q11EdgeEndpoint0082W_exact q11EdgeEndpointPi082W_exact q11ConsumerS005G004082C001_main q11ConsumerS005G004082C001_left q11ConsumerS005G004082C001_right
+theorem q11ConsumerS005G004082_positive : decide (0 < q11LiteralS005G004082T) = true := by
+  have he1 : (0 : Rat) = N3.frac (0) 1 := by simp only [N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he2 : q11LiteralS005G004082T = N3.frac (210356471) 250000000 := by simp only [q11LiteralS005G004082T, N3.frac, Int.cast_zero, Int.cast_one, Int.cast_ofNat, Int.cast_neg, neg_div, zero_div, div_one]
+  have he3 : (0 : Int) < 1 := by decide +kernel
+  have he4 : (0 : Int) < 250000000 := by decide +kernel
+  have he5 : (0 : Int) * 250000000 < (210356471 : Int) * 1 := by decide +kernel
+  have he6 : ((0 : Rat)) < (q11LiteralS005G004082T) := by simpa only [he1, he2] using (N3.lt he3 he4 he5)
+  exact q11DecideTrue082 he6
+theorem q11ConsumerS005G004082_ok : q11CheckGrpFrom (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G004082 = true := by
+  apply q11CheckGrpFromLiteral082_exact (fun k => q11BTab.getD k (pt 0)) q11ConsumerS005G004082 q11LiteralS005G004082T q11LiteralS005G004082C q11LiteralS005G004082S [q11ConsumerS005G004082C000, q11ConsumerS005G004082C001] q11EdgeS005G004082W q11EdgeS005G004082D q11EdgeS005G004082T q11ConsumerS005G004082_t q11ConsumerS005G004082_cells q11LiteralS005G004082C_exact q11LiteralS005G004082S_exact q11EdgeS005G004082WDI_exact q11EdgeS005G004082T_exact q11ConsumerS005G004082_positive
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G004082C000_ok
+  apply q11AllCellsFromCons082_exact
+  · exact q11ConsumerS005G004082C001_ok
+  exact q11AllCellsFromNil082_exact _ _ _ _
+
+end Li2Lean.P0.Q11Data
+end

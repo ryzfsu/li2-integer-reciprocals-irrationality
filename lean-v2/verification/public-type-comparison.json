@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "export_sha256": "29dad48d80b33f197778989b9607d1b6c465f0f5a699ff66a1722f544b483192",
+    "nat_records": 56,
+    "ordinal_coverage": [
+      0,
+      8669
+    ],
+    "records": 597015,
+    "residue0_nonzero_nat_records": 0
+  },
+  "candidate": {
+    "export_sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+    "nat_records": 1861583,
+    "ordinal_coverage": [
+      0,
+      2341546
+    ],
+    "records": 134317738,
+    "residue0_nonzero_nat_records": 21642
+  },
+  "declarations": [
+    {
+      "baseline": {
+        "export_line": 597015,
+        "export_ordinal": 8668,
+        "kind": "thm",
+        "type_fingerprint": "5dc71b18be4d9c3f3d4020d206442156c314ed9db8eb08b5839482fe1358aa85"
+      },
+      "candidate": {
+        "export_line": 134317722,
+        "export_ordinal": 2341541,
+        "kind": "thm",
+        "type_fingerprint": "5dc71b18be4d9c3f3d4020d206442156c314ed9db8eb08b5839482fe1358aa85"
+      },
+      "name_parts": [
+        "li2_inv_irrational"
+      ],
+      "status": "pass"
+    }
+  ],
+  "names_sha256": "1646ce02ec8449a1f82487f370da92228a6ec40e4b28ede2bb87b2e956dba0aa",
+  "status": "pass"
+}

@@ -1,0 +1,41 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+  "build_members_sha256": "2b209a18866180f28d4161f84aa77776d836ef80b74d8b9a3b3994e25bb826f0",
+  "build_terminal_sha256": "eeb69c11b6d979bafff6e4ab95495d645fa157f11c3a0b71221b2b8fd27e0c11",
+  "checkpoint_sha256": "11e4df90d6207266340cb62f89a925680e678aab13813355f11a468a93af9f45",
+  "compiled_sha256": "6ec4c6d1d7106264300887f3ce52809f1b61c0120e106f9d6f6a3d7bd73991d9",
+  "compressed": {
+    "bytes": 1272017263,
+    "sha256": "f1f61431cc2abe6232c345511a8dc47c60a5cad9046ee77171329a083f7ac3f6"
+  },
+  "exporter": {
+    "boundary": "process",
+    "exit": 0,
+    "max_rss_kib": 27236824,
+    "pid": 338581,
+    "start_in_phase_s": 0.009134239982813597,
+    "start_ticks": 127934620,
+    "state": "terminal",
+    "sys_s": 23.837443,
+    "user_s": 2650.609833,
+    "wall_s": 2791.5927450221498
+  },  "mode": "stock",
+  "package_archive_sha256": "8e4d7add050845b57b67e7cd24f93744e35fd377d28ccb83a7d4cfcccd5f6c3f",
+  "peak_rssanon_kib": 8602140,
+  "peak_vmas": 141319,
+  "pipeline_wall_s": 2793.2485969690606,
+  "raw": {
+    "bytes": 7840555689,
+    "sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022"
+  },
+  "receipt_prefix": "<checkpoint store>",
+  "result_sha256": "6d37043fad5b41462c9f6a99b658d929ea600e3b82cf5887cbd4673fd83cf52e",
+  "source_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+  "spec_sha256": "16d2ca9dc864d3c923fe1a7cf5f931fecf96732a428187b2d4a8dc0e25be81d7",
+  "uri": "<checkpoint store>"
+}

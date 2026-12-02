@@ -1,0 +1,154 @@
+version: v0.4
+project:
+  name: Irrationality of the dilogarithm at reciprocals of integers
+  description: For every nonzero integer n, the dilogarithm Li2(1/n), defined by sum_{r >= 1} (1/n)^r/r^2,
+    is irrational. The Lean theorem has only the hypothesis n != 0. The development combines determinant
+    criteria, fixed-base integerization, logarithmic-potential estimates, finite numerical certificates,
+    Frobenius nonvanishing, and Hermite-Pade tail estimates, with classical evaluations for n = 1 and
+    n = -1. This project formalizes the paper's main theorem in Lean 4 with Mathlib. The Palomar v2 work
+    targets lower kernel and export cost for the author's Lean release f9768a9c1db0f24ef5cef62a5ada4642e6c89524.
+  authors:
+  - Ruiyi Zhang
+  license: Apache-2.0
+  responsible_maintainers:
+  - Ruiyi Zhang
+  contact: ryzfsu@gmail.com
+repository:
+  role: substantive-development
+  url: https://github.com/ryzfsu/li2-integer-reciprocals-irrationality
+  source: https://github.com/ryzfsu/li2-integer-reciprocals-irrationality
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11J72
+  - 33B30
+sources:
+- title: Irrationality of the dilogarithm at reciprocals of integers
+  authors:
+  - Ruiyi Zhang
+  id: https://doi.org/10.5281/zenodo.23296411
+  type: paper
+  location: https://doi.org/10.5281/zenodo.23296411
+  relationship: formalizes
+  note: 'The mathematical source is the author''s v13 manuscript, Section 2, Main theorem (TeX label thm:main).
+    The published PDF matches v13 and has SHA-256 29483760da63387fd7a09fe87ed30a63fca11abd4fa82c2fa1f526a76548748f.
+    The historical Lean archive has SHA-256 3fd72eff92ec168d0d26cae5ece1e4ecc961ed296302210c353d971b2fab97fa.
+    The current package binds its own sources and verification evidence separately.'
+  author_endorsement: participated
+related_formalizations:
+- id: PALOMAR-2026-09-30-000013
+  relationship: independent
+  note: This external Li2(1/2) formalization is known as a registry reference. Its code is not used in
+    this development. The all-n proof reuses the author's own frozen Li2(1/2) development for n = 2. No
+    code from the external Li2 projects was copied. Existing general-purpose third-party
+    attributions remain in NOTICE and THIRD_PARTY_NOTICES.md.
+status:
+  scope: 'The target is the complete all-n theorem li2_inv_irrational, a global declaration re-exported
+    by Solution.lean. The sum is indexed by k : Nat using exponent k + 1 and denominator ((k : Real) +
+    1)^2, with n coerced from Int to Real before inversion. It covers every nonzero integer, including
+    1 and -1, without an additional numerical or certificate hypothesis. The development contains substantive
+    proofs and checked certificate data, rather than a wrapper around an assumed irrationality theorem.
+    It does not claim to formalize every sentence, historical comparison, or ancillary search procedure
+    in the paper. A source audit of the frozen verification tree found zero sorry or native_decide code
+    occurrences in all 17,172 project modules reachable from Solution. Challenge.lean contains the intentional
+    statement placeholder. The counts describe this static source audit. The standalone axiom check returned
+    propext, Classical.choice and Quot.sound; see verification/axioms.txt.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: li2_inv_irrational
+    file: Solution.lean
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: manual
+    tool_setup: Ruiyi Zhang devised the mathematical method, supplied the paper, fixed the target statement,
+      and directed the formalization and package work. The author remains responsible for mathematical
+      interpretation and publication decisions.
+    cost:
+      wall_time: Not tracked as a project-wide total.
+      hardware: Not separately tracked for the author's work.
+  - method: other
+    framework: Author's Python certificate tools and Lean kernel evaluation
+    tool_setup: 'Numerical search and certificate generation use the author''s own Python scripts outside
+      Lean, including Google Colab runs. The paper''s ancillary replay
+      uses outward-rounded directed interval arithmetic. The frozen Lean development encodes explicit
+      rational or integer data and proves the soundness of its bounds; finite certificate obligations
+      are checked by decide +kernel in Lean. The certificate families include EnergyCertI, CA, Q11, SeedLiteral,
+      Config and Integerization. Search output is input data, not a trusted oracle: the Lean certificate
+      proofs, not the search program''s success message, support the theorem. This metadata does not claim
+      that every historical search was run on Google Colab or that Lean verifies the search
+      scripts themselves. native_decide is not used.'
+    cost:
+      wall_time: Not tracked as a project-wide total.
+      hardware: CPU servers and Google Colab CPU runtimes; no complete historical allocation
+        record.
+  - method: agent
+    models:
+    - GPT-5.6 Sol
+    - Claude Opus 5.5
+    framework: Codex and Claude Code
+    tool_setup: The v13 manuscript credits Codex (GPT-5.6 Sol) with mathematical exploration
+      and implementation, and Claude Code (Claude Opus 5.5) with review of the implementation,
+      parameters and printed data. These credits describe preparation of the paper and its
+      computational material.
+    cost:
+      wall_time: Not tracked as a project-wide total.
+      hardware: CPU servers and computational runtimes. Complete historical hardware accounting is unavailable.
+    prompting_notes: The author's construction and printed data were the mathematical source.
+      Lean checks the stated mathematical obligations.
+  - method: agent
+    models:
+    - OpenAI Codex (gpt-6-astra, gpt-6.2-sol, gpt-6.1-sol, gpt-6-luna)
+    - Claude Code (Anthropic)
+    framework: Codex and Claude Code
+    tool_setup: OpenAI Codex models wrote and reviewed Lean engineering changes and package tooling. Claude
+      Code coordinated and audited integration. The author directed the work and made publication decisions.
+      The author's Python certificate tools generated numerical data, which Lean checks using decide +kernel
+      and proved soundness lemmas.
+    cost:
+      wall_time: Not tracked as a project-wide total.
+      hardware: CPU runtimes and dedicated CPU servers.
+    prompting_notes: "Preserve the all-n statement, the author\u2019s v13 construction, certificate values\
+      \ and proof route. The source manifest identifies sources included in the package."
+  spend_usd: Not tracked as a project-wide total; no dollar estimate is asserted.
+  notes: Model roles above distinguish the paper's published AI disclosure from the later package work.
+    The records do not provide a complete model-by-file authorship ledger for the original Lean release.
+    AI source audits and machine verification are not external peer review.
+fidelity:
+  divergences: RELEASE_NOTES.md records inherited certificate and interface differences from the v13 manuscript,
+    including the alpha-6 erratum. Version 2 re-encodes selected certificate integers as odd factors times
+    powers of two and replaces several certificate checkers with packed-table or natural-number evaluators
+    with proved soundness. Certificate values, the construction and the public statement are unchanged.
+    The Palomar submission is split into the main palomar package and nine
+    pinned palomar-data packages. Li2CertBase contains shared support plus
+    N3IntBridge and Q11FourierCross081; Li2Q11S000 through Li2Q11S005 contain
+    Q11 contour and LiteralState082 families; Li2Pinned00To15 and
+    Li2Pinned16To31 contain the Pinned ModelState families. Their paths resolve
+    under lean-v2/packages/<Name> and their pins are recorded in lean-v2/lake-manifest.json.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: Agent review covers editorial text, source identity, package layout and the source marker audit.
+    The clean build, axiom check, statement comparison, declaration coverage, whole-export stock NanoDa (8 worker threads; CPU term divided by four),
+    advisory checker and export passed. The exact P16 memory rehearsal and matched v1.1 timing remain pending.
+alignment:
+  namespace: ''
+  statements:
+  - source: Section 2, Main theorem (v13 TeX label thm:main)
+    lean: li2_inv_irrational
+    module: Solution
+    status: proved
+    note: This declaration is in the global namespace. The source asserts irrationality of Li2(1/n) for
+      every nonzero integer n; Lean writes the same series with zero-based indexing and explicit real
+      casts. The challenge contains the deliberate theorem placeholder; the solution must establish the
+      proposition without importing the challenge. The Challenge and Solution exports have the same type
+      fingerprint. See verification/statement-identity.json.
+acknowledgements: The author thanks the Lean and Mathlib contributors. Existing general-purpose third-party
+  code and technique attributions are retained in NOTICE, THIRD_PARTY_NOTICES.md and the relevant source
+  headers.

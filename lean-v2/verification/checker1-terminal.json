@@ -1,0 +1,10 @@
+{
+  "status": "PASS_ADVISORY",
+  "export_sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+  "result_sha256": "6d37043fad5b41462c9f6a99b658d929ea600e3b82cf5887cbd4673fd83cf52e",
+  "replay_sha256": "43d4379bd615266017c83cbb325cf77d83ee4c250f0c36b49e3ae469d7cb9034",
+  "cpu_seconds": 25635.062131,
+  "wall_seconds": 25829.235277,
+  "peak_rssanon_kib": 11475172,
+  "axioms": ["Classical.choice", "Quot.sound", "propext"]
+}

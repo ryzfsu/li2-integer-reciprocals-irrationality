@@ -1,0 +1,423 @@
+{
+  "id": "palomar-v2",
+  "source_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+  "input_sha256": "6ec4c6d1d7106264300887f3ce52809f1b61c0120e106f9d6f6a3d7bd73991d9",
+  "scope_sha256": "402c703d6c1fa9d86d49b54466f41a64dbe28094a54759ec19addef60c71c209",
+  "execution_sha256": "d4ed41f20415824c4445cd28dca426e2cf404a0066f2f64ac979485772719766",
+  "exporter_sha256": "c7c33370e238b31a7eb763c9c3f42f17677112d2c3e443a9155432480d791375",
+  "sink_sha256": "fd05ef2878042ff260b328e0455af92a6b6db9d317d59fd77b93861f51991e85",
+  "spec_sha256": "16d2ca9dc864d3c923fe1a7cf5f931fecf96732a428187b2d4a8dc0e25be81d7",
+  "exporter_argv": [
+    "leanexport",
+    "Solution",
+    "--",
+    "Quot",
+    "Quot.mk",
+    "Quot.lift",
+    "Quot.ind",
+    "li2_inv_irrational",
+    "propext",
+    "Quot.sound",
+    "Classical.choice",
+    "Nat.add",
+    "Nat.sub",
+    "Nat.mul",
+    "Nat.pow",
+    "Nat.gcd",
+    "Nat.div",
+    "Nat.mod",
+    "Nat.beq",
+    "Nat.ble",
+    "Nat.land",
+    "Nat.lor",
+    "Nat.xor",
+    "Nat.shiftLeft",
+    "Nat.shiftRight",
+    "String.ofList",
+    "Char.ofNat",
+    "List",
+    "eagerReduce",
+    "Nat",
+    "String",
+    "String.mk",
+    "Char",
+    "optParam",
+    "autoParam",
+    "semiOutParam",
+    "outParam"
+  ],
+  "exporter_command_sha256": "11257827e8fc4b704b3ef2b60e95380daf9be0be4b1cae46caa56558f4363cdc",
+  "runner_sha256": "0320b7edeeec7ab3068b10713ec270f0ed6eee588814f007d705122fcfe0f2e3",
+  "object_sha256": "fb4ff84033ebb443543f26dda651dbf0c0dba7848e626d525cc1450a41c75007",
+  "execution": {
+    "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+    "affinity": [
+      14,
+      16
+    ],
+    "threads": null,
+    "locale": "C",
+    "policy_sha256": "625401ed4677e80cf61b474f3e42a0e1d2834faa26054108bdaa6038a212cd63",
+    "sink_environment_sha256": "9f557bfa5b1125e85fc5b222525133456a2dc1323f82eaad0518adde79928824"
+  },
+  "phase": {
+    "boundary": "pipeline",
+    "wall_s": 2793.2485969690606,
+    "exit": 0,
+    "process_exits": {
+      "raw_seal": 0,
+      "compressor": 0,
+      "compressed_seal": 0,
+      "exporter": 0,
+      "sink": 0
+    },
+    "launch_error": null,
+    "pipes": [
+      {
+        "from": "exporter",
+        "to": "raw_seal",
+        "dev": 16,
+        "inode": 157704345
+      },
+      {
+        "from": "raw_seal",
+        "to": "compressor",
+        "dev": 16,
+        "inode": 157704346
+      },
+      {
+        "from": "compressor",
+        "to": "compressed_seal",
+        "dev": 16,
+        "inode": 157704347
+      },
+      {
+        "from": "compressed_seal",
+        "to": "sink",
+        "dev": 16,
+        "inode": 157704348
+      }
+    ],
+    "start": {
+      "coordinator_pid": 338568,
+      "utc": "2026-11-30T20:16:37.528766+00:00",
+      "monotonic_s": 1279346.1927641,
+      "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+      "processes": {
+        "sink": {
+          "pid": 338572,
+          "start_ticks": 127934619,
+          "start_in_phase_s": 0.00018336204811930656
+        },
+        "compressed_seal": {
+          "pid": 338573,
+          "start_ticks": 127934619,
+          "start_in_phase_s": 0.0007248939946293831
+        },
+        "compressor": {
+          "pid": 338574,
+          "start_ticks": 127934619,
+          "start_in_phase_s": 0.004421310964971781
+        },
+        "raw_seal": {
+          "pid": 338575,
+          "start_ticks": 127934619,
+          "start_in_phase_s": 0.004801074042916298
+        },
+        "exporter": {
+          "pid": 338581,
+          "start_ticks": 127934620,
+          "start_in_phase_s": 0.009134239982813597
+        }
+      },
+      "pipes": [
+        {
+          "from": "exporter",
+          "to": "raw_seal",
+          "dev": 16,
+          "inode": 157704345
+        },
+        {
+          "from": "raw_seal",
+          "to": "compressor",
+          "dev": 16,
+          "inode": 157704346
+        },
+        {
+          "from": "compressor",
+          "to": "compressed_seal",
+          "dev": 16,
+          "inode": 157704347
+        },
+        {
+          "from": "compressed_seal",
+          "to": "sink",
+          "dev": 16,
+          "inode": 157704348
+        }
+      ]
+    },
+    "stop_utc": "2026-11-30T21:03:10.777390+00:00",
+    "stop_monotonic_s": 1282139.441361069
+  },
+  "stages": {
+    "raw_seal": {
+      "pid": 338575,
+      "start_ticks": 127934619,
+      "boundary": "process",
+      "state": "terminal",
+      "exit": 0,
+      "start_in_phase_s": 0.004801074042916298,
+      "wall_s": 2791.4684155960567,
+      "user_s": 12.736688000000001,
+      "sys_s": 51.149352,
+      "max_rss_kib": 18944
+    },
+    "compressor": {
+      "pid": 338574,
+      "start_ticks": 127934619,
+      "boundary": "process",
+      "state": "terminal",
+      "exit": 0,
+      "start_in_phase_s": 0.004421310964971781,
+      "wall_s": 2791.5127160700504,
+      "user_s": 29.290901,
+      "sys_s": 7.67815,
+      "max_rss_kib": 47176
+    },
+    "compressed_seal": {
+      "pid": 338573,
+      "start_ticks": 127934619,
+      "boundary": "process",
+      "state": "terminal",
+      "exit": 0,
+      "start_in_phase_s": 0.0007248939946293831,
+      "wall_s": 2791.522774709156,
+      "user_s": 0.995848,
+      "sys_s": 1.707179,
+      "max_rss_kib": 18944
+    },
+    "exporter": {
+      "pid": 338581,
+      "start_ticks": 127934620,
+      "boundary": "process",
+      "state": "terminal",
+      "exit": 0,
+      "start_in_phase_s": 0.009134239982813597,
+      "wall_s": 2791.5927450221498,
+      "user_s": 2650.609833,
+      "sys_s": 23.837443,
+      "max_rss_kib": 27236824
+    },
+    "sink": {
+      "pid": 338572,
+      "start_ticks": 127934619,
+      "boundary": "process",
+      "state": "terminal",
+      "exit": 0,
+      "start_in_phase_s": 0.00018336204811930656,
+      "wall_s": 2793.248340063961,
+      "user_s": 3.454002,
+      "sys_s": 1.6144379999999998,
+      "max_rss_kib": 100092
+    }
+  },
+  "sampling": {
+    "samples": 13967,
+    "last_sample_in_phase_s": 2793.200119308196,
+    "last": {
+      "sink": [
+        {
+          "pid": 338572,
+          "start_ticks": 127934619,
+          "state": "S",
+          "process_cpu_s": 5.05,
+          "waited_children_cpu_s": 0.0,
+          "rss_anon_kib": 45312,
+          "threads_in_pipe_write": 0
+        }
+      ]
+    },
+    "pipe_write_samples": {
+      "compressed_seal": 2,
+      "exporter": 10,
+      "raw_seal": 5,
+      "compressor": 2
+    },
+    "peak_rss_anon_kib": {
+      "sink": 47076,
+      "compressed_seal": 8528,
+      "compressor": 44708,
+      "raw_seal": 8528,
+      "exporter": 8602140
+    },
+    "process_peaks": {
+      "sink": {
+        "338572:127934619": 47076
+      },
+      "compressed_seal": {
+        "338573:127934619": 8528
+      },
+      "compressor": {
+        "338574:127934619": 44708
+      },
+      "raw_seal": {
+        "338575:127934619": 8528
+      },
+      "exporter": {
+        "338581:127934620": 8602140
+      }
+    }
+  },
+  "raw": {
+    "sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+    "bytes": 7840555689
+  },
+  "compressed": {
+    "sha256": "f1f61431cc2abe6232c345511a8dc47c60a5cad9046ee77171329a083f7ac3f6",
+    "bytes": 1272017263
+  },
+  "readback": {
+    "boundary": "pipeline",
+    "wall_s": 39.36275224108249,
+    "exit": 0,
+    "process_exits": {
+      "readback": 0,
+      "compressed_verify": 0,
+      "decompressor": 0,
+      "raw_verify": 0
+    },
+    "launch_error": null,
+    "pipes": [
+      {
+        "from": "readback",
+        "to": "compressed_verify",
+        "dev": 16,
+        "inode": 157953617
+      },
+      {
+        "from": "compressed_verify",
+        "to": "decompressor",
+        "dev": 16,
+        "inode": 157953618
+      },
+      {
+        "from": "decompressor",
+        "to": "raw_verify",
+        "dev": 16,
+        "inode": 157953619
+      }
+    ],
+    "start": {
+      "coordinator_pid": 338568,
+      "utc": "2026-11-30T21:03:10.778119+00:00",
+      "monotonic_s": 1282139.44210427,
+      "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+      "processes": {
+        "raw_verify": {
+          "pid": 462365,
+          "start_ticks": 128213944,
+          "start_in_phase_s": 0.00013443711213767529
+        },
+        "decompressor": {
+          "pid": 462366,
+          "start_ticks": 128213944,
+          "start_in_phase_s": 0.002126055071130395
+        },
+        "compressed_verify": {
+          "pid": 462369,
+          "start_ticks": 128213944,
+          "start_in_phase_s": 0.003629084909334779
+        },
+        "readback": {
+          "pid": 462370,
+          "start_ticks": 128213944,
+          "start_in_phase_s": 0.006071726093068719
+        }
+      },
+      "pipes": [
+        {
+          "from": "readback",
+          "to": "compressed_verify",
+          "dev": 16,
+          "inode": 157953617
+        },
+        {
+          "from": "compressed_verify",
+          "to": "decompressor",
+          "dev": 16,
+          "inode": 157953618
+        },
+        {
+          "from": "decompressor",
+          "to": "raw_verify",
+          "dev": 16,
+          "inode": 157953619
+        }
+      ]
+    },
+    "stop_utc": "2026-11-30T21:03:50.140883+00:00",
+    "stop_monotonic_s": 1282178.804856511,
+    "stages": {
+      "readback": {
+        "pid": 462370,
+        "start_ticks": 128213944,
+        "boundary": "process",
+        "state": "terminal",
+        "exit": 0,
+        "start_in_phase_s": 0.006071726093068719,
+        "wall_s": 39.338853433029726,
+        "user_s": 1.690328,
+        "sys_s": 1.242026,
+        "max_rss_kib": 79580
+      },
+      "compressed_verify": {
+        "pid": 462369,
+        "start_ticks": 128213944,
+        "boundary": "process",
+        "state": "terminal",
+        "exit": 0,
+        "start_in_phase_s": 0.003629084909334779,
+        "wall_s": 39.3504668911919,
+        "user_s": 0.892531,
+        "sys_s": 1.589114,
+        "max_rss_kib": 19376
+      },
+      "decompressor": {
+        "pid": 462366,
+        "start_ticks": 128213944,
+        "boundary": "process",
+        "state": "terminal",
+        "exit": 0,
+        "start_in_phase_s": 0.002126055071130395,
+        "wall_s": 39.353359444998205,
+        "user_s": 10.559918,
+        "sys_s": 2.21596,
+        "max_rss_kib": 19232
+      },
+      "raw_verify": {
+        "pid": 462365,
+        "start_ticks": 128213944,
+        "boundary": "process",
+        "state": "terminal",
+        "exit": 0,
+        "start_in_phase_s": 0.00013443711213767529,
+        "wall_s": 39.36256595491432,
+        "user_s": 4.829998,
+        "sys_s": 6.955815,
+        "max_rss_kib": 19232
+      }
+    },
+    "raw": {
+      "sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+      "bytes": 7840555689
+    },
+    "compressed": {
+      "sha256": "f1f61431cc2abe6232c345511a8dc47c60a5cad9046ee77171329a083f7ac3f6",
+      "bytes": 1272017263
+    }
+  },
+  "sealed": true,
+  "output_sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+  "output_bytes": 7840555689
+}

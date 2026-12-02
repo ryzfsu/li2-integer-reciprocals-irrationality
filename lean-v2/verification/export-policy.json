@@ -1,0 +1,23 @@
+{
+  "affinity": [
+    14,
+    16
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "boot_id": "2d4ba120-f315-410e-8d75-eaef643e64ca",
+  "build_members_sha256": "2b209a18866180f28d4161f84aa77776d836ef80b74d8b9a3b3994e25bb826f0",
+  "build_terminal_sha256": "eeb69c11b6d979bafff6e4ab95495d645fa157f11c3a0b71221b2b8fd27e0c11",
+  "checkpoint_sha256": "11e4df90d6207266340cb62f89a925680e678aab13813355f11a468a93af9f45",
+  "compiled_sha256": "6ec4c6d1d7106264300887f3ce52809f1b61c0120e106f9d6f6a3d7bd73991d9",
+  "gateway_claim_sha256": "0b6374f66beea475ad650abaf7303ac1ae26264c376177409e4c6703c33345d2",
+  "host_map_ceiling": 1048576,
+  "mode": "stock",
+  "package_archive_sha256": "8e4d7add050845b57b67e7cd24f93744e35fd377d28ccb83a7d4cfcccd5f6c3f",
+  "region_count": 143643,
+  "setup_sha256": "55809b4d8d0c1b51510cdc7b3e2f50ae7a4d4894d013d95669679883438063cd",
+  "source_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76"
+}

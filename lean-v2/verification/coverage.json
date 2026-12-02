@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source_manifest_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+  "export_sha256": "e7a71c5dddf2f0a34e46ac594a40b583eb25a4ddd1dc282a901a9d07e928d022",
+  "declaration_count": 2341546,
+  "interval": [
+    0,
+    2341546
+  ],
+  "coverage_sha256": "5ddb1f101569f9184bc4abac984fff97e4822eaca300b5b8208c3294efe1d6f2",
+  "receipt": "complete per-declaration coverage of the Solution export"
+}

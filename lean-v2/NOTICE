@@ -1,0 +1,19 @@
+Li2 Integer Reciprocals Irrationality Lean Certificate
+====================================================
+
+Copyright (c) 2026 Ruiyi Zhang. All rights reserved.
+
+This package is released under the Apache License, Version 2.0. The complete
+license text is provided in LICENSE and LICENSES/Apache-2.0.txt.
+
+Li2Lean/Kit/LogMonomial.lean adapts a generic power-log moment lemma and its
+integrability helper from openai/math, commit
+fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb, under Apache-2.0. See
+THIRD_PARTY_NOTICES.md for the upstream file and modifications.
+
+Retained third-party notices accompany the vendored PNT sources under
+Li2Lean/Vendor/PNT/. See THIRD_PARTY_NOTICES.md for their provenance.
+
+Paper concept DOI: https://doi.org/10.5281/zenodo.23296411
+Code: https://github.com/ryzfsu/li2-integer-reciprocals-irrationality
+Ruiyi Zhang: ryzfsu@gmail.com.

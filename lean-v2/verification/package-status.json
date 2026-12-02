@@ -1,0 +1,11 @@
+{
+  "axioms": "PASS_BOUND_PRODUCER_TERMINAL",
+  "build": "PASS_BOUND_PRODUCER_TERMINAL",
+  "checker1": "PASS_ADVISORY",
+  "declaration_coverage": "PASS",
+  "exact_p16": "PENDING",
+  "nanoda4": "PASS",
+  "source_manifest_sha256": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
+  "status": "PASS_GATES_EXCEPT_EXACT_P16",
+  "strict_challenge": "PASS"
+}

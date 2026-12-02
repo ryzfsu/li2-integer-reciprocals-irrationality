@@ -1,0 +1,77 @@
+/-
+Copyright (c) 2026 Ruiyi Zhang. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Author: Ruiyi Zhang (ryzfsu@gmail.com, https://github.com/ryzfsu)
+-/
+module
+/-
+Copyright (c) 2026 Ruiyi Zhang. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Author: Ruiyi Zhang (ryzfsu@gmail.com, https://github.com/ryzfsu)
+-/
+/-
+Generated certificate data
+from v13 `v-reference-data.tex` (sha256 e3983e04...cd9b).  elaborated.
+-/
+
+public import Li2Lean.V.EnergyCertI.Q7Rows
+public import Li2Lean.V.EnergyCertI.Consts
+public import Li2Lean.V.EnergyCertI.NKitEq
+
+@[expose] public section
+
+
+namespace Li2Lean.V.EnergyCertI.Root114Split.Q7FVhi06R001
+
+open IK
+
+private theorem root088_m3_q7F_vhi_043_cell000 :
+    qlt (237, 256) (2371, 2560) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (237, 256) (2371, 2560)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell001 :
+    qlt (2371, 2560) (593, 640) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (2371, 2560) (593, 640)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell002 :
+    qlt (593, 640) (2373, 2560) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (593, 640) (2373, 2560)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell003 :
+    qlt (2373, 2560) (1187, 1280) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (2373, 2560) (1187, 1280)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell004 :
+    qlt (1187, 1280) (475, 512) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (1187, 1280) (475, 512)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell005 :
+    qlt (475, 512) (297, 320) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (475, 512) (297, 320)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell006 :
+    qlt (297, 320) (2377, 2560) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (297, 320) (2377, 2560)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell007 :
+    qlt (2377, 2560) (1189, 1280) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (2377, 2560) (1189, 1280)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell008 :
+    qlt (1189, 1280) (2379, 2560) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (1189, 1280) (2379, 2560)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+private theorem root088_m3_q7F_vhi_043_cell009 :
+    qlt (2379, 2560) (119, 128) = true ∧ hiLt ((fieldUB q7D 7 vLogRF .vhi) (2379, 2560) (119, 128)) (kvQ 7) = true :=
+  cell_of_fast (by decide +kernel)
+
+theorem receipt :
+    cellsOK (fieldUB q7D 7 vLogRF .vhi) (kvQ 7) [
+  (237, 256), (2371, 2560), (593, 640), (2373, 2560),
+  (1187, 1280), (475, 512), (297, 320), (2377, 2560),
+  (1189, 1280), (2379, 2560), (119, 128)] = true := by
+  simp only [cellsOK, root088_m3_q7F_vhi_043_cell000.1, root088_m3_q7F_vhi_043_cell000.2, root088_m3_q7F_vhi_043_cell001.1, root088_m3_q7F_vhi_043_cell001.2, root088_m3_q7F_vhi_043_cell002.1, root088_m3_q7F_vhi_043_cell002.2, root088_m3_q7F_vhi_043_cell003.1, root088_m3_q7F_vhi_043_cell003.2, root088_m3_q7F_vhi_043_cell004.1, root088_m3_q7F_vhi_043_cell004.2, root088_m3_q7F_vhi_043_cell005.1, root088_m3_q7F_vhi_043_cell005.2, root088_m3_q7F_vhi_043_cell006.1, root088_m3_q7F_vhi_043_cell006.2, root088_m3_q7F_vhi_043_cell007.1, root088_m3_q7F_vhi_043_cell007.2, root088_m3_q7F_vhi_043_cell008.1, root088_m3_q7F_vhi_043_cell008.2, root088_m3_q7F_vhi_043_cell009.1, root088_m3_q7F_vhi_043_cell009.2, Bool.true_and]
+
+end Li2Lean.V.EnergyCertI.Root114Split.Q7FVhi06R001
+
+end
