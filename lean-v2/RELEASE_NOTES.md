@@ -5,16 +5,16 @@
 The recorded clean build, theorem axiom check, declaration coverage, whole-export
 stock NanoDa replay (8 worker threads; CPU term divided by four), advisory checker replay, export-level type-fingerprint comparison
 and export completed. The exact 16-CPU memory rehearsal remains pending. The
-integrated measured cost for v2 is `T = 50,903.194172625 s`; matched v1.1
+integrated measured cost for this release is `T = 50,903.194172625 s`; matched v1.1
 measurements are still pending.
 
 This document compares the published v13 manuscript, *Irrationality of the
 dilogarithm at reciprocals of integers*, with the historical published Lean
-baseline at `f9768a9c1db0f24ef5cef62a5ada4642e6c89524` and the Palomar v2
-work. The tested source and configuration are identified by
+baseline at `f9768a9c1db0f24ef5cef62a5ada4642e6c89524` and this Palomar
+release. The tested source and configuration are identified by
 `verification/source-sha256.txt` (SHA-256
 `49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76`).
-Version 2 retains the author's construction and certificate data while
+This release retains the author's construction and certificate data while
 changing how selected certificates are represented and checked in Lean.
 The inherited differences from the printed intermediate certificates are
 listed below.

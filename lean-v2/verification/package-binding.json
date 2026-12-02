@@ -79,7 +79,7 @@
     "source-sha256.txt": "49c43ea6ee46a3486cc1287c1fd916d4c27272e35f1616b47f7d795a1668de76",
     "statement-identity.json": "7576eae6cd99472c99c55bff607566f25e5bac9279082be109c4161b7690a2a4"
   },
-  "packaged_source_manifest_sha256": "2c7498f763822080cf568a1ae5fc0d9a31438506b2387647adbb63702cda15c0",
+  "packaged_source_manifest_sha256": "e6b2a97fd48a9f98522643983d73c2011dc3654aee218627119c2bf5510c7201",
   "public_metadata_redaction": true,
   "removed_unused_module_list_sha256": "ebe445a8c32b7c56e7eee680e5c13b9c14366e5c511d5305ccd0094b39366f23",
   "removed_unused_module_path_list_sha256": "7ac3a4b6c37e2ecc710e713472a070716e0652f4583be45f063f7ef715dc2647",

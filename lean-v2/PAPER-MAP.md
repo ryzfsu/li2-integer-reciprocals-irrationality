@@ -1,11 +1,11 @@
 # v13 paper-to-Lean map
 
-Palomar v2 packages the verified source snapshot. See the package README for completed checks and pending replays.
+This Palomar package contains the verified source snapshot. See the package README for completed checks and pending replays.
 
 This map covers every numbered section and appendix of the published v13
 paper, together with its unnumbered closing material. It describes the
 construction inherited from release
-`f9768a9c1db0f24ef5cef62a5ada4642e6c89524`. Version 2 changes module
+`f9768a9c1db0f24ef5cef62a5ada4642e6c89524`. This release changes module
 organization and certificate checking while retaining the mathematical
 construction.
 

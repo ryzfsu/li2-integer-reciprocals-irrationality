@@ -5,8 +5,9 @@ project:
     is irrational. The Lean theorem has only the hypothesis n != 0. The development combines determinant
     criteria, fixed-base integerization, logarithmic-potential estimates, finite numerical certificates,
     Frobenius nonvanishing, and Hermite-Pade tail estimates, with classical evaluations for n = 1 and
-    n = -1. This project formalizes the paper's main theorem in Lean 4 with Mathlib. The Palomar v2 work
-    targets lower kernel and export cost for the author's Lean release f9768a9c1db0f24ef5cef62a5ada4642e6c89524.
+    n = -1. This project formalizes the paper's main theorem in Lean 4 with Mathlib. This release reorganizes
+    the certificate checks of the author's earlier Lean formalization to reduce kernel-checking and export
+    cost; the mathematics is unchanged.
   authors:
   - Ruiyi Zhang
   license: Apache-2.0

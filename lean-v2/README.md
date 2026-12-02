@@ -6,7 +6,7 @@
 - Code: https://github.com/ryzfsu/li2-integer-reciprocals-irrationality
 - Ruiyi Zhang (ryzfsu@gmail.com): https://github.com/ryzfsu
 
-**Palomar v2 package.** The clean build, theorem axiom check, declaration coverage,
+**Palomar package.** The clean build, theorem axiom check, declaration coverage,
 stock NanoDa replay (8 worker threads; CPU term divided by four), advisory checker replay, export-level type-fingerprint
 comparison and export completed. The exact 16-CPU memory rehearsal remains pending.
 The integrated measured cost is `T = 50,903.194172625 s`; see RELEASE_NOTES.md
