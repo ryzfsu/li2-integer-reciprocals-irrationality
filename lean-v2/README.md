@@ -62,8 +62,7 @@ listed in `RELEASE_NOTES.md`.
 
 The published `palomar` branch contains the main package (`Li2Lean`, 8,721
 proof modules) under `lean-v2/`. Nine pinned Lake packages carry the remaining
-modules under `lean-v2/packages/<Name>` and are published on
-`palomar-data/<Name>`:
+modules at the root of their own `palomar-data/<Name>` branch commits:
 
 | Package | Branch | Pinned commit | Contents |
 |---|---|---|---|

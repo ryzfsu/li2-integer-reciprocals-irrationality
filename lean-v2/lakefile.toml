@@ -15,56 +15,47 @@ rev = "25e572b8074098af3f09d4cb2a4231cbdc584534"
 [[require]]
 name = "Li2CertBase"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "56532a48b6a647a8a491c9350b8db47b0409f2c0"
-subDir = "lean-v2/packages/Li2CertBase"
+rev = "faaaab1e7e1c3f365ffc601adc46074f9a56aeec"
 
 [[require]]
 name = "Li2Q11S000"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "5e65fe16e8e49bb6a4abf8f915e23c60a614b35f"
-subDir = "lean-v2/packages/Li2Q11S000"
+rev = "9b87b041288e09f4b89d9acb3a1b4b19b2a4f62b"
 
 [[require]]
 name = "Li2Q11S001"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "cc93d7da6a62281677462eae4056cd9989b936f8"
-subDir = "lean-v2/packages/Li2Q11S001"
+rev = "a0612dbeb48384a26dd98d8303b7b72cd4f0ba6e"
 
 [[require]]
 name = "Li2Q11S002"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "b0219f7e38d2e393cd0d729e920ac138032abeab"
-subDir = "lean-v2/packages/Li2Q11S002"
+rev = "1543b08958d521bc1e25d017cd9696d066276b6a"
 
 [[require]]
 name = "Li2Q11S003"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "0a4119cfe52ea8171ea6cc40a4af63278031eeb2"
-subDir = "lean-v2/packages/Li2Q11S003"
+rev = "aee72cef63b785a8561bd8c7f4096000310b13b4"
 
 [[require]]
 name = "Li2Q11S004"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "91afe47361ef0e0c3e0b1431ed1820fa08d6b2fa"
-subDir = "lean-v2/packages/Li2Q11S004"
+rev = "e6c49bf727755f6df7dea1c483f8ca35c8ad3936"
 
 [[require]]
 name = "Li2Q11S005"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "c323526e11050be07d656151ab233009772921de"
-subDir = "lean-v2/packages/Li2Q11S005"
+rev = "af980fb2bc1bf4b6cbbe8aa76dc6ff3f6ad62b4c"
 
 [[require]]
 name = "Li2Pinned00To15"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "b6342d3517c935c984fc500165c2101cb50213ec"
-subDir = "lean-v2/packages/Li2Pinned00To15"
+rev = "8754906e524e35bd7114a228d919b2d22d40785c"
 
 [[require]]
 name = "Li2Pinned16To31"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "4316e118fa949bf4350e0a6f3cca8e009cab4743"
-subDir = "lean-v2/packages/Li2Pinned16To31"
+rev = "24d70470d242c9ba467d42d488fc539974a861c1"
 
 [[lean_lib]]
 name = "Li2Lean"

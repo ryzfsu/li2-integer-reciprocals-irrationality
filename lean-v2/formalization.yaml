@@ -131,7 +131,7 @@ fidelity:
     N3IntBridge and Q11FourierCross081; Li2Q11S000 through Li2Q11S005 contain
     Q11 contour and LiteralState082 families; Li2Pinned00To15 and
     Li2Pinned16To31 contain the Pinned ModelState families. Their paths resolve
-    under lean-v2/packages/<Name> and their pins are recorded in lean-v2/lake-manifest.json.
+    Each data package is the root of its `palomar-data/<Name>` commit, and its pin is recorded in lean-v2/lake-manifest.json.
 review:
   status: agent-reviewed
   reviewers: []
