@@ -15,8 +15,7 @@ rev = "25e572b8074098af3f09d4cb2a4231cbdc584534"
 [[require]]
 name = "Li2CertBase"
 git = "https://github.com/ryzfsu/li2-integer-reciprocals-irrationality"
-rev = "56532a48b6a647a8a491c9350b8db47b0409f2c0"
-subDir = "lean-v2/packages/Li2CertBase"
+rev = "faaaab1e7e1c3f365ffc601adc46074f9a56aeec"
 
 [[lean_lib]]
 name = "Li2Q11S004Modules"
